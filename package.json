@@ -1,0 +1,23 @@
+{
+  "name": "np-belarus",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Yury Samakhvalau",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "places": "node index.ts",
+    "types": "node generate-interface.mjs",
+    "build": "npm run places && npm run types",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@osmix/core": "^0.3.0",
+    "osmix": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

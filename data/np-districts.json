@@ -1,0 +1,835 @@
+[
+  {
+    "id": 0,
+    "regionId": 0,
+    "addr:district": "Мінск",
+    "addr:district:be": "Мінск",
+    "addr:district:ru": "Минск"
+  },
+  {
+    "id": 1,
+    "regionId": 1,
+    "addr:district": "Баранавіцкі раён",
+    "addr:district:be": "Баранавіцкі раён",
+    "addr:district:ru": "Барановичский район"
+  },
+  {
+    "id": 2,
+    "regionId": 1,
+    "addr:district": "Брэсцкі раён",
+    "addr:district:be": "Брэсцкі раён",
+    "addr:district:ru": "Брестский район"
+  },
+  {
+    "id": 3,
+    "regionId": 1,
+    "addr:district": "Бярозаўскі раён",
+    "addr:district:be": "Бярозаўскі раён",
+    "addr:district:ru": "Берёзовский район"
+  },
+  {
+    "id": 4,
+    "regionId": 1,
+    "addr:district": "Ганцавіцкі раён",
+    "addr:district:be": "Ганцавіцкі раён",
+    "addr:district:ru": "Ганцевичский район"
+  },
+  {
+    "id": 5,
+    "regionId": 1,
+    "addr:district": "Драгічынскі раён",
+    "addr:district:be": "Драгічынскі раён",
+    "addr:district:ru": "Дрогичинский район"
+  },
+  {
+    "id": 6,
+    "regionId": 1,
+    "addr:district": "Жабінкаўскі раён",
+    "addr:district:be": "Жабінкаўскі раён",
+    "addr:district:ru": "Жабинковский район"
+  },
+  {
+    "id": 7,
+    "regionId": 1,
+    "addr:district": "Іванаўскі раён",
+    "addr:district:be": "Іванаўскі раён",
+    "addr:district:ru": "Ивановский район"
+  },
+  {
+    "id": 8,
+    "regionId": 1,
+    "addr:district": "Івацэвіцкі раён",
+    "addr:district:be": "Івацэвіцкі раён",
+    "addr:district:ru": "Ивацевичский район"
+  },
+  {
+    "id": 9,
+    "regionId": 1,
+    "addr:district": "Камянецкі раён",
+    "addr:district:be": "Камянецкі раён",
+    "addr:district:ru": "Каменецкий район"
+  },
+  {
+    "id": 10,
+    "regionId": 1,
+    "addr:district": "Кобрынскі раён",
+    "addr:district:be": "Кобрынскі раён",
+    "addr:district:ru": "Кобринский район"
+  },
+  {
+    "id": 11,
+    "regionId": 1,
+    "addr:district": "Лунінецкі раён",
+    "addr:district:be": "Лунінецкі раён",
+    "addr:district:ru": "Лунинецкий район"
+  },
+  {
+    "id": 12,
+    "regionId": 1,
+    "addr:district": "Ляхавіцкі раён",
+    "addr:district:be": "Ляхавіцкі раён",
+    "addr:district:ru": "Ляховичский район"
+  },
+  {
+    "id": 13,
+    "regionId": 1,
+    "addr:district": "Маларыцкі раён",
+    "addr:district:be": "Маларыцкі раён",
+    "addr:district:ru": "Малоритский район"
+  },
+  {
+    "id": 14,
+    "regionId": 1,
+    "addr:district": "Пінскі раён",
+    "addr:district:be": "Пінскі раён",
+    "addr:district:ru": "Пинский район"
+  },
+  {
+    "id": 15,
+    "regionId": 1,
+    "addr:district": "Пружанскі раён",
+    "addr:district:be": "Пружанскі раён",
+    "addr:district:ru": "Пружанский район"
+  },
+  {
+    "id": 16,
+    "regionId": 1,
+    "addr:district": "Столінскі раён",
+    "addr:district:be": "Столінскі раён",
+    "addr:district:ru": "Столинский район"
+  },
+  {
+    "id": 17,
+    "regionId": 2,
+    "addr:district": "Бешанковіцкі раён",
+    "addr:district:be": "Бешанковіцкі раён",
+    "addr:district:ru": "Бешенковичский район"
+  },
+  {
+    "id": 18,
+    "regionId": 2,
+    "addr:district": "Браслаўскі раён",
+    "addr:district:be": "Браслаўскі раён",
+    "addr:district:ru": "Браславский район"
+  },
+  {
+    "id": 19,
+    "regionId": 2,
+    "addr:district": "Верхнядзвінскі раён",
+    "addr:district:be": "Верхнядзвінскі раён",
+    "addr:district:ru": "Верхнедвинский район"
+  },
+  {
+    "id": 20,
+    "regionId": 2,
+    "addr:district": "Віцебскі раён",
+    "addr:district:be": "Віцебскі раён",
+    "addr:district:ru": "Витебский район"
+  },
+  {
+    "id": 21,
+    "regionId": 2,
+    "addr:district": "Глыбоцкі раён",
+    "addr:district:be": "Глыбоцкі раён",
+    "addr:district:ru": "Глубокский район"
+  },
+  {
+    "id": 22,
+    "regionId": 2,
+    "addr:district": "Гарадоцкі раён",
+    "addr:district:be": "Гарадоцкі раён",
+    "addr:district:ru": "Городокский район"
+  },
+  {
+    "id": 23,
+    "regionId": 2,
+    "addr:district": "Докшыцкі раён",
+    "addr:district:be": "Докшыцкі раён",
+    "addr:district:ru": "Докшицкий район"
+  },
+  {
+    "id": 24,
+    "regionId": 2,
+    "addr:district": "Дубровенскі раён",
+    "addr:district:be": "Дубровенскі раён",
+    "addr:district:ru": "Дубровенский район"
+  },
+  {
+    "id": 25,
+    "regionId": 2,
+    "addr:district": "Лёзненскі раён",
+    "addr:district:be": "Лёзненскі раён",
+    "addr:district:ru": "Лиозненский район"
+  },
+  {
+    "id": 26,
+    "regionId": 2,
+    "addr:district": "Лепельскі раён",
+    "addr:district:be": "Лепельскі раён",
+    "addr:district:ru": "Лепельский район"
+  },
+  {
+    "id": 27,
+    "regionId": 2,
+    "addr:district": "Міёрскі раён",
+    "addr:district:be": "Міёрскі раён",
+    "addr:district:ru": "Миорский район"
+  },
+  {
+    "id": 28,
+    "regionId": 2,
+    "addr:district": "Аршанскі раён",
+    "addr:district:be": "Аршанскі раён",
+    "addr:district:ru": "Оршанский район"
+  },
+  {
+    "id": 29,
+    "regionId": 2,
+    "addr:district": "Пастаўскі раён",
+    "addr:district:be": "Пастаўскі раён",
+    "addr:district:ru": "Поставский район"
+  },
+  {
+    "id": 30,
+    "regionId": 2,
+    "addr:district": "Полацкі раён",
+    "addr:district:be": "Полацкі раён",
+    "addr:district:ru": "Полоцкий район"
+  },
+  {
+    "id": 31,
+    "regionId": 2,
+    "addr:district": "Расонскі раён",
+    "addr:district:be": "Расонскі раён",
+    "addr:district:ru": "Россонский район"
+  },
+  {
+    "id": 32,
+    "regionId": 2,
+    "addr:district": "Сенненскі раён",
+    "addr:district:be": "Сенненскі раён",
+    "addr:district:ru": "Сенненский район"
+  },
+  {
+    "id": 33,
+    "regionId": 2,
+    "addr:district": "Талачынскі раён",
+    "addr:district:be": "Талачынскі раён",
+    "addr:district:ru": "Толочинский район"
+  },
+  {
+    "id": 34,
+    "regionId": 2,
+    "addr:district": "Ушацкі раён",
+    "addr:district:be": "Ушацкі раён",
+    "addr:district:ru": "Ушачский район"
+  },
+  {
+    "id": 35,
+    "regionId": 2,
+    "addr:district": "Чашніцкі раён",
+    "addr:district:be": "Чашніцкі раён",
+    "addr:district:ru": "Чашникский район"
+  },
+  {
+    "id": 36,
+    "regionId": 2,
+    "addr:district": "Шаркаўшчынскі раён",
+    "addr:district:be": "Шаркаўшчынскі раён",
+    "addr:district:ru": "Шарковщинский район"
+  },
+  {
+    "id": 37,
+    "regionId": 2,
+    "addr:district": "Шумілінскі раён",
+    "addr:district:be": "Шумілінскі раён",
+    "addr:district:ru": "Шумилинский район"
+  },
+  {
+    "id": 38,
+    "regionId": 3,
+    "addr:district": "Брагінскі раён",
+    "addr:district:be": "Брагінскі раён",
+    "addr:district:ru": "Брагинский район"
+  },
+  {
+    "id": 39,
+    "regionId": 3,
+    "addr:district": "Буда-Кашалёўскі раён",
+    "addr:district:be": "Буда-Кашалёўскі раён",
+    "addr:district:ru": "Буда-Кошелёвский район"
+  },
+  {
+    "id": 40,
+    "regionId": 3,
+    "addr:district": "Веткаўскі раён",
+    "addr:district:be": "Веткаўскі раён",
+    "addr:district:ru": "Ветковский район"
+  },
+  {
+    "id": 41,
+    "regionId": 3,
+    "addr:district": "Гомельскі раён",
+    "addr:district:be": "Гомельскі раён",
+    "addr:district:ru": "Гомельский район"
+  },
+  {
+    "id": 42,
+    "regionId": 3,
+    "addr:district": "Добрушскі раён",
+    "addr:district:be": "Добрушскі раён",
+    "addr:district:ru": "Добрушский район"
+  },
+  {
+    "id": 43,
+    "regionId": 3,
+    "addr:district": "Ельскі раён",
+    "addr:district:be": "Ельскі раён",
+    "addr:district:ru": "Ельский район"
+  },
+  {
+    "id": 44,
+    "regionId": 3,
+    "addr:district": "Жыткавіцкі раён",
+    "addr:district:be": "Жыткавіцкі раён",
+    "addr:district:ru": "Житковичский район"
+  },
+  {
+    "id": 45,
+    "regionId": 3,
+    "addr:district": "Жлобінскі раён",
+    "addr:district:be": "Жлобінскі раён",
+    "addr:district:ru": "Жлобинский район"
+  },
+  {
+    "id": 46,
+    "regionId": 3,
+    "addr:district": "Калінкавіцкі раён",
+    "addr:district:be": "Калінкавіцкі раён",
+    "addr:district:ru": "Калинковичский район"
+  },
+  {
+    "id": 47,
+    "regionId": 3,
+    "addr:district": "Кармянскі раён",
+    "addr:district:be": "Кармянскі раён",
+    "addr:district:ru": "Кормянский район"
+  },
+  {
+    "id": 48,
+    "regionId": 3,
+    "addr:district": "Лельчыцкі раён",
+    "addr:district:be": "Лельчыцкі раён",
+    "addr:district:ru": "Лельчицкий район"
+  },
+  {
+    "id": 49,
+    "regionId": 3,
+    "addr:district": "Лоеўскі раён",
+    "addr:district:be": "Лоеўскі раён",
+    "addr:district:ru": "Лоевский район"
+  },
+  {
+    "id": 50,
+    "regionId": 3,
+    "addr:district": "Мазырскі раён",
+    "addr:district:be": "Мазырскі раён",
+    "addr:district:ru": "Мозырский район"
+  },
+  {
+    "id": 51,
+    "regionId": 3,
+    "addr:district": "Нараўлянскі раён",
+    "addr:district:be": "Нараўлянскі раён",
+    "addr:district:ru": "Наровлянский район"
+  },
+  {
+    "id": 52,
+    "regionId": 3,
+    "addr:district": "Акцябрскі раён",
+    "addr:district:be": "Акцябрскі раён",
+    "addr:district:ru": "Октябрьский район"
+  },
+  {
+    "id": 53,
+    "regionId": 3,
+    "addr:district": "Петрыкаўскі раён",
+    "addr:district:be": "Петрыкаўскі раён",
+    "addr:district:ru": "Петриковский район"
+  },
+  {
+    "id": 54,
+    "regionId": 3,
+    "addr:district": "Рагачоўскі раён",
+    "addr:district:be": "Рагачоўскі раён",
+    "addr:district:ru": "Рогачёвский район"
+  },
+  {
+    "id": 55,
+    "regionId": 3,
+    "addr:district": "Рэчыцкі раён",
+    "addr:district:be": "Рэчыцкі раён",
+    "addr:district:ru": "Речицкий район"
+  },
+  {
+    "id": 56,
+    "regionId": 3,
+    "addr:district": "Светлагорскі раён",
+    "addr:district:be": "Светлагорскі раён",
+    "addr:district:ru": "Светлогорский район"
+  },
+  {
+    "id": 57,
+    "regionId": 3,
+    "addr:district": "Хойніцкі раён",
+    "addr:district:be": "Хойніцкі раён",
+    "addr:district:ru": "Хойникский район"
+  },
+  {
+    "id": 58,
+    "regionId": 3,
+    "addr:district": "Чачэрскі раён",
+    "addr:district:be": "Чачэрскі раён",
+    "addr:district:ru": "Чечерский район"
+  },
+  {
+    "id": 59,
+    "regionId": 4,
+    "addr:district": "Бераставіцкі раён",
+    "addr:district:be": "Бераставіцкі раён",
+    "addr:district:ru": "Берестовицкий район"
+  },
+  {
+    "id": 60,
+    "regionId": 4,
+    "addr:district": "Ваўкавыскі раён",
+    "addr:district:be": "Ваўкавыскі раён",
+    "addr:district:ru": "Волковысский район"
+  },
+  {
+    "id": 61,
+    "regionId": 4,
+    "addr:district": "Воранаўскі раён",
+    "addr:district:be": "Воранаўскі раён",
+    "addr:district:ru": "Вороновский район"
+  },
+  {
+    "id": 62,
+    "regionId": 4,
+    "addr:district": "Гродзенскі раён",
+    "addr:district:be": "Гродзенскі раён",
+    "addr:district:ru": "Гродненский район"
+  },
+  {
+    "id": 63,
+    "regionId": 4,
+    "addr:district": "Дзятлаўскі раён",
+    "addr:district:be": "Дзятлаўскі раён",
+    "addr:district:ru": "Дятловский район"
+  },
+  {
+    "id": 64,
+    "regionId": 4,
+    "addr:district": "Зэльвенскі раён",
+    "addr:district:be": "Зэльвенскі раён",
+    "addr:district:ru": "Зельвенский район"
+  },
+  {
+    "id": 65,
+    "regionId": 4,
+    "addr:district": "Іўеўскі раён",
+    "addr:district:be": "Іўеўскі раён",
+    "addr:district:ru": "Ивьевский район"
+  },
+  {
+    "id": 66,
+    "regionId": 4,
+    "addr:district": "Карэліцкі раён",
+    "addr:district:be": "Карэліцкі раён",
+    "addr:district:ru": "Кореличский район"
+  },
+  {
+    "id": 67,
+    "regionId": 4,
+    "addr:district": "Лідскі раён",
+    "addr:district:be": "Лідскі раён",
+    "addr:district:ru": "Лидский район"
+  },
+  {
+    "id": 68,
+    "regionId": 4,
+    "addr:district": "Мастоўскі раён",
+    "addr:district:be": "Мастоўскі раён",
+    "addr:district:ru": "Мостовский район"
+  },
+  {
+    "id": 69,
+    "regionId": 4,
+    "addr:district": "Навагрудскі раён",
+    "addr:district:be": "Навагрудскі раён",
+    "addr:district:ru": "Новогрудский район"
+  },
+  {
+    "id": 70,
+    "regionId": 4,
+    "addr:district": "Астравецкі раён",
+    "addr:district:be": "Астравецкі раён",
+    "addr:district:ru": "Островецкий район"
+  },
+  {
+    "id": 71,
+    "regionId": 4,
+    "addr:district": "Ашмянскі раён",
+    "addr:district:be": "Ашмянскі раён",
+    "addr:district:ru": "Ошмянский район"
+  },
+  {
+    "id": 72,
+    "regionId": 4,
+    "addr:district": "Свіслацкі раён",
+    "addr:district:be": "Свіслацкі раён",
+    "addr:district:ru": "Свислочский район"
+  },
+  {
+    "id": 73,
+    "regionId": 4,
+    "addr:district": "Слонімскі раён",
+    "addr:district:be": "Слонімскі раён",
+    "addr:district:ru": "Слонимский район"
+  },
+  {
+    "id": 74,
+    "regionId": 4,
+    "addr:district": "Смаргонскі раён",
+    "addr:district:be": "Смаргонскі раён",
+    "addr:district:ru": "Сморгонский район"
+  },
+  {
+    "id": 75,
+    "regionId": 4,
+    "addr:district": "Шчучынскі раён",
+    "addr:district:be": "Шчучынскі раён",
+    "addr:district:ru": "Щучинский район"
+  },
+  {
+    "id": 76,
+    "regionId": 5,
+    "addr:district": "Барысаўскі раён",
+    "addr:district:be": "Барысаўскі раён",
+    "addr:district:ru": "Борисовский район"
+  },
+  {
+    "id": 77,
+    "regionId": 5,
+    "addr:district": "Бярэзінскі раён",
+    "addr:district:be": "Бярэзінскі раён",
+    "addr:district:ru": "Березинский район"
+  },
+  {
+    "id": 78,
+    "regionId": 5,
+    "addr:district": "Валожынскі раён",
+    "addr:district:be": "Валожынскі раён",
+    "addr:district:ru": "Воложинский район"
+  },
+  {
+    "id": 79,
+    "regionId": 5,
+    "addr:district": "Вілейскі раён",
+    "addr:district:be": "Вілейскі раён",
+    "addr:district:ru": "Вилейский район"
+  },
+  {
+    "id": 80,
+    "regionId": 5,
+    "addr:district": "Дзяржынскі раён",
+    "addr:district:be": "Дзяржынскі раён",
+    "addr:district:ru": "Дзержинский район"
+  },
+  {
+    "id": 81,
+    "regionId": 5,
+    "addr:district": "Капыльскі раён",
+    "addr:district:be": "Капыльскі раён",
+    "addr:district:ru": "Копыльский район"
+  },
+  {
+    "id": 82,
+    "regionId": 5,
+    "addr:district": "Клецкі раён",
+    "addr:district:be": "Клецкі раён",
+    "addr:district:ru": "Клецкий район"
+  },
+  {
+    "id": 83,
+    "regionId": 5,
+    "addr:district": "Крупскі раён",
+    "addr:district:be": "Крупскі раён",
+    "addr:district:ru": "Крупский район"
+  },
+  {
+    "id": 84,
+    "regionId": 5,
+    "addr:district": "Лагойскі раён",
+    "addr:district:be": "Лагойскі раён",
+    "addr:district:ru": "Логойский район"
+  },
+  {
+    "id": 85,
+    "regionId": 5,
+    "addr:district": "Любанскі раён",
+    "addr:district:be": "Любанскі раён",
+    "addr:district:ru": "Любанский район"
+  },
+  {
+    "id": 86,
+    "regionId": 5,
+    "addr:district": "Маладзечанскі раён",
+    "addr:district:be": "Маладзечанскі раён",
+    "addr:district:ru": "Молодечненский район"
+  },
+  {
+    "id": 87,
+    "regionId": 5,
+    "addr:district": "Мінскі раён",
+    "addr:district:be": "Мінскі раён",
+    "addr:district:ru": "Минский район"
+  },
+  {
+    "id": 88,
+    "regionId": 5,
+    "addr:district": "Мядзельскі раён",
+    "addr:district:be": "Мядзельскі раён",
+    "addr:district:ru": "Мядельский район"
+  },
+  {
+    "id": 89,
+    "regionId": 5,
+    "addr:district": "Нясвіжскі раён",
+    "addr:district:be": "Нясвіжскі раён",
+    "addr:district:ru": "Несвижский район"
+  },
+  {
+    "id": 90,
+    "regionId": 5,
+    "addr:district": "Пухавіцкі раён",
+    "addr:district:be": "Пухавіцкі раён",
+    "addr:district:ru": "Пуховичский район"
+  },
+  {
+    "id": 91,
+    "regionId": 5,
+    "addr:district": "Салігорскі раён",
+    "addr:district:be": "Салігорскі раён",
+    "addr:district:ru": "Солигорский район"
+  },
+  {
+    "id": 92,
+    "regionId": 5,
+    "addr:district": "Слуцкі раён",
+    "addr:district:be": "Слуцкі раён",
+    "addr:district:ru": "Слуцкий район"
+  },
+  {
+    "id": 93,
+    "regionId": 5,
+    "addr:district": "Смалявіцкі раён",
+    "addr:district:be": "Смалявіцкі раён",
+    "addr:district:ru": "Смолевичский район"
+  },
+  {
+    "id": 94,
+    "regionId": 5,
+    "addr:district": "Старадарожскі раён",
+    "addr:district:be": "Старадарожскі раён",
+    "addr:district:ru": "Стародорожский район"
+  },
+  {
+    "id": 95,
+    "regionId": 5,
+    "addr:district": "Стаўбцоўскі раён",
+    "addr:district:be": "Стаўбцоўскі раён",
+    "addr:district:ru": "Столбцовский район"
+  },
+  {
+    "id": 96,
+    "regionId": 5,
+    "addr:district": "Уздзенскі раён",
+    "addr:district:be": "Уздзенскі раён",
+    "addr:district:ru": "Узденский район"
+  },
+  {
+    "id": 97,
+    "regionId": 5,
+    "addr:district": "Чэрвеньскі раён",
+    "addr:district:be": "Чэрвеньскі раён",
+    "addr:district:ru": "Червенский район"
+  },
+  {
+    "id": 98,
+    "regionId": 6,
+    "addr:district": "Асіповіцкі раён",
+    "addr:district:be": "Асіповіцкі раён",
+    "addr:district:ru": "Осиповичский район"
+  },
+  {
+    "id": 99,
+    "regionId": 6,
+    "addr:district": "Бабруйскі раён",
+    "addr:district:be": "Бабруйскі раён",
+    "addr:district:ru": "Бобруйский район"
+  },
+  {
+    "id": 100,
+    "regionId": 6,
+    "addr:district": "Бялыніцкі раён",
+    "addr:district:be": "Бялыніцкі раён",
+    "addr:district:ru": "Белыничский район"
+  },
+  {
+    "id": 101,
+    "regionId": 6,
+    "addr:district": "Быхаўскі раён",
+    "addr:district:be": "Быхаўскі раён",
+    "addr:district:ru": "Быховский район"
+  },
+  {
+    "id": 102,
+    "regionId": 6,
+    "addr:district": "Глускі раён",
+    "addr:district:be": "Глускі раён",
+    "addr:district:ru": "Глусский район"
+  },
+  {
+    "id": 103,
+    "regionId": 6,
+    "addr:district": "Горацкі раён",
+    "addr:district:be": "Горацкі раён",
+    "addr:district:ru": "Горецкий район"
+  },
+  {
+    "id": 104,
+    "regionId": 6,
+    "addr:district": "Дрыбінскі раён",
+    "addr:district:be": "Дрыбінскі раён",
+    "addr:district:ru": "Дрибинский район"
+  },
+  {
+    "id": 105,
+    "regionId": 6,
+    "addr:district": "Кіраўскі раён",
+    "addr:district:be": "Кіраўскі раён",
+    "addr:district:ru": "Кировский район"
+  },
+  {
+    "id": 106,
+    "regionId": 6,
+    "addr:district": "Клімавіцкі раён",
+    "addr:district:be": "Клімавіцкі раён",
+    "addr:district:ru": "Климовичский район"
+  },
+  {
+    "id": 107,
+    "regionId": 6,
+    "addr:district": "Клічаўскі раён",
+    "addr:district:be": "Клічаўскі раён",
+    "addr:district:ru": "Кличевский район"
+  },
+  {
+    "id": 108,
+    "regionId": 6,
+    "addr:district": "Касцюковіцкі раён",
+    "addr:district:be": "Касцюковіцкі раён",
+    "addr:district:ru": "Костюковичский район"
+  },
+  {
+    "id": 109,
+    "regionId": 6,
+    "addr:district": "Краснапольскі раён",
+    "addr:district:be": "Краснапольскі раён",
+    "addr:district:ru": "Краснопольский район"
+  },
+  {
+    "id": 110,
+    "regionId": 6,
+    "addr:district": "Крычаўскі раён",
+    "addr:district:be": "Крычаўскі раён",
+    "addr:district:ru": "Кричевский район"
+  },
+  {
+    "id": 111,
+    "regionId": 6,
+    "addr:district": "Круглянскі раён",
+    "addr:district:be": "Круглянскі раён",
+    "addr:district:ru": "Круглянский район"
+  },
+  {
+    "id": 112,
+    "regionId": 6,
+    "addr:district": "Магілёўскі раён",
+    "addr:district:be": "Магілёўскі раён",
+    "addr:district:ru": "Могилёвский район"
+  },
+  {
+    "id": 113,
+    "regionId": 6,
+    "addr:district": "Мсціслаўскі раён",
+    "addr:district:be": "Мсціслаўскі раён",
+    "addr:district:ru": "Мстиславский район"
+  },
+  {
+    "id": 114,
+    "regionId": 6,
+    "addr:district": "Слаўгарадскі раён",
+    "addr:district:be": "Слаўгарадскі раён",
+    "addr:district:ru": "Славгородский район"
+  },
+  {
+    "id": 115,
+    "regionId": 6,
+    "addr:district": "Хоцімскі раён",
+    "addr:district:be": "Хоцімскі раён",
+    "addr:district:ru": "Хотимский район"
+  },
+  {
+    "id": 116,
+    "regionId": 6,
+    "addr:district": "Чавускі раён",
+    "addr:district:be": "Чавускі раён",
+    "addr:district:ru": "Чаусский район"
+  },
+  {
+    "id": 117,
+    "regionId": 6,
+    "addr:district": "Чэрыкаўскі раён",
+    "addr:district:be": "Чэрыкаўскі раён",
+    "addr:district:ru": "Чериковский район"
+  },
+  {
+    "id": 118,
+    "regionId": 6,
+    "addr:district": "Шклоўскі раён",
+    "addr:district:be": "Шклоўскі раён",
+    "addr:district:ru": "Шкловский район"
+  }
+]

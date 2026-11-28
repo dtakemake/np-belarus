@@ -1,0 +1,59 @@
+import { readFile } from "node:fs/promises";
+
+export const districtKeys = [
+  "addr:district",
+  "addr:district:be",
+  "addr:district:ru",
+] as const;
+
+export const districtTagKeys = new Set<string>( districtKeys );
+
+export type District = {
+  id: number;
+  regionId: number;
+  "addr:district": string;
+  "addr:district:be": string;
+  "addr:district:ru": string;
+};
+
+function isRecord ( value: unknown ): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray( value );
+}
+
+function isDistrict ( value: unknown ): value is District {
+  return (
+    isRecord( value ) &&
+    typeof value.id === "number" &&
+    typeof value.regionId === "number" &&
+    districtKeys.every( ( key ) => typeof value[ key ] === "string" )
+  );
+}
+
+export async function loadDistricts (): Promise<Map<string, District[]>> {
+  const data: unknown = JSON.parse(
+    await readFile( "data/np-districts.json", "utf8" ),
+  );
+
+  if ( !Array.isArray( data ) ) {
+    throw new TypeError( "data/np-districts.json должен содержать JSON-массив" );
+  }
+
+  const districtCandidatesByName = new Map<string, District[]>();
+
+  for ( const district of data ) {
+    if ( !isDistrict( district ) ) {
+      throw new TypeError( "Некорректная запись в data/np-districts.json" );
+    }
+
+    for ( const key of districtKeys ) {
+      const candidates = districtCandidatesByName.get( district[ key ] );
+      if ( candidates ) {
+        candidates.push( district );
+      } else {
+        districtCandidatesByName.set( district[ key ], [ district ] );
+      }
+    }
+  }
+
+  return districtCandidatesByName;
+}
