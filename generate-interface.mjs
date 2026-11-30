@@ -11,6 +11,16 @@ if (!Array.isArray(data)) {
 }
 
 const records = data.filter(isRecord);
+
+// для типа объекта - объединение строковых литеральных типов
+const placeValues = [
+  ...new Set(
+    records
+      .map((record) => record.place)
+      .filter((value) => typeof value === "string"),
+  ),
+].sort();
+
 const structuralFields = new Set([
   "id",
   "lon",
@@ -30,7 +40,14 @@ for (const record of records) {
 }
 const settlementFields = [...fieldKeys]
   .sort()
-  .map((key) => `  ${JSON.stringify(key)}?: string;`);
+  .map((key) => {
+    const type =
+      key === "place"
+        ? placeValues.map((value) => JSON.stringify(value)).join(" | ") || "never"
+        : "string";
+
+    return `  ${JSON.stringify(key)}?: ${type};`;
+  });
 
 const lines = [
   "export interface Settlement {",
