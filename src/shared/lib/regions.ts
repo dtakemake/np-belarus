@@ -15,10 +15,12 @@ export type Region = {
   "addr:region:ru": string;
 };
 
+/** Checks whether a value is a non-array object. */
 function isRecord ( value: unknown ): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray( value );
 }
 
+/** Validates the fields required for a region dictionary entry. */
 function isRegion ( value: unknown ): value is Region {
   return (
     isRecord( value ) &&
@@ -27,6 +29,7 @@ function isRegion ( value: unknown ): value is Region {
   );
 }
 
+/** Loads regions indexed by each supported name variant. */
 export async function loadRegions (): Promise<Map<string, number>> {
   const data: unknown = JSON.parse(
     await readFile( "data/np-regions.json", "utf8" ),

@@ -16,10 +16,12 @@ export type District = {
   "addr:district:ru": string;
 };
 
+/** Checks whether a value is a non-array object. */
 function isRecord ( value: unknown ): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray( value );
 }
 
+/** Validates the fields required for a district dictionary entry. */
 function isDistrict ( value: unknown ): value is District {
   return (
     isRecord( value ) &&
@@ -29,6 +31,7 @@ function isDistrict ( value: unknown ): value is District {
   );
 }
 
+/** Loads districts indexed by each supported name variant. */
 export async function loadDistricts (): Promise<Map<string, District[]>> {
   const data: unknown = JSON.parse(
     await readFile( "data/np-districts.json", "utf8" ),

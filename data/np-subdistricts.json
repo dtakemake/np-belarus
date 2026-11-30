@@ -1,0 +1,6258 @@
+[
+  {
+    "id": 1,
+    "regionId": 1,
+    "districtId": 1,
+    "addr:subdistrict": "Вольнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Вольнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вольновский сельский Совет"
+  },
+  {
+    "id": 2,
+    "regionId": 1,
+    "districtId": 1,
+    "addr:subdistrict": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Городищанский сельский Совет"
+  },
+  {
+    "id": 3,
+    "regionId": 1,
+    "districtId": 1,
+    "addr:subdistrict": "Жамчужненскі сельскі Савет",
+    "addr:subdistrict:be": "Жамчужненскі сельскі Савет",
+    "addr:subdistrict:ru": "Жемчужненский сельский Совет"
+  },
+  {
+    "id": 4,
+    "regionId": 1,
+    "districtId": 1,
+    "addr:subdistrict": "Малахавецкі сельскі Савет",
+    "addr:subdistrict:be": "Малахавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Малахавецкий сельский Совет"
+  },
+  {
+    "id": 5,
+    "regionId": 1,
+    "districtId": 1,
+    "addr:subdistrict": "Пачапаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пачапаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Почаповский сельский Совет"
+  },
+  {
+    "id": 6,
+    "regionId": 1,
+    "districtId": 2,
+    "addr:subdistrict": "Дамачаўскі сельскі Савет",
+    "addr:subdistrict:be": "Дамачаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Домачевский сельский Совет"
+  },
+  {
+    "id": 7,
+    "regionId": 1,
+    "districtId": 2,
+    "addr:subdistrict": "Клейнікаўскі сельскі Савет",
+    "addr:subdistrict:be": "Клейнікаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Клейниковский сельский Совет"
+  },
+  {
+    "id": 8,
+    "regionId": 1,
+    "districtId": 2,
+    "addr:subdistrict": "Тамашоўскі сельскі Савет",
+    "addr:subdistrict:be": "Тамашоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Тамашовский сельский Совет"
+  },
+  {
+    "id": 9,
+    "regionId": 1,
+    "districtId": 2,
+    "addr:subdistrict": "Чарнаўчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Чарнаўчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Черновичский сельский Совет"
+  },
+  {
+    "id": 10,
+    "regionId": 1,
+    "districtId": 2,
+    "addr:subdistrict": "Чэрнінскі сельскі Савет",
+    "addr:subdistrict:be": "Чэрнінскі сельскі Савет",
+    "addr:subdistrict:ru": "Чернинский сельский Совет"
+  },
+  {
+    "id": 11,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Бярозаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бярозаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Берёзовский сельский Совет"
+  },
+  {
+    "id": 12,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Здзітаўскі сельскі Савет",
+    "addr:subdistrict:be": "Здзітаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Здзитовский сельский Совет"
+  },
+  {
+    "id": 13,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Першамайскі сельскі Савет",
+    "addr:subdistrict:be": "Першамайскі сельскі Савет",
+    "addr:subdistrict:ru": "Первомайский сельский Совет"
+  },
+  {
+    "id": 14,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Пескаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пескаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Песковский сельский Совет"
+  },
+  {
+    "id": 15,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Спораўскі сельскі Савет",
+    "addr:subdistrict:be": "Спораўскі сельскі Савет",
+    "addr:subdistrict:ru": "Споровский сельский Совет"
+  },
+  {
+    "id": 16,
+    "regionId": 1,
+    "districtId": 3,
+    "addr:subdistrict": "Сігневіцкі сельскі Савет",
+    "addr:subdistrict:be": "Сігневіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Сигневичский сельский Совет"
+  },
+  {
+    "id": 17,
+    "regionId": 1,
+    "districtId": 4,
+    "addr:subdistrict": "Любашаўскі сельскі Савет",
+    "addr:subdistrict:be": "Любашаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Любашовский сельский Совет"
+  },
+  {
+    "id": 18,
+    "regionId": 1,
+    "districtId": 5,
+    "addr:subdistrict": "Антопальскі сельскі Савет",
+    "addr:subdistrict:be": "Антопальскі сельскі Савет",
+    "addr:subdistrict:ru": "Антопольский сельский Совет"
+  },
+  {
+    "id": 19,
+    "regionId": 1,
+    "districtId": 5,
+    "addr:subdistrict": "Асавецкі сельскі Савет",
+    "addr:subdistrict:be": "Асавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Асовецкий сельский Совет"
+  },
+  {
+    "id": 20,
+    "regionId": 1,
+    "districtId": 5,
+    "addr:subdistrict": "Брашэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Брашэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Брашевичский сельский Совет"
+  },
+  {
+    "id": 21,
+    "regionId": 1,
+    "districtId": 5,
+    "addr:subdistrict": "Вулькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Вулькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вульковский сельский Совет"
+  },
+  {
+    "id": 22,
+    "regionId": 1,
+    "districtId": 6,
+    "addr:subdistrict": "Азяцкі сельскі Савет",
+    "addr:subdistrict:be": "Азяцкі сельскі Савет",
+    "addr:subdistrict:ru": "Асяцкий сельский Совет"
+  },
+  {
+    "id": 23,
+    "regionId": 1,
+    "districtId": 6,
+    "addr:subdistrict": "Сцяпанкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Сцяпанкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Степанковский сельский Совет"
+  },
+  {
+    "id": 24,
+    "regionId": 1,
+    "districtId": 6,
+    "addr:subdistrict": "Хмелеўскі сельскі Савет",
+    "addr:subdistrict:be": "Хмелеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Хмелевский сельский Совет"
+  },
+  {
+    "id": 25,
+    "regionId": 1,
+    "districtId": 7,
+    "addr:subdistrict": "Моладаўскі сельскі Савет",
+    "addr:subdistrict:be": "Моладаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Молодовский сельский Совет"
+  },
+  {
+    "id": 26,
+    "regionId": 1,
+    "districtId": 7,
+    "addr:subdistrict": "Рудскі сельскі Савет",
+    "addr:subdistrict:be": "Рудскі сельскі Савет",
+    "addr:subdistrict:ru": "Рудский сельский Совет"
+  },
+  {
+    "id": 27,
+    "regionId": 1,
+    "districtId": 8,
+    "addr:subdistrict": "Быценскі сельскі Савет",
+    "addr:subdistrict:be": "Быценскі сельскі Савет",
+    "addr:subdistrict:ru": "Биценский сельский Совет"
+  },
+  {
+    "id": 28,
+    "regionId": 1,
+    "districtId": 8,
+    "addr:subdistrict": "Квасевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Квасевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Квасевичский сельский Совет"
+  },
+  {
+    "id": 29,
+    "regionId": 1,
+    "districtId": 8,
+    "addr:subdistrict": "Рэчкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Рэчкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Речковский сельский Совет"
+  },
+  {
+    "id": 30,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Агародніцкі сельскі Савет",
+    "addr:subdistrict:be": "Агародніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Огородницкий сельский Совет"
+  },
+  {
+    "id": 31,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Воўчынскі сельскі Савет",
+    "addr:subdistrict:be": "Воўчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Волчинский сельский Совет"
+  },
+  {
+    "id": 32,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Відамлянскі сельскі Савет",
+    "addr:subdistrict:be": "Відамлянскі сельскі Савет",
+    "addr:subdistrict:ru": "Видомлянский сельский Совет"
+  },
+  {
+    "id": 33,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Дзмітровіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзмітровіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дмитровичский сельский Совет"
+  },
+  {
+    "id": 34,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Камянюцкі сельскі Савет",
+    "addr:subdistrict:be": "Камянюцкі сельскі Савет",
+    "addr:subdistrict:ru": "Каменецкий сельский Совет"
+  },
+  {
+    "id": 35,
+    "regionId": 1,
+    "districtId": 9,
+    "addr:subdistrict": "Рэчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Рэчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Речицкий сельский Совет"
+  },
+  {
+    "id": 36,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Астроміцкі сельскі Савет",
+    "addr:subdistrict:be": "Астроміцкі сельскі Савет",
+    "addr:subdistrict:ru": "Астромичский сельский Совет"
+  },
+  {
+    "id": 37,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:ru": "Городецкий сельский Совет"
+  },
+  {
+    "id": 38,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Дзівінскі сельскі Савет",
+    "addr:subdistrict:be": "Дзівінскі сельскі Савет",
+    "addr:subdistrict:ru": "Дивинский сельский Совет"
+  },
+  {
+    "id": 39,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Залескі сельскі Савет",
+    "addr:subdistrict:be": "Залескі сельскі Савет",
+    "addr:subdistrict:ru": "Залесский сельский Совет"
+  },
+  {
+    "id": 40,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 41,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Тэвельскі сельскі Савет",
+    "addr:subdistrict:be": "Тэвельскі сельскі Савет",
+    "addr:subdistrict:ru": "Тевельский сельский Совет"
+  },
+  {
+    "id": 42,
+    "regionId": 1,
+    "districtId": 10,
+    "addr:subdistrict": "Хідрынскі сельскі Савет",
+    "addr:subdistrict:be": "Хідрынскі сельскі Савет",
+    "addr:subdistrict:ru": "Хидринский сельский Совет"
+  },
+  {
+    "id": 43,
+    "regionId": 1,
+    "districtId": 11,
+    "addr:subdistrict": "Дзятлавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзятлавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дятловичский сельский Совет"
+  },
+  {
+    "id": 44,
+    "regionId": 1,
+    "districtId": 11,
+    "addr:subdistrict": "Лахвенскі сельскі Савет",
+    "addr:subdistrict:be": "Лахвенскі сельскі Савет",
+    "addr:subdistrict:ru": "Лахвенский сельский Совет"
+  },
+  {
+    "id": 45,
+    "regionId": 1,
+    "districtId": 11,
+    "addr:subdistrict": "Сінкевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Сінкевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Синкевичский сельский Совет"
+  },
+  {
+    "id": 46,
+    "regionId": 1,
+    "districtId": 12,
+    "addr:subdistrict": "Ганчароўскі сельскі Савет",
+    "addr:subdistrict:be": "Ганчароўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гончаровский сельский Совет"
+  },
+  {
+    "id": 47,
+    "regionId": 1,
+    "districtId": 12,
+    "addr:subdistrict": "Крывошынскі сельскі Савет",
+    "addr:subdistrict:be": "Крывошынскі сельскі Савет",
+    "addr:subdistrict:ru": "Кривошинский сельский Совет"
+  },
+  {
+    "id": 48,
+    "regionId": 1,
+    "districtId": 12,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 49,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Бабрыкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Бабрыкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бобриковский сельский Совет"
+  },
+  {
+    "id": 50,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Городищанский сельский Совет"
+  },
+  {
+    "id": 51,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Загародскі сельскі Савет",
+    "addr:subdistrict:be": "Загародскі сельскі Савет",
+    "addr:subdistrict:ru": "Загородский сельский Совет"
+  },
+  {
+    "id": 52,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Лапацінскі сельскі Савет",
+    "addr:subdistrict:be": "Лапацінскі сельскі Савет",
+    "addr:subdistrict:ru": "Лапацинский сельский Совет"
+  },
+  {
+    "id": 53,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Ласіцкі сельскі Савет",
+    "addr:subdistrict:be": "Ласіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ласицкий сельский Совет"
+  },
+  {
+    "id": 54,
+    "regionId": 1,
+    "districtId": 14,
+    "addr:subdistrict": "Малоткавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Малоткавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Малотковичский сельский Совет"
+  },
+  {
+    "id": 55,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Велікасельскі сельскі Савет",
+    "addr:subdistrict:be": "Велікасельскі сельскі Савет",
+    "addr:subdistrict:ru": "Великосельский сельский Совет"
+  },
+  {
+    "id": 56,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Лінаўскі сельскі Савет",
+    "addr:subdistrict:be": "Лінаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Линовский сельский Совет"
+  },
+  {
+    "id": 57,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Мокраўскі сельскі Савет",
+    "addr:subdistrict:be": "Мокраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Мокровский сельский Совет"
+  },
+  {
+    "id": 58,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Ружанскі сельскі Савет",
+    "addr:subdistrict:be": "Ружанскі сельскі Савет",
+    "addr:subdistrict:ru": "Ружанский сельский Совет"
+  },
+  {
+    "id": 59,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Сухопальскі сельскі Савет",
+    "addr:subdistrict:be": "Сухопальскі сельскі Савет",
+    "addr:subdistrict:ru": "Сухопольский сельский Совет"
+  },
+  {
+    "id": 60,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Хараўскі сельскі Савет",
+    "addr:subdistrict:be": "Хараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Харовский сельский Совет"
+  },
+  {
+    "id": 61,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Шаняўскі сельскі Савет",
+    "addr:subdistrict:be": "Шаняўскі сельскі Савет",
+    "addr:subdistrict:ru": "Шанявский сельский Совет"
+  },
+  {
+    "id": 62,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Шарашэўскі сельскі Савет",
+    "addr:subdistrict:be": "Шарашэўскі сельскі Савет",
+    "addr:subdistrict:ru": "Шорошевский сельский Совет"
+  },
+  {
+    "id": 63,
+    "regionId": 1,
+    "districtId": 15,
+    "addr:subdistrict": "Шчарчоўскі сельскі Савет",
+    "addr:subdistrict:be": "Шчарчоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Щерчовский сельский Совет"
+  },
+  {
+    "id": 64,
+    "regionId": 1,
+    "districtId": 16,
+    "addr:subdistrict": "Відзіборскі сельскі Савет",
+    "addr:subdistrict:be": "Відзіборскі сельскі Савет",
+    "addr:subdistrict:ru": "Видзиборский сельский Совет"
+  },
+  {
+    "id": 65,
+    "regionId": 1,
+    "districtId": 16,
+    "addr:subdistrict": "Глінкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Глінкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Глинковский сельский Совет"
+  },
+  {
+    "id": 66,
+    "regionId": 1,
+    "districtId": 16,
+    "addr:subdistrict": "Рухчанскі сельскі Савет",
+    "addr:subdistrict:be": "Рухчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Рухчанский сельский Совет"
+  },
+  {
+    "id": 67,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Астровенскі сельскі Савет",
+    "addr:subdistrict:be": "Астровенскі сельскі Савет",
+    "addr:subdistrict:ru": "Островенский сельский Совет"
+  },
+  {
+    "id": 68,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Бачэйкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бачэйкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бачейковский сельский Совет"
+  },
+  {
+    "id": 69,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Бешанковіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бешанковіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бешенковичский сельский Совет"
+  },
+  {
+    "id": 70,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Верхнякрывінскі сельскі Савет",
+    "addr:subdistrict:be": "Верхнякрывінскі сельскі Савет",
+    "addr:subdistrict:ru": "Верхнекривинский сельский Совет"
+  },
+  {
+    "id": 71,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Вярхоўскі сельскі Савет",
+    "addr:subdistrict:be": "Вярхоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Верховский сельский Совет"
+  },
+  {
+    "id": 72,
+    "regionId": 2,
+    "districtId": 17,
+    "addr:subdistrict": "Соржыцкі сельскі Савет",
+    "addr:subdistrict:be": "Соржыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Соржинский сельский Совет"
+  },
+  {
+    "id": 73,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Ахрэмавецкі сельскі Савет",
+    "addr:subdistrict:be": "Ахрэмавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Ахремовецкий сельский Совет"
+  },
+  {
+    "id": 74,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Відзаўскі сельскі Савет",
+    "addr:subdistrict:be": "Відзаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Видзовский сельский Совет"
+  },
+  {
+    "id": 75,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Далёкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Далёкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Далёковский сельский Совет"
+  },
+  {
+    "id": 76,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Друеўскі сельскі Савет",
+    "addr:subdistrict:be": "Друеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Друевский сельский Совет"
+  },
+  {
+    "id": 77,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Мяжанскі сельскі Савет",
+    "addr:subdistrict:be": "Мяжанскі сельскі Савет",
+    "addr:subdistrict:ru": "Межанский сельский Совет"
+  },
+  {
+    "id": 78,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Опсаўскі сельскі Савет",
+    "addr:subdistrict:be": "Опсаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Опсовый сельский Совет"
+  },
+  {
+    "id": 79,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Плюскі сельскі Савет",
+    "addr:subdistrict:be": "Плюскі сельскі Савет",
+    "addr:subdistrict:ru": "Плюский сельский Совет"
+  },
+  {
+    "id": 80,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Слабодкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Слабодкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободковский сельский Совет"
+  },
+  {
+    "id": 81,
+    "regionId": 2,
+    "districtId": 18,
+    "addr:subdistrict": "Цяцеркаўскі сельскі Савет",
+    "addr:subdistrict:be": "Цяцеркаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Тетерковский сельский Совет"
+  },
+  {
+    "id": 82,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Асвейскі сельскі Савет",
+    "addr:subdistrict:be": "Асвейскі сельскі Савет",
+    "addr:subdistrict:ru": "Асвейский сельский Совет"
+  },
+  {
+    "id": 83,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Боркавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Боркавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Боркавичский сельский Совет"
+  },
+  {
+    "id": 84,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Бялькоўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Бялькоўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Беляковщинский сельский Совет"
+  },
+  {
+    "id": 85,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Бігосаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бігосаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бигосовский сельский Совет"
+  },
+  {
+    "id": 86,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Валынецкі сельскі Савет",
+    "addr:subdistrict:be": "Валынецкі сельскі Савет",
+    "addr:subdistrict:ru": "Волынецкий сельский Совет"
+  },
+  {
+    "id": 87,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Каханавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Каханавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Кохановичский сельский Совет"
+  },
+  {
+    "id": 88,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Сарʼянскі сельскі Савет",
+    "addr:subdistrict:be": "Сарʼянскі сельскі Савет",
+    "addr:subdistrict:ru": "Сарʼянский сельский Совет"
+  },
+  {
+    "id": 89,
+    "regionId": 2,
+    "districtId": 19,
+    "addr:subdistrict": "Шайтараўскі сельскі Савет",
+    "addr:subdistrict:be": "Шайтараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Шайтаровский сельский Совет"
+  },
+  {
+    "id": 90,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:be": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:ru": "Октябрьский сельский Совет"
+  },
+  {
+    "id": 91,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Бабініцкі сельскі Савет",
+    "addr:subdistrict:be": "Бабініцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бабиницкий сельский Совет"
+  },
+  {
+    "id": 92,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Варонаўскі сельскі Савет",
+    "addr:subdistrict:be": "Варонаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вороновский сельский Совет"
+  },
+  {
+    "id": 93,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Вымнянскі сельскі Савет",
+    "addr:subdistrict:be": "Вымнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Вымнянский сельский Совет"
+  },
+  {
+    "id": 94,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Задуброўскі сельскі Савет",
+    "addr:subdistrict:be": "Задуброўскі сельскі Савет",
+    "addr:subdistrict:ru": "Задубровский сельский Совет"
+  },
+  {
+    "id": 95,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Запольскі сельскі Савет",
+    "addr:subdistrict:be": "Запольскі сельскі Савет",
+    "addr:subdistrict:ru": "Запольский сельский Совет"
+  },
+  {
+    "id": 96,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Заронаўскі сельскі Савет",
+    "addr:subdistrict:be": "Заронаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Зароновский сельский Совет"
+  },
+  {
+    "id": 97,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Курынскі сельскі Савет",
+    "addr:subdistrict:be": "Курынскі сельскі Савет",
+    "addr:subdistrict:ru": "Куринский сельский Совет"
+  },
+  {
+    "id": 98,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Лятчанскі сельскі Савет",
+    "addr:subdistrict:be": "Лятчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Латчанский сельский Совет"
+  },
+  {
+    "id": 99,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Мазалаўскі сельскі Савет",
+    "addr:subdistrict:be": "Мазалаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Мозаловский сельский Совет"
+  },
+  {
+    "id": 100,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Ноўкінскі сельскі Савет",
+    "addr:subdistrict:be": "Ноўкінскі сельскі Савет",
+    "addr:subdistrict:ru": "Новкинский сельский Совет"
+  },
+  {
+    "id": 101,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Тулаўскі сельскі Савет",
+    "addr:subdistrict:be": "Тулаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Туловский сельский Совет"
+  },
+  {
+    "id": 102,
+    "regionId": 2,
+    "districtId": 20,
+    "addr:subdistrict": "Шапечынскі сельскі Савет",
+    "addr:subdistrict:be": "Шапечынскі сельскі Савет",
+    "addr:subdistrict:ru": "Шапечинский сельский Совет"
+  },
+  {
+    "id": 103,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Абрубскі сельскі Савет",
+    "addr:subdistrict:be": "Абрубскі сельскі Савет",
+    "addr:subdistrict:ru": "Абрубский сельский Совет"
+  },
+  {
+    "id": 104,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Азярэцкі сельскі Савет",
+    "addr:subdistrict:be": "Азярэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Озерецкий сельский Совет"
+  },
+  {
+    "id": 105,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Галубіцкі сельскі Савет",
+    "addr:subdistrict:be": "Галубіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Голубичский сельский Совет"
+  },
+  {
+    "id": 106,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Залескі сельскі Савет",
+    "addr:subdistrict:be": "Залескі сельскі Савет",
+    "addr:subdistrict:ru": "Залесский сельский Совет"
+  },
+  {
+    "id": 107,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Зябкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Зябкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Зябковский сельский Совет"
+  },
+  {
+    "id": 108,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Карабоўскі сельскі Савет",
+    "addr:subdistrict:be": "Карабоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Корабовский сельский Совет"
+  },
+  {
+    "id": 109,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Ломашаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ломашаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ломашовский сельский Совет"
+  },
+  {
+    "id": 110,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Падсвільскі сельскі Савет",
+    "addr:subdistrict:be": "Падсвільскі сельскі Савет",
+    "addr:subdistrict:ru": "Подсвильский сельский Совет"
+  },
+  {
+    "id": 111,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Пліскі сельскі Савет",
+    "addr:subdistrict:be": "Пліскі сельскі Савет",
+    "addr:subdistrict:ru": "Плинский сельский Совет"
+  },
+  {
+    "id": 112,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Празароцкі сельскі Савет",
+    "addr:subdistrict:be": "Празароцкі сельскі Савет",
+    "addr:subdistrict:ru": "Прозорецкий сельский Совет"
+  },
+  {
+    "id": 113,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Псуеўскі сельскі Савет",
+    "addr:subdistrict:be": "Псуеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Псуевский сельский Совет"
+  },
+  {
+    "id": 114,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Удзелаўскі сельскі Савет",
+    "addr:subdistrict:be": "Удзелаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Уделовский сельский Совет"
+  },
+  {
+    "id": 115,
+    "regionId": 2,
+    "districtId": 21,
+    "addr:subdistrict": "Узрэцкі сельскі Савет",
+    "addr:subdistrict:be": "Узрэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Узрецкий сельский Совет"
+  },
+  {
+    "id": 116,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Бычыхінскі сельскі Савет",
+    "addr:subdistrict:be": "Бычыхінскі сельскі Савет",
+    "addr:subdistrict:ru": "Бычихинский сельский Совет"
+  },
+  {
+    "id": 117,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Вайханскі сельскі Савет",
+    "addr:subdistrict:be": "Вайханскі сельскі Савет",
+    "addr:subdistrict:ru": "Вайханский сельский Совет"
+  },
+  {
+    "id": 118,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Віраўлянскі сельскі Савет",
+    "addr:subdistrict:be": "Віраўлянскі сельскі Савет",
+    "addr:subdistrict:ru": "Вировлянский сельский Совет"
+  },
+  {
+    "id": 119,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Даўгапольскі сельскі Савет",
+    "addr:subdistrict:be": "Даўгапольскі сельскі Савет",
+    "addr:subdistrict:ru": "Долгопольский сельский Совет"
+  },
+  {
+    "id": 120,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Езярышчанскі сельскі Савет",
+    "addr:subdistrict:be": "Езярышчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Езеришанский сельский Совет"
+  },
+  {
+    "id": 121,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Мяжанскі сельскі Савет",
+    "addr:subdistrict:be": "Мяжанскі сельскі Савет",
+    "addr:subdistrict:ru": "Межанский сельский Совет"
+  },
+  {
+    "id": 122,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Пальмінскі сельскі Савет",
+    "addr:subdistrict:be": "Пальмінскі сельскі Савет",
+    "addr:subdistrict:ru": "Пальминский сельский Совет"
+  },
+  {
+    "id": 123,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Першамайскі сельскі Савет",
+    "addr:subdistrict:be": "Першамайскі сельскі Савет",
+    "addr:subdistrict:ru": "Первомайский сельский Совет"
+  },
+  {
+    "id": 124,
+    "regionId": 2,
+    "districtId": 22,
+    "addr:subdistrict": "Стадолішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Стадолішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Стадолищанский сельский Совет"
+  },
+  {
+    "id": 125,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Бягомльскі сельскі Савет",
+    "addr:subdistrict:be": "Бягомльскі сельскі Савет",
+    "addr:subdistrict:ru": "Бегомльский сельский Совет"
+  },
+  {
+    "id": 126,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Бярозкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бярозкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Берёзковский сельский Совет"
+  },
+  {
+    "id": 127,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Бярэзінскі сельскі Савет",
+    "addr:subdistrict:be": "Бярэзінскі сельскі Савет",
+    "addr:subdistrict:ru": "Березинский сельский Совет"
+  },
+  {
+    "id": 128,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Валкалацкі сельскі Савет",
+    "addr:subdistrict:be": "Валкалацкі сельскі Савет",
+    "addr:subdistrict:ru": "Валкалацкий сельский Совет"
+  },
+  {
+    "id": 129,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Крулеўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Крулеўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Крулевщинский сельский Совет"
+  },
+  {
+    "id": 130,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Крыпульскі сельскі Савет",
+    "addr:subdistrict:be": "Крыпульскі сельскі Савет",
+    "addr:subdistrict:ru": "Крыпульский сельский Совет"
+  },
+  {
+    "id": 131,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Парафʼянаўскі сельскі Савет",
+    "addr:subdistrict:be": "Парафʼянаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Парафьяновский сельский Совет"
+  },
+  {
+    "id": 132,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Порплішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Порплішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Порплищанский сельский Совет"
+  },
+  {
+    "id": 133,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Сітцаўскі сельскі Савет",
+    "addr:subdistrict:be": "Сітцаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ситцевый сельский Совет"
+  },
+  {
+    "id": 134,
+    "regionId": 2,
+    "districtId": 23,
+    "addr:subdistrict": "Тумілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Тумілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Тумиловичский сельский Совет"
+  },
+  {
+    "id": 135,
+    "regionId": 2,
+    "districtId": 24,
+    "addr:subdistrict": "Асінторфскі сельскі Савет",
+    "addr:subdistrict:be": "Асінторфскі сельскі Савет",
+    "addr:subdistrict:ru": "Асинторфский сельский Совет"
+  },
+  {
+    "id": 136,
+    "regionId": 2,
+    "districtId": 24,
+    "addr:subdistrict": "Дабрынскі сельскі Савет",
+    "addr:subdistrict:be": "Дабрынскі сельскі Савет",
+    "addr:subdistrict:ru": "Добринский сельский Совет"
+  },
+  {
+    "id": 137,
+    "regionId": 2,
+    "districtId": 24,
+    "addr:subdistrict": "Зарубскі сельскі Савет",
+    "addr:subdistrict:be": "Зарубскі сельскі Савет",
+    "addr:subdistrict:ru": "Зарубский сельский Совет"
+  },
+  {
+    "id": 138,
+    "regionId": 2,
+    "districtId": 24,
+    "addr:subdistrict": "Маласавінскі сельскі Савет",
+    "addr:subdistrict:be": "Маласавінскі сельскі Савет",
+    "addr:subdistrict:ru": "Малосавинский сельский Совет"
+  },
+  {
+    "id": 139,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Бабінавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бабінавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бабиновичский сельский Совет"
+  },
+  {
+    "id": 140,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Веляшковіцкі сельскі Савет",
+    "addr:subdistrict:be": "Веляшковіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Велешковичский сельский Совет"
+  },
+  {
+    "id": 141,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Дабрамыслінскі сельскі Савет",
+    "addr:subdistrict:be": "Дабрамыслінскі сельскі Савет",
+    "addr:subdistrict:ru": "Добромысльский сельский Совет"
+  },
+  {
+    "id": 142,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Крынкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Крынкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Крынковский сельский Совет"
+  },
+  {
+    "id": 143,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Лёзненскі сельскі Савет",
+    "addr:subdistrict:be": "Лёзненскі сельскі Савет",
+    "addr:subdistrict:ru": "Лёзненский сельский Совет"
+  },
+  {
+    "id": 144,
+    "regionId": 2,
+    "districtId": 25,
+    "addr:subdistrict": "Яськаўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Яськаўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Яськовщинский сельский Совет"
+  },
+  {
+    "id": 145,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Баброўскі сельскі Савет",
+    "addr:subdistrict:be": "Баброўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бобровский сельский Совет"
+  },
+  {
+    "id": 146,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Валосавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Валосавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Волосевичский сельский Совет"
+  },
+  {
+    "id": 147,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Горскі сельскі Савет",
+    "addr:subdistrict:be": "Горскі сельскі Савет",
+    "addr:subdistrict:ru": "Горский сельский Совет"
+  },
+  {
+    "id": 148,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Каменскі сельскі Савет",
+    "addr:subdistrict:be": "Каменскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменский сельский Совет"
+  },
+  {
+    "id": 149,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Лепельскі сельскі Савет",
+    "addr:subdistrict:be": "Лепельскі сельскі Савет",
+    "addr:subdistrict:ru": "Лепельский сельский Совет"
+  },
+  {
+    "id": 150,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Слабадскі сельскі Савет",
+    "addr:subdistrict:be": "Слабадскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободской сельский Совет"
+  },
+  {
+    "id": 151,
+    "regionId": 2,
+    "districtId": 26,
+    "addr:subdistrict": "Стайскі сельскі Савет",
+    "addr:subdistrict:be": "Стайскі сельскі Савет",
+    "addr:subdistrict:ru": "Стайский сельский Совет"
+  },
+  {
+    "id": 152,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Завуццеўскі сельскі Савет",
+    "addr:subdistrict:be": "Завуццеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Завуццевский сельский Совет"
+  },
+  {
+    "id": 153,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Мёрскі сельскі Савет",
+    "addr:subdistrict:be": "Мёрскі сельскі Савет",
+    "addr:subdistrict:ru": "Морской сельский Совет"
+  },
+  {
+    "id": 154,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Мікалаёўскі сельскі Савет",
+    "addr:subdistrict:be": "Мікалаёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Николаёвский сельский Совет"
+  },
+  {
+    "id": 155,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Новапагосцкі сельскі Савет",
+    "addr:subdistrict:be": "Новапагосцкі сельскі Савет",
+    "addr:subdistrict:ru": "Новопогостский сельский Совет"
+  },
+  {
+    "id": 156,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Павяцкі сельскі Савет",
+    "addr:subdistrict:be": "Павяцкі сельскі Савет",
+    "addr:subdistrict:ru": "Павяцкий сельский Совет"
+  },
+  {
+    "id": 157,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Перабродскі сельскі Савет",
+    "addr:subdistrict:be": "Перабродскі сельскі Савет",
+    "addr:subdistrict:ru": "Перебродский сельский Совет"
+  },
+  {
+    "id": 158,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Туркоўскі сельскі Савет",
+    "addr:subdistrict:be": "Туркоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Турковский сельский Совет"
+  },
+  {
+    "id": 159,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Узмёнскі сельскі Савет",
+    "addr:subdistrict:be": "Узмёнскі сельскі Савет",
+    "addr:subdistrict:ru": "Узменский сельский Совет"
+  },
+  {
+    "id": 160,
+    "regionId": 2,
+    "districtId": 27,
+    "addr:subdistrict": "Язненскі сельскі Савет",
+    "addr:subdistrict:be": "Язненскі сельскі Савет",
+    "addr:subdistrict:ru": "Язненский сельский Совет"
+  },
+  {
+    "id": 161,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Арэхаўскі сельскі Савет",
+    "addr:subdistrict:be": "Арэхаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ореховский сельский Совет"
+  },
+  {
+    "id": 162,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Бабініцкі сельскі Савет",
+    "addr:subdistrict:be": "Бабініцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бабиницкий сельский Совет"
+  },
+  {
+    "id": 163,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Барздоўскі сельскі Савет",
+    "addr:subdistrict:be": "Барздоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Барздовский сельский Совет"
+  },
+  {
+    "id": 164,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Вусценскі сельскі Савет",
+    "addr:subdistrict:be": "Вусценскі сельскі Савет",
+    "addr:subdistrict:ru": "Вусценский сельский Совет"
+  },
+  {
+    "id": 165,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Высокаўскі сельскі Савет",
+    "addr:subdistrict:be": "Высокаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Высоковский сельский Совет"
+  },
+  {
+    "id": 166,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Забалацкі сельскі Савет",
+    "addr:subdistrict:be": "Забалацкі сельскі Савет",
+    "addr:subdistrict:ru": "Забалацкий сельский Совет"
+  },
+  {
+    "id": 167,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Задроўеўскі сельскі Савет",
+    "addr:subdistrict:be": "Задроўеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Задровьевский сельский Совет"
+  },
+  {
+    "id": 168,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Зубаўскі сельскі Савет",
+    "addr:subdistrict:be": "Зубаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Зубовский сельский Совет"
+  },
+  {
+    "id": 169,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Зубрэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Зубрэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Зубревичский сельский Совет"
+  },
+  {
+    "id": 170,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Межаўскі сельскі Савет",
+    "addr:subdistrict:be": "Межаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Межовский сельский Совет"
+  },
+  {
+    "id": 171,
+    "regionId": 2,
+    "districtId": 28,
+    "addr:subdistrict": "Пішчалаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пішчалаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Пищаловский сельский Совет"
+  },
+  {
+    "id": 172,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Варапаеўскі сельскі Савет",
+    "addr:subdistrict:be": "Варапаеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Воропаевский сельский Совет"
+  },
+  {
+    "id": 173,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Дунілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дунілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дуниловичский сельский Совет"
+  },
+  {
+    "id": 174,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Казлоўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Казлоўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Козловщинский сельский Совет"
+  },
+  {
+    "id": 175,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Камайскі сельскі Савет",
+    "addr:subdistrict:be": "Камайскі сельскі Савет",
+    "addr:subdistrict:ru": "Камайский сельский Совет"
+  },
+  {
+    "id": 176,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Курапольскі сельскі Савет",
+    "addr:subdistrict:be": "Курапольскі сельскі Савет",
+    "addr:subdistrict:ru": "Курапольский сельский Совет"
+  },
+  {
+    "id": 177,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Лынтупскі сельскі Савет",
+    "addr:subdistrict:be": "Лынтупскі сельскі Савет",
+    "addr:subdistrict:ru": "Лынтупский сельский Совет"
+  },
+  {
+    "id": 178,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 179,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Юнькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Юнькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Юньковский сельский Совет"
+  },
+  {
+    "id": 180,
+    "regionId": 2,
+    "districtId": 29,
+    "addr:subdistrict": "Ярэўскі сельскі Савет",
+    "addr:subdistrict:be": "Ярэўскі сельскі Савет",
+    "addr:subdistrict:ru": "Яревский сельский Совет"
+  },
+  {
+    "id": 181,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Азінскі сельскі Савет",
+    "addr:subdistrict:be": "Азінскі сельскі Савет",
+    "addr:subdistrict:ru": "Агинский сельский Совет"
+  },
+  {
+    "id": 182,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Астроўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Астроўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Островщинский сельский Совет"
+  },
+  {
+    "id": 183,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Бабыніцкі сельскі Савет",
+    "addr:subdistrict:be": "Бабыніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бабиницкий сельский Совет"
+  },
+  {
+    "id": 184,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Баравухскі сельскі Савет",
+    "addr:subdistrict:be": "Баравухскі сельскі Савет",
+    "addr:subdistrict:ru": "Боровухский сельский Совет"
+  },
+  {
+    "id": 185,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Вароніцкі сельскі Савет",
+    "addr:subdistrict:be": "Вароніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Вороницкий сельский Совет"
+  },
+  {
+    "id": 186,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Ветрынскі сельскі Савет",
+    "addr:subdistrict:be": "Ветрынскі сельскі Савет",
+    "addr:subdistrict:ru": "Ветринский сельский Совет"
+  },
+  {
+    "id": 187,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Гаранскі сельскі Савет",
+    "addr:subdistrict:be": "Гаранскі сельскі Савет",
+    "addr:subdistrict:ru": "Гаранский сельский Совет"
+  },
+  {
+    "id": 188,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Гомельскі сельскі Савет",
+    "addr:subdistrict:be": "Гомельскі сельскі Савет",
+    "addr:subdistrict:ru": "Гомельский сельский Совет"
+  },
+  {
+    "id": 189,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Маласітнянскі сельскі Савет",
+    "addr:subdistrict:be": "Маласітнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Малоситнянский сельский Совет"
+  },
+  {
+    "id": 190,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Палатоўскі сельскі Савет",
+    "addr:subdistrict:be": "Палатоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Полотовский сельский Совет"
+  },
+  {
+    "id": 191,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Салоніцкі сельскі Савет",
+    "addr:subdistrict:be": "Салоніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Салоницкий сельский Совет"
+  },
+  {
+    "id": 192,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Фарынаўскі сельскі Савет",
+    "addr:subdistrict:be": "Фарынаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Фориновский сельский Совет"
+  },
+  {
+    "id": 193,
+    "regionId": 2,
+    "districtId": 30,
+    "addr:subdistrict": "Экіманскі сельскі Савет",
+    "addr:subdistrict:be": "Экіманскі сельскі Савет",
+    "addr:subdistrict:ru": "Экиманский сельский Совет"
+  },
+  {
+    "id": 194,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Альбрэхтаўскі сельскі Савет",
+    "addr:subdistrict:be": "Альбрэхтаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Альбрехтовский сельский Совет"
+  },
+  {
+    "id": 195,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Гарбачэўскі сельскі Савет",
+    "addr:subdistrict:be": "Гарбачэўскі сельскі Савет",
+    "addr:subdistrict:ru": "Горбачевский сельский Совет"
+  },
+  {
+    "id": 196,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Клясціцкі сельскі Савет",
+    "addr:subdistrict:be": "Клясціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Клещицкий сельский Совет"
+  },
+  {
+    "id": 197,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Краснапольскі сельскі Савет",
+    "addr:subdistrict:be": "Краснапольскі сельскі Савет",
+    "addr:subdistrict:ru": "Краснопольский сельский Совет"
+  },
+  {
+    "id": 198,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Сакалішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Сакалішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Соколишанский сельский Совет"
+  },
+  {
+    "id": 199,
+    "regionId": 2,
+    "districtId": 31,
+    "addr:subdistrict": "Янкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Янкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Янковичский сельский Совет"
+  },
+  {
+    "id": 200,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Багданаўскі сельскі Савет",
+    "addr:subdistrict:be": "Багданаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Богдановский сельский Совет"
+  },
+  {
+    "id": 201,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Багушэўскі сельскі Савет",
+    "addr:subdistrict:be": "Багушэўскі сельскі Савет",
+    "addr:subdistrict:ru": "Богушевский сельский Совет"
+  },
+  {
+    "id": 202,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Беліцкі сельскі Савет",
+    "addr:subdistrict:be": "Беліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Белицкий сельский Совет"
+  },
+  {
+    "id": 203,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Какоўчынскі сельскі Савет",
+    "addr:subdistrict:be": "Какоўчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Каковщинский сельский Совет"
+  },
+  {
+    "id": 204,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Машканскі сельскі Савет",
+    "addr:subdistrict:be": "Машканскі сельскі Савет",
+    "addr:subdistrict:ru": "Машканский сельский Совет"
+  },
+  {
+    "id": 205,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Нямойтаўскі сельскі Савет",
+    "addr:subdistrict:be": "Нямойтаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Немойтовский сельский Совет"
+  },
+  {
+    "id": 206,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Студзёнкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Студзёнкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Студёнковский сельский Совет"
+  },
+  {
+    "id": 207,
+    "regionId": 2,
+    "districtId": 32,
+    "addr:subdistrict": "Ходцаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ходцаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ходцовский сельский Совет"
+  },
+  {
+    "id": 208,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Аболецкі сельскі Савет",
+    "addr:subdistrict:be": "Аболецкі сельскі Савет",
+    "addr:subdistrict:ru": "Аболецкий сельский Совет"
+  },
+  {
+    "id": 209,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Воўкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Воўкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Волковичский сельский Совет"
+  },
+  {
+    "id": 210,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Коханаўскі сельскі Савет",
+    "addr:subdistrict:be": "Коханаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кохановский сельский Совет"
+  },
+  {
+    "id": 211,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Серкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Серкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Серковичский сельский Совет"
+  },
+  {
+    "id": 212,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Слаўнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Слаўнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Славновский сельский Совет"
+  },
+  {
+    "id": 213,
+    "regionId": 2,
+    "districtId": 33,
+    "addr:subdistrict": "Талачынскі сельскі Савет",
+    "addr:subdistrict:be": "Талачынскі сельскі Савет",
+    "addr:subdistrict:ru": "Толочинский сельский Совет"
+  },
+  {
+    "id": 214,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Вялікадолецкі сельскі Савет",
+    "addr:subdistrict:be": "Вялікадолецкі сельскі Савет",
+    "addr:subdistrict:ru": "Великодольский сельский Совет"
+  },
+  {
+    "id": 215,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Вяркудскі сельскі Савет",
+    "addr:subdistrict:be": "Вяркудскі сельскі Савет",
+    "addr:subdistrict:ru": "Веркудский сельский Совет"
+  },
+  {
+    "id": 216,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Глыбачанскі сельскі Савет",
+    "addr:subdistrict:be": "Глыбачанскі сельскі Савет",
+    "addr:subdistrict:ru": "Глыбачанский сельский Совет"
+  },
+  {
+    "id": 217,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Жарскі сельскі Савет",
+    "addr:subdistrict:be": "Жарскі сельскі Савет",
+    "addr:subdistrict:ru": "Жарский сельский Совет"
+  },
+  {
+    "id": 218,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Кубліцкі сельскі Савет",
+    "addr:subdistrict:be": "Кубліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Кублицкий сельский Совет"
+  },
+  {
+    "id": 219,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Сарочынскі сельскі Савет",
+    "addr:subdistrict:be": "Сарочынскі сельскі Савет",
+    "addr:subdistrict:ru": "Сорочинский сельский Совет"
+  },
+  {
+    "id": 220,
+    "regionId": 2,
+    "districtId": 34,
+    "addr:subdistrict": "Ушацкі сельскі Савет",
+    "addr:subdistrict:be": "Ушацкі сельскі Савет",
+    "addr:subdistrict:ru": "Ушачский сельский Совет"
+  },
+  {
+    "id": 221,
+    "regionId": 2,
+    "districtId": 35,
+    "addr:subdistrict": "Іванскі сельскі Савет",
+    "addr:subdistrict:be": "Іванскі сельскі Савет",
+    "addr:subdistrict:ru": "Иванский сельский Совет"
+  },
+  {
+    "id": 222,
+    "regionId": 2,
+    "districtId": 35,
+    "addr:subdistrict": "Красналуцкі сельскі Савет",
+    "addr:subdistrict:be": "Красналуцкі сельскі Савет",
+    "addr:subdistrict:ru": "Краснолучский сельский Совет"
+  },
+  {
+    "id": 223,
+    "regionId": 2,
+    "districtId": 35,
+    "addr:subdistrict": "Кругліцкі сельскі Савет",
+    "addr:subdistrict:be": "Кругліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Круглицкий сельский Совет"
+  },
+  {
+    "id": 224,
+    "regionId": 2,
+    "districtId": 35,
+    "addr:subdistrict": "Лукомльскі сельскі Савет",
+    "addr:subdistrict:be": "Лукомльскі сельскі Савет",
+    "addr:subdistrict:ru": "Лукомльский сельский Совет"
+  },
+  {
+    "id": 225,
+    "regionId": 2,
+    "districtId": 35,
+    "addr:subdistrict": "Празямлянскі сельскі Савет",
+    "addr:subdistrict:be": "Празямлянскі сельскі Савет",
+    "addr:subdistrict:ru": "Проземлянский сельский Совет"
+  },
+  {
+    "id": 226,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Ёдскі сельскі Савет",
+    "addr:subdistrict:be": "Ёдскі сельскі Савет",
+    "addr:subdistrict:ru": "Едский сельский Совет"
+  },
+  {
+    "id": 227,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Більдзюгскі сельскі Савет",
+    "addr:subdistrict:be": "Більдзюгскі сельскі Савет",
+    "addr:subdistrict:ru": "Бильдзюгский сельский Совет"
+  },
+  {
+    "id": 228,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Германавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Германавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Германовичский сельский Совет"
+  },
+  {
+    "id": 229,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Лужкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Лужкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Лужковский сельский Совет"
+  },
+  {
+    "id": 230,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Радзюкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Радзюкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Радюковский сельский Совет"
+  },
+  {
+    "id": 231,
+    "regionId": 2,
+    "districtId": 36,
+    "addr:subdistrict": "Станіславоўскі сельскі Савет",
+    "addr:subdistrict:be": "Станіславоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Станиславовский сельский Совет"
+  },
+  {
+    "id": 232,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Дабейскі сельскі Савет",
+    "addr:subdistrict:be": "Дабейскі сельскі Савет",
+    "addr:subdistrict:ru": "Добейский сельский Совет"
+  },
+  {
+    "id": 233,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Каўлякоўскі сельскі Савет",
+    "addr:subdistrict:be": "Каўлякоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ковляковский сельский Совет"
+  },
+  {
+    "id": 234,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Лаўжанскі сельскі Савет",
+    "addr:subdistrict:be": "Лаўжанскі сельскі Савет",
+    "addr:subdistrict:ru": "Ловжанский сельский Совет"
+  },
+  {
+    "id": 235,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:be": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Николаевский сельский Совет"
+  },
+  {
+    "id": 236,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Обальскі сельскі Савет",
+    "addr:subdistrict:be": "Обальскі сельскі Савет",
+    "addr:subdistrict:ru": "Обольский сельский Совет"
+  },
+  {
+    "id": 237,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Светласельскі сельскі Савет",
+    "addr:subdistrict:be": "Светласельскі сельскі Савет",
+    "addr:subdistrict:ru": "Светлосельский сельский Совет"
+  },
+  {
+    "id": 238,
+    "regionId": 2,
+    "districtId": 37,
+    "addr:subdistrict": "Сіроцінскі сельскі Савет",
+    "addr:subdistrict:be": "Сіроцінскі сельскі Савет",
+    "addr:subdistrict:ru": "Сиротинский сельский Совет"
+  },
+  {
+    "id": 239,
+    "regionId": 3,
+    "districtId": 38,
+    "addr:subdistrict": "Буркоўскі сельскі Савет",
+    "addr:subdistrict:be": "Буркоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бурковский сельский Совет"
+  },
+  {
+    "id": 240,
+    "regionId": 3,
+    "districtId": 38,
+    "addr:subdistrict": "Малейкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Малейкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Малейковский сельский Совет"
+  },
+  {
+    "id": 241,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Губіцкі сельскі Савет",
+    "addr:subdistrict:be": "Губіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Губичский сельский Совет"
+  },
+  {
+    "id": 242,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Гусявіцкі сельскі Савет",
+    "addr:subdistrict:be": "Гусявіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Гусявичский сельский Совет"
+  },
+  {
+    "id": 243,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Камунараўскі сельскі Савет",
+    "addr:subdistrict:be": "Камунараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Коммунаровский сельский Совет"
+  },
+  {
+    "id": 244,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Кашалёўскі сельскі Савет",
+    "addr:subdistrict:be": "Кашалёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кошелёвский сельский Совет"
+  },
+  {
+    "id": 245,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Крыўскі сельскі Савет",
+    "addr:subdistrict:be": "Крыўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кривский сельский Совет"
+  },
+  {
+    "id": 246,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Ліпініцкі сельскі Савет",
+    "addr:subdistrict:be": "Ліпініцкі сельскі Савет",
+    "addr:subdistrict:ru": "Липиницкий сельский Совет"
+  },
+  {
+    "id": 247,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Марозавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Марозавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Морозовичский сельский Совет"
+  },
+  {
+    "id": 248,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:be": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Николаевский сельский Совет"
+  },
+  {
+    "id": 249,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Патапаўскі сельскі Савет",
+    "addr:subdistrict:be": "Патапаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Потаповский сельский Совет"
+  },
+  {
+    "id": 250,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Рагінскі сельскі Савет",
+    "addr:subdistrict:be": "Рагінскі сельскі Савет",
+    "addr:subdistrict:ru": "Рагинский сельский Совет"
+  },
+  {
+    "id": 251,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Уваравіцкі сельскі Савет",
+    "addr:subdistrict:be": "Уваравіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Уваровичский сельский Совет"
+  },
+  {
+    "id": 252,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Узоўскі сельскі Савет",
+    "addr:subdistrict:be": "Узоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Узовский сельский Совет"
+  },
+  {
+    "id": 253,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Чабатовіцкі сельскі Савет",
+    "addr:subdistrict:be": "Чабатовіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Чабатовичский сельский Совет"
+  },
+  {
+    "id": 254,
+    "regionId": 3,
+    "districtId": 39,
+    "addr:subdistrict": "Шырокаўскі сельскі Савет",
+    "addr:subdistrict:be": "Шырокаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Широковский сельский Совет"
+  },
+  {
+    "id": 255,
+    "regionId": 3,
+    "districtId": 40,
+    "addr:subdistrict": "Вяліканямкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Вяліканямкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Великонемковский сельский Совет"
+  },
+  {
+    "id": 256,
+    "regionId": 3,
+    "districtId": 40,
+    "addr:subdistrict": "Данілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Данілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Даниловичский сельский Совет"
+  },
+  {
+    "id": 257,
+    "regionId": 3,
+    "districtId": 40,
+    "addr:subdistrict": "Неглюбскі сельскі Савет",
+    "addr:subdistrict:be": "Неглюбскі сельскі Савет",
+    "addr:subdistrict:ru": "Неглюбский сельский Совет"
+  },
+  {
+    "id": 258,
+    "regionId": 3,
+    "districtId": 40,
+    "addr:subdistrict": "Свяцілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Свяцілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Святиловичский сельский Совет"
+  },
+  {
+    "id": 259,
+    "regionId": 3,
+    "districtId": 40,
+    "addr:subdistrict": "Хальчанскі сельскі Савет",
+    "addr:subdistrict:be": "Хальчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Хальчанский сельский Совет"
+  },
+  {
+    "id": 260,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Зябраўскі сельскі Савет",
+    "addr:subdistrict:be": "Зябраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Зябровский сельский Совет"
+  },
+  {
+    "id": 261,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Красненскі сельскі Савет",
+    "addr:subdistrict:be": "Красненскі сельскі Савет",
+    "addr:subdistrict:ru": "Красненский сельский Совет"
+  },
+  {
+    "id": 262,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Пакалюбіцкі сельскі Савет",
+    "addr:subdistrict:be": "Пакалюбіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Поколюбичский сельский Совет"
+  },
+  {
+    "id": 263,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Прыбыткаўскі сельскі Савет",
+    "addr:subdistrict:be": "Прыбыткаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Прибытковский сельский Совет"
+  },
+  {
+    "id": 264,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Улукаўскі сельскі Савет",
+    "addr:subdistrict:be": "Улукаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Улуковский сельский Совет"
+  },
+  {
+    "id": 265,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Урыцкі сельскі Савет",
+    "addr:subdistrict:be": "Урыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Урицкий сельский Совет"
+  },
+  {
+    "id": 266,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Цярэніцкі сельскі Савет",
+    "addr:subdistrict:be": "Цярэніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Тереницкий сельский Совет"
+  },
+  {
+    "id": 267,
+    "regionId": 3,
+    "districtId": 41,
+    "addr:subdistrict": "Цярэшкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Цярэшкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Терешковичский сельский Совет"
+  },
+  {
+    "id": 268,
+    "regionId": 3,
+    "districtId": 42,
+    "addr:subdistrict": "Баршчоўскі сельскі Савет",
+    "addr:subdistrict:be": "Баршчоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Борщовский сельский Совет"
+  },
+  {
+    "id": 269,
+    "regionId": 3,
+    "districtId": 42,
+    "addr:subdistrict": "Рассветаўскі сельскі Савет",
+    "addr:subdistrict:be": "Рассветаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Рассветовский сельский Совет"
+  },
+  {
+    "id": 270,
+    "regionId": 3,
+    "districtId": 42,
+    "addr:subdistrict": "Уцеўскі сельскі Савет",
+    "addr:subdistrict:be": "Уцеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Уцевский сельский Совет"
+  },
+  {
+    "id": 271,
+    "regionId": 3,
+    "districtId": 42,
+    "addr:subdistrict": "Церахоўскі сельскі Савет",
+    "addr:subdistrict:be": "Церахоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Цераховский сельский Совет"
+  },
+  {
+    "id": 272,
+    "regionId": 3,
+    "districtId": 43,
+    "addr:subdistrict": "Качышчанскі сельскі Савет",
+    "addr:subdistrict:be": "Качышчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Кочышанский сельский Совет"
+  },
+  {
+    "id": 273,
+    "regionId": 3,
+    "districtId": 44,
+    "addr:subdistrict": "Азяранскі сельскі Савет",
+    "addr:subdistrict:be": "Азяранскі сельскі Савет",
+    "addr:subdistrict:ru": "Озерянский сельский Совет"
+  },
+  {
+    "id": 274,
+    "regionId": 3,
+    "districtId": 44,
+    "addr:subdistrict": "Руднянскі сельскі Савет",
+    "addr:subdistrict:be": "Руднянскі сельскі Савет",
+    "addr:subdistrict:ru": "Руднянский сельский Совет"
+  },
+  {
+    "id": 275,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Дабрагашчанскі сельскі Савет",
+    "addr:subdistrict:be": "Дабрагашчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Доброшанский сельский Совет"
+  },
+  {
+    "id": 276,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Кароткавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Кароткавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Коротковичский сельский Совет"
+  },
+  {
+    "id": 277,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Краснабярэжскі сельскі Савет",
+    "addr:subdistrict:be": "Краснабярэжскі сельскі Савет",
+    "addr:subdistrict:ru": "Краснобережский сельский Совет"
+  },
+  {
+    "id": 278,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Кіраўскі сельскі Савет",
+    "addr:subdistrict:be": "Кіраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кировский сельский Совет"
+  },
+  {
+    "id": 279,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Луцкі сельскі Савет",
+    "addr:subdistrict:be": "Луцкі сельскі Савет",
+    "addr:subdistrict:ru": "Луцкий сельский Совет"
+  },
+  {
+    "id": 280,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Майскі сельскі Савет",
+    "addr:subdistrict:be": "Майскі сельскі Савет",
+    "addr:subdistrict:ru": "Майский сельский Совет"
+  },
+  {
+    "id": 281,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Навамаркавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Навамаркавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Новомарковичский сельский Совет"
+  },
+  {
+    "id": 282,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Пірэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Пірэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Пиревичский сельский Совет"
+  },
+  {
+    "id": 283,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Стараруднянскі сельскі Савет",
+    "addr:subdistrict:be": "Стараруднянскі сельскі Савет",
+    "addr:subdistrict:ru": "Староруднянский сельский Совет"
+  },
+  {
+    "id": 284,
+    "regionId": 3,
+    "districtId": 45,
+    "addr:subdistrict": "Шчадрынскі сельскі Савет",
+    "addr:subdistrict:be": "Шчадрынскі сельскі Савет",
+    "addr:subdistrict:ru": "Щадринский сельский Совет"
+  },
+  {
+    "id": 285,
+    "regionId": 3,
+    "districtId": 46,
+    "addr:subdistrict": "Азарыцкі сельскі Савет",
+    "addr:subdistrict:be": "Азарыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Озаричский сельский Совет"
+  },
+  {
+    "id": 286,
+    "regionId": 3,
+    "districtId": 46,
+    "addr:subdistrict": "Гарочыцкі сельскі Савет",
+    "addr:subdistrict:be": "Гарочыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Горочичский сельский Совет"
+  },
+  {
+    "id": 287,
+    "regionId": 3,
+    "districtId": 46,
+    "addr:subdistrict": "Ліпаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ліпаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Липовский сельский Совет"
+  },
+  {
+    "id": 288,
+    "regionId": 3,
+    "districtId": 47,
+    "addr:subdistrict": "Ворнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ворнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ворновский сельский Совет"
+  },
+  {
+    "id": 289,
+    "regionId": 3,
+    "districtId": 47,
+    "addr:subdistrict": "Кароцькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Кароцькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Короцковский сельский Совет"
+  },
+  {
+    "id": 290,
+    "regionId": 3,
+    "districtId": 47,
+    "addr:subdistrict": "Ліцвінавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Ліцвінавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лицвиновичский сельский Совет"
+  },
+  {
+    "id": 291,
+    "regionId": 3,
+    "districtId": 48,
+    "addr:subdistrict": "Дуброўскі сельскі Савет",
+    "addr:subdistrict:be": "Дуброўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дубровский сельский Совет"
+  },
+  {
+    "id": 292,
+    "regionId": 3,
+    "districtId": 48,
+    "addr:subdistrict": "Лельчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Лельчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лельчицкий сельский Совет"
+  },
+  {
+    "id": 293,
+    "regionId": 3,
+    "districtId": 49,
+    "addr:subdistrict": "Карпаўскі сельскі Савет",
+    "addr:subdistrict:be": "Карпаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Карповский сельский Совет"
+  },
+  {
+    "id": 294,
+    "regionId": 3,
+    "districtId": 49,
+    "addr:subdistrict": "Ручаёўскі сельскі Савет",
+    "addr:subdistrict:be": "Ручаёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ручаёвский сельский Совет"
+  },
+  {
+    "id": 295,
+    "regionId": 3,
+    "districtId": 49,
+    "addr:subdistrict": "Уборкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Уборкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Уборковский сельский Совет"
+  },
+  {
+    "id": 296,
+    "regionId": 3,
+    "districtId": 50,
+    "addr:subdistrict": "Асавецкі сельскі Савет",
+    "addr:subdistrict:be": "Асавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Асовецкий сельский Совет"
+  },
+  {
+    "id": 297,
+    "regionId": 3,
+    "districtId": 50,
+    "addr:subdistrict": "Міхалкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Міхалкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Михалковский сельский Совет"
+  },
+  {
+    "id": 298,
+    "regionId": 3,
+    "districtId": 50,
+    "addr:subdistrict": "Скрыгалаўскі сельскі Савет",
+    "addr:subdistrict:be": "Скрыгалаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Скрыгаловский сельский Совет"
+  },
+  {
+    "id": 299,
+    "regionId": 3,
+    "districtId": 50,
+    "addr:subdistrict": "Слабадскі сельскі Савет",
+    "addr:subdistrict:be": "Слабадскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободской сельский Совет"
+  },
+  {
+    "id": 300,
+    "regionId": 3,
+    "districtId": 52,
+    "addr:subdistrict": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:be": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:ru": "Октябрьский сельский Совет"
+  },
+  {
+    "id": 301,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Галубіцкі сельскі Савет",
+    "addr:subdistrict:be": "Галубіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Голубичский сельский Совет"
+  },
+  {
+    "id": 302,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Грабаўскі сельскі Савет",
+    "addr:subdistrict:be": "Грабаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Грабовский сельский Совет"
+  },
+  {
+    "id": 303,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Капаткевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Капаткевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Копатевичский сельский Совет"
+  },
+  {
+    "id": 304,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Капцэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Капцэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Копцевичский сельский Совет"
+  },
+  {
+    "id": 305,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Лучыцкі сельскі Савет",
+    "addr:subdistrict:be": "Лучыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лучинский сельский Совет"
+  },
+  {
+    "id": 306,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Муляраўскі сельскі Савет",
+    "addr:subdistrict:be": "Муляраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Муляровский сельский Совет"
+  },
+  {
+    "id": 307,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 308,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Петрыкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Петрыкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Петриковский сельский Совет"
+  },
+  {
+    "id": 309,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Пціцкі сельскі Савет",
+    "addr:subdistrict:be": "Пціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Пчичский сельский Совет"
+  },
+  {
+    "id": 310,
+    "regionId": 3,
+    "districtId": 53,
+    "addr:subdistrict": "Чалюшчавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Чалюшчавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Чалюшчавичский сельский Совет"
+  },
+  {
+    "id": 311,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Азяранскі сельскі Савет",
+    "addr:subdistrict:be": "Азяранскі сельскі Савет",
+    "addr:subdistrict:ru": "Озерянский сельский Совет"
+  },
+  {
+    "id": 312,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Балатнянскі сельскі Савет",
+    "addr:subdistrict:be": "Балатнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Болотнянский сельский Совет"
+  },
+  {
+    "id": 313,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Гадзілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Гадзілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Годзиловичский сельский Совет"
+  },
+  {
+    "id": 314,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:ru": "Городецкий сельский Совет"
+  },
+  {
+    "id": 315,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Дварэцкі сельскі Савет",
+    "addr:subdistrict:be": "Дварэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дворецкий сельский Совет"
+  },
+  {
+    "id": 316,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Доўскі сельскі Савет",
+    "addr:subdistrict:be": "Доўскі сельскі Савет",
+    "addr:subdistrict:ru": "Довский сельский Совет"
+  },
+  {
+    "id": 317,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Журавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Журавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Журавичский сельский Совет"
+  },
+  {
+    "id": 318,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Забалацкі сельскі Савет",
+    "addr:subdistrict:be": "Забалацкі сельскі Савет",
+    "addr:subdistrict:ru": "Забалацкий сельский Совет"
+  },
+  {
+    "id": 319,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Курганскі сельскі Савет",
+    "addr:subdistrict:be": "Курганскі сельскі Савет",
+    "addr:subdistrict:ru": "Курганский сельский Совет"
+  },
+  {
+    "id": 320,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Кісцянёўскі сельскі Савет",
+    "addr:subdistrict:be": "Кісцянёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Костенёвский сельский Совет"
+  },
+  {
+    "id": 321,
+    "regionId": 3,
+    "districtId": 54,
+    "addr:subdistrict": "Старасельскі сельскі Савет",
+    "addr:subdistrict:be": "Старасельскі сельскі Савет",
+    "addr:subdistrict:ru": "Старосельский сельский Совет"
+  },
+  {
+    "id": 322,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Азершчынскі сельскі Савет",
+    "addr:subdistrict:be": "Азершчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Озерщинский сельский Совет"
+  },
+  {
+    "id": 323,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Бабіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бабіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бабицкий сельский Совет"
+  },
+  {
+    "id": 324,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Баршчоўскі сельскі Савет",
+    "addr:subdistrict:be": "Баршчоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Борщовский сельский Совет"
+  },
+  {
+    "id": 325,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Вышамірскі сельскі Савет",
+    "addr:subdistrict:be": "Вышамірскі сельскі Савет",
+    "addr:subdistrict:ru": "Вишомирский сельский Совет"
+  },
+  {
+    "id": 326,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Камсамольскі сельскі Савет",
+    "addr:subdistrict:be": "Камсамольскі сельскі Савет",
+    "addr:subdistrict:ru": "Комсомольский сельский Совет"
+  },
+  {
+    "id": 327,
+    "regionId": 3,
+    "districtId": 55,
+    "addr:subdistrict": "Караваціцкі сельскі Савет",
+    "addr:subdistrict:be": "Караваціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Караватичский сельский Совет"
+  },
+  {
+    "id": 328,
+    "regionId": 3,
+    "districtId": 56,
+    "addr:subdistrict": "Баравікоўскі сельскі Савет",
+    "addr:subdistrict:be": "Баравікоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Боровиковский сельский Совет"
+  },
+  {
+    "id": 329,
+    "regionId": 3,
+    "districtId": 56,
+    "addr:subdistrict": "Краснаўскі сельскі Савет",
+    "addr:subdistrict:be": "Краснаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Красновский сельский Совет"
+  },
+  {
+    "id": 330,
+    "regionId": 3,
+    "districtId": 56,
+    "addr:subdistrict": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:be": "Мікалаеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Николаевский сельский Совет"
+  },
+  {
+    "id": 331,
+    "regionId": 3,
+    "districtId": 56,
+    "addr:subdistrict": "Парыцкі сельскі Савет",
+    "addr:subdistrict:be": "Парыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Порецкий сельский Совет"
+  },
+  {
+    "id": 332,
+    "regionId": 3,
+    "districtId": 56,
+    "addr:subdistrict": "Чыркавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Чыркавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Чирковичский сельский Совет"
+  },
+  {
+    "id": 333,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Алексіцкі сельскі Савет",
+    "addr:subdistrict:be": "Алексіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Алексичский сельский Совет"
+  },
+  {
+    "id": 334,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Барысаўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Барысаўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Борисовщинский сельский Совет"
+  },
+  {
+    "id": 335,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Велікаборскі сельскі Савет",
+    "addr:subdistrict:be": "Велікаборскі сельскі Савет",
+    "addr:subdistrict:ru": "Великоборский сельский Совет"
+  },
+  {
+    "id": 336,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Паселіцкі сельскі Савет",
+    "addr:subdistrict:be": "Паселіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Поселицкий сельский Совет"
+  },
+  {
+    "id": 337,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Стралічаўскі сельскі Савет",
+    "addr:subdistrict:be": "Стралічаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Стреличевский сельский Совет"
+  },
+  {
+    "id": 338,
+    "regionId": 3,
+    "districtId": 57,
+    "addr:subdistrict": "Судкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Судкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Судковский сельский Совет"
+  },
+  {
+    "id": 339,
+    "regionId": 3,
+    "districtId": 58,
+    "addr:subdistrict": "Ленінскі сельскі Савет",
+    "addr:subdistrict:be": "Ленінскі сельскі Савет",
+    "addr:subdistrict:ru": "Ленинский сельский Совет"
+  },
+  {
+    "id": 340,
+    "regionId": 3,
+    "districtId": 58,
+    "addr:subdistrict": "Нісімкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Нісімкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Нисимковичский сельский Совет"
+  },
+  {
+    "id": 341,
+    "regionId": 3,
+    "districtId": 58,
+    "addr:subdistrict": "Роўкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Роўкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ровковичский сельский Совет"
+  },
+  {
+    "id": 342,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Алекшыцкі сельскі Савет",
+    "addr:subdistrict:be": "Алекшыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Олекшицкий сельский Совет"
+  },
+  {
+    "id": 343,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Бераставіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бераставіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Берестовичский сельский Совет"
+  },
+  {
+    "id": 344,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Канюхоўскі сельскі Савет",
+    "addr:subdistrict:be": "Канюхоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Конюховский сельский Совет"
+  },
+  {
+    "id": 345,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Малабераставіцкі сельскі Савет",
+    "addr:subdistrict:be": "Малабераставіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Малоберестовичский сельский Совет"
+  },
+  {
+    "id": 346,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Пагранічны сельскі Савет",
+    "addr:subdistrict:be": "Пагранічны сельскі Савет",
+    "addr:subdistrict:ru": "Пограничный сельский Совет"
+  },
+  {
+    "id": 347,
+    "regionId": 4,
+    "districtId": 59,
+    "addr:subdistrict": "Эйсмантаўскі сельскі Савет",
+    "addr:subdistrict:be": "Эйсмантаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Эйсмантовский сельский Совет"
+  },
+  {
+    "id": 348,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Ізабелінскі сельскі Савет",
+    "addr:subdistrict:be": "Ізабелінскі сельскі Савет",
+    "addr:subdistrict:ru": "Изабелинский сельский Совет"
+  },
+  {
+    "id": 349,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Ваўкавыскі сельскі Савет",
+    "addr:subdistrict:be": "Ваўкавыскі сельскі Савет",
+    "addr:subdistrict:ru": "Волковысский сельский Совет"
+  },
+  {
+    "id": 350,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Воўпаўскі сельскі Савет",
+    "addr:subdistrict:be": "Воўпаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Волповский сельский Совет"
+  },
+  {
+    "id": 351,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Вярэйкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Вярэйкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Верейковский сельский Совет"
+  },
+  {
+    "id": 352,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Гнезнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Гнезнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гнездовский сельский Совет"
+  },
+  {
+    "id": 353,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Краснасельскі сельскі Савет",
+    "addr:subdistrict:be": "Краснасельскі сельскі Савет",
+    "addr:subdistrict:ru": "Красносельский сельский Совет"
+  },
+  {
+    "id": 354,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Падароскі сельскі Савет",
+    "addr:subdistrict:be": "Падароскі сельскі Савет",
+    "addr:subdistrict:ru": "Подоросский сельский Совет"
+  },
+  {
+    "id": 355,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Роскі сельскі Савет",
+    "addr:subdistrict:be": "Роскі сельскі Савет",
+    "addr:subdistrict:ru": "Роский сельский Совет"
+  },
+  {
+    "id": 356,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Субацкі сельскі Савет",
+    "addr:subdistrict:be": "Субацкі сельскі Савет",
+    "addr:subdistrict:ru": "Субацкий сельский Совет"
+  },
+  {
+    "id": 357,
+    "regionId": 4,
+    "districtId": 60,
+    "addr:subdistrict": "Шылавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Шылавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Шиловичский сельский Совет"
+  },
+  {
+    "id": 358,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Бастунскі сельскі Савет",
+    "addr:subdistrict:be": "Бастунскі сельскі Савет",
+    "addr:subdistrict:ru": "Бастунский сельский Совет"
+  },
+  {
+    "id": 359,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Беняконскі сельскі Савет",
+    "addr:subdistrict:be": "Беняконскі сельскі Савет",
+    "addr:subdistrict:ru": "Беняконский сельский Совет"
+  },
+  {
+    "id": 360,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Больцішскі сельскі Савет",
+    "addr:subdistrict:be": "Больцішскі сельскі Савет",
+    "addr:subdistrict:ru": "Больчишский сельский Совет"
+  },
+  {
+    "id": 361,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Гіркаўскі сельскі Савет",
+    "addr:subdistrict:be": "Гіркаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гирковский сельский Совет"
+  },
+  {
+    "id": 362,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Доцішскі сельскі Савет",
+    "addr:subdistrict:be": "Доцішскі сельскі Савет",
+    "addr:subdistrict:ru": "Дотишский сельский Совет"
+  },
+  {
+    "id": 363,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Жырмунскі сельскі Савет",
+    "addr:subdistrict:be": "Жырмунскі сельскі Савет",
+    "addr:subdistrict:ru": "Жирмунский сельский Совет"
+  },
+  {
+    "id": 364,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Забалацкі сельскі Савет",
+    "addr:subdistrict:be": "Забалацкі сельскі Савет",
+    "addr:subdistrict:ru": "Забалацкий сельский Совет"
+  },
+  {
+    "id": 365,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Канвелішскі сельскі Савет",
+    "addr:subdistrict:be": "Канвелішскі сельскі Савет",
+    "addr:subdistrict:ru": "Канвелишский сельский Совет"
+  },
+  {
+    "id": 366,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Місявіцкі сельскі Савет",
+    "addr:subdistrict:be": "Місявіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Мисявичский сельский Совет"
+  },
+  {
+    "id": 367,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Пагародзенскі сельскі Савет",
+    "addr:subdistrict:be": "Пагародзенскі сельскі Савет",
+    "addr:subdistrict:ru": "Погороженский сельский Совет"
+  },
+  {
+    "id": 368,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Пераганцаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пераганцаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Переганцовский сельский Совет"
+  },
+  {
+    "id": 369,
+    "regionId": 4,
+    "districtId": 61,
+    "addr:subdistrict": "Радунскі сельскі Савет",
+    "addr:subdistrict:be": "Радунскі сельскі Савет",
+    "addr:subdistrict:ru": "Радунский сельский Совет"
+  },
+  {
+    "id": 370,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Індурскі сельскі Савет",
+    "addr:subdistrict:be": "Індурскі сельскі Савет",
+    "addr:subdistrict:ru": "Индурский сельский Совет"
+  },
+  {
+    "id": 371,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Абухаўскі сельскі Савет",
+    "addr:subdistrict:be": "Абухаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Абуховский сельский Совет"
+  },
+  {
+    "id": 372,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Адэльскі сельскі Савет",
+    "addr:subdistrict:be": "Адэльскі сельскі Савет",
+    "addr:subdistrict:ru": "Адельский сельский Совет"
+  },
+  {
+    "id": 373,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Азёрскі сельскі Савет",
+    "addr:subdistrict:be": "Азёрскі сельскі Савет",
+    "addr:subdistrict:ru": "Озёрский сельский Совет"
+  },
+  {
+    "id": 374,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Верцялішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Верцялішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Верцелишковский сельский Совет"
+  },
+  {
+    "id": 375,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Гожскі сельскі Савет",
+    "addr:subdistrict:be": "Гожскі сельскі Савет",
+    "addr:subdistrict:ru": "Гожский сельский Совет"
+  },
+  {
+    "id": 376,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Капцёўскі сельскі Савет",
+    "addr:subdistrict:be": "Капцёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Капцевский сельский Совет"
+  },
+  {
+    "id": 377,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Квасоўскі сельскі Савет",
+    "addr:subdistrict:be": "Квасоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Квасовский сельский Совет"
+  },
+  {
+    "id": 378,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Падлабенскі сельскі Савет",
+    "addr:subdistrict:be": "Падлабенскі сельскі Савет",
+    "addr:subdistrict:ru": "Подлабенский сельский Совет"
+  },
+  {
+    "id": 379,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Парэцкі сельскі Савет",
+    "addr:subdistrict:be": "Парэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Порецкий сельский Совет"
+  },
+  {
+    "id": 380,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Путрышкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Путрышкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Путрышковский сельский Совет"
+  },
+  {
+    "id": 381,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Сапоцкінскі сельскі Савет",
+    "addr:subdistrict:be": "Сапоцкінскі сельскі Савет",
+    "addr:subdistrict:ru": "Сопоцкинский сельский Совет"
+  },
+  {
+    "id": 382,
+    "regionId": 4,
+    "districtId": 62,
+    "addr:subdistrict": "Скідзельскі сельскі Савет",
+    "addr:subdistrict:be": "Скідзельскі сельскі Савет",
+    "addr:subdistrict:ru": "Скидзельский сельский Совет"
+  },
+  {
+    "id": 383,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Вензавецкі сельскі Савет",
+    "addr:subdistrict:be": "Вензавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Вензавецкий сельский Совет"
+  },
+  {
+    "id": 384,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Войневіцкі сельскі Савет",
+    "addr:subdistrict:be": "Войневіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Войневичский сельский Совет"
+  },
+  {
+    "id": 385,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Данілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Данілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Даниловичский сельский Совет"
+  },
+  {
+    "id": 386,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Дварэцкі сельскі Савет",
+    "addr:subdistrict:be": "Дварэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дворецкий сельский Совет"
+  },
+  {
+    "id": 387,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Дзятлаўскі сельскі Савет",
+    "addr:subdistrict:be": "Дзятлаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дятловский сельский Совет"
+  },
+  {
+    "id": 388,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Жукоўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Жукоўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Жуковщинский сельский Совет"
+  },
+  {
+    "id": 389,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Казлоўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Казлоўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Козловщинский сельский Совет"
+  },
+  {
+    "id": 390,
+    "regionId": 4,
+    "districtId": 63,
+    "addr:subdistrict": "Парэцкі сельскі Савет",
+    "addr:subdistrict:be": "Парэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Порецкий сельский Совет"
+  },
+  {
+    "id": 391,
+    "regionId": 4,
+    "districtId": 64,
+    "addr:subdistrict": "Галынкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Галынкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Голынковский сельский Совет"
+  },
+  {
+    "id": 392,
+    "regionId": 4,
+    "districtId": 64,
+    "addr:subdistrict": "Дзярэчынскі сельскі Савет",
+    "addr:subdistrict:be": "Дзярэчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Деречинский сельский Совет"
+  },
+  {
+    "id": 393,
+    "regionId": 4,
+    "districtId": 64,
+    "addr:subdistrict": "Зэльвенскі сельскі Савет",
+    "addr:subdistrict:be": "Зэльвенскі сельскі Савет",
+    "addr:subdistrict:ru": "Зельвенский сельский Совет"
+  },
+  {
+    "id": 394,
+    "regionId": 4,
+    "districtId": 64,
+    "addr:subdistrict": "Каралінскі сельскі Савет",
+    "addr:subdistrict:be": "Каралінскі сельскі Савет",
+    "addr:subdistrict:ru": "Коралинский сельский Совет"
+  },
+  {
+    "id": 395,
+    "regionId": 4,
+    "districtId": 64,
+    "addr:subdistrict": "Крамяніцкі сельскі Савет",
+    "addr:subdistrict:be": "Крамяніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Кромяничский сельский Совет"
+  },
+  {
+    "id": 396,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Іўеўскі сельскі Савет",
+    "addr:subdistrict:be": "Іўеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ивьевский сельский Совет"
+  },
+  {
+    "id": 397,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Бакштаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бакштаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бакштовский сельский Совет"
+  },
+  {
+    "id": 398,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Геранёнскі сельскі Савет",
+    "addr:subdistrict:be": "Геранёнскі сельскі Савет",
+    "addr:subdistrict:ru": "Герёновский сельский Совет"
+  },
+  {
+    "id": 399,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Лаздунскі сельскі Савет",
+    "addr:subdistrict:be": "Лаздунскі сельскі Савет",
+    "addr:subdistrict:ru": "Лаздунский сельский Совет"
+  },
+  {
+    "id": 400,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Лелюкінскі сельскі Савет",
+    "addr:subdistrict:be": "Лелюкінскі сельскі Савет",
+    "addr:subdistrict:ru": "Лелюкинский сельский Совет"
+  },
+  {
+    "id": 401,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Ліпнішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ліпнішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Липнишковский сельский Совет"
+  },
+  {
+    "id": 402,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Суботніцкі сельскі Савет",
+    "addr:subdistrict:be": "Суботніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Суботницкий сельский Совет"
+  },
+  {
+    "id": 403,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Трабскі сельскі Савет",
+    "addr:subdistrict:be": "Трабскі сельскі Савет",
+    "addr:subdistrict:ru": "Трабский сельский Совет"
+  },
+  {
+    "id": 404,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Эйгердаўскі сельскі Савет",
+    "addr:subdistrict:be": "Эйгердаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Эйгердовский сельский Совет"
+  },
+  {
+    "id": 405,
+    "regionId": 4,
+    "districtId": 65,
+    "addr:subdistrict": "Юрацішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Юрацішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Юрацишковский сельский Совет"
+  },
+  {
+    "id": 406,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Красненскі сельскі Савет",
+    "addr:subdistrict:be": "Красненскі сельскі Савет",
+    "addr:subdistrict:ru": "Красненский сельский Совет"
+  },
+  {
+    "id": 407,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Малюшыцкі сельскі Савет",
+    "addr:subdistrict:be": "Малюшыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Малюшиный сельский Совет"
+  },
+  {
+    "id": 408,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Мірскі сельскі Савет",
+    "addr:subdistrict:be": "Мірскі сельскі Савет",
+    "addr:subdistrict:ru": "Мирский сельский Совет"
+  },
+  {
+    "id": 409,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Райцаўскі сельскі Савет",
+    "addr:subdistrict:be": "Райцаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Райцевский сельский Совет"
+  },
+  {
+    "id": 410,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Турэцкі сельскі Савет",
+    "addr:subdistrict:be": "Турэцкі сельскі Савет",
+    "addr:subdistrict:ru": "Турецкий сельский Совет"
+  },
+  {
+    "id": 411,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Цырынскі сельскі Савет",
+    "addr:subdistrict:be": "Цырынскі сельскі Савет",
+    "addr:subdistrict:ru": "Цыринский сельский Совет"
+  },
+  {
+    "id": 412,
+    "regionId": 4,
+    "districtId": 66,
+    "addr:subdistrict": "Ярэміцкі сельскі Савет",
+    "addr:subdistrict:be": "Ярэміцкі сельскі Савет",
+    "addr:subdistrict:ru": "Яремичский сельский Совет"
+  },
+  {
+    "id": 413,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Беліцкі сельскі Савет",
+    "addr:subdistrict:be": "Беліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Белицкий сельский Совет"
+  },
+  {
+    "id": 414,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Бердаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бердаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бердовский сельский Совет"
+  },
+  {
+    "id": 415,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Ваверскі сельскі Савет",
+    "addr:subdistrict:be": "Ваверскі сельскі Савет",
+    "addr:subdistrict:ru": "Ваверский сельский Совет"
+  },
+  {
+    "id": 416,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Ганчарскі сельскі Савет",
+    "addr:subdistrict:be": "Ганчарскі сельскі Савет",
+    "addr:subdistrict:ru": "Гончарский сельский Совет"
+  },
+  {
+    "id": 417,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Дварышчанскі сельскі Савет",
+    "addr:subdistrict:be": "Дварышчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Дворищанский сельский Совет"
+  },
+  {
+    "id": 418,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Дзітвянскі сельскі Савет",
+    "addr:subdistrict:be": "Дзітвянскі сельскі Савет",
+    "addr:subdistrict:ru": "Дитвянский сельский Совет"
+  },
+  {
+    "id": 419,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Дубровенскі сельскі Савет",
+    "addr:subdistrict:be": "Дубровенскі сельскі Савет",
+    "addr:subdistrict:ru": "Дубровенский сельский Совет"
+  },
+  {
+    "id": 420,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Крупаўскі сельскі Савет",
+    "addr:subdistrict:be": "Крупаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Круповский сельский Совет"
+  },
+  {
+    "id": 421,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Мажэйкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Мажэйкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Можейковский сельский Совет"
+  },
+  {
+    "id": 422,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Тарноўскі сельскі Савет",
+    "addr:subdistrict:be": "Тарноўскі сельскі Савет",
+    "addr:subdistrict:ru": "Тарновский сельский Совет"
+  },
+  {
+    "id": 423,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Траццякоўскі сельскі Савет",
+    "addr:subdistrict:be": "Траццякоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Третьяковский сельский Совет"
+  },
+  {
+    "id": 424,
+    "regionId": 4,
+    "districtId": 67,
+    "addr:subdistrict": "Ходараўскі сельскі Савет",
+    "addr:subdistrict:be": "Ходараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Ходаровский сельский Совет"
+  },
+  {
+    "id": 425,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Гудзевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Гудзевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Гудзевичский сельский Совет"
+  },
+  {
+    "id": 426,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Дубненскі сельскі Савет",
+    "addr:subdistrict:be": "Дубненскі сельскі Савет",
+    "addr:subdistrict:ru": "Дубненский сельский Совет"
+  },
+  {
+    "id": 427,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Курылавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Курылавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Курылавичский сельский Совет"
+  },
+  {
+    "id": 428,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Лунненскі сельскі Савет",
+    "addr:subdistrict:be": "Лунненскі сельскі Савет",
+    "addr:subdistrict:ru": "Лунненский сельский Совет"
+  },
+  {
+    "id": 429,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Мастоўскі сельскі Савет",
+    "addr:subdistrict:be": "Мастоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Мостовский сельский Совет"
+  },
+  {
+    "id": 430,
+    "regionId": 4,
+    "districtId": 68,
+    "addr:subdistrict": "Пескаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пескаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Песковский сельский Совет"
+  },
+  {
+    "id": 431,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Брольніцкі сельскі Савет",
+    "addr:subdistrict:be": "Брольніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Брольницкий сельский Совет"
+  },
+  {
+    "id": 432,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Валеўскі сельскі Савет",
+    "addr:subdistrict:be": "Валеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Валевский сельский Совет"
+  },
+  {
+    "id": 433,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Верабʼевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Верабʼевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Воробьевичский сельский Совет"
+  },
+  {
+    "id": 434,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Кашалеўскі сельскі Савет",
+    "addr:subdistrict:be": "Кашалеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кошелёвский сельский Совет"
+  },
+  {
+    "id": 435,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Ладзеніцкі сельскі Савет",
+    "addr:subdistrict:be": "Ладзеніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лозеницкий сельский Совет"
+  },
+  {
+    "id": 436,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Любчанскі сельскі Савет",
+    "addr:subdistrict:be": "Любчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Любчанский сельский Совет"
+  },
+  {
+    "id": 437,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Нягневіцкі сельскі Савет",
+    "addr:subdistrict:be": "Нягневіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Негневичский сельский Совет"
+  },
+  {
+    "id": 438,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Пятрэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Пятрэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Петревичский сельский Совет"
+  },
+  {
+    "id": 439,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Уселюбскі сельскі Савет",
+    "addr:subdistrict:be": "Уселюбскі сельскі Савет",
+    "addr:subdistrict:ru": "Уселюбский сельский Совет"
+  },
+  {
+    "id": 440,
+    "regionId": 4,
+    "districtId": 69,
+    "addr:subdistrict": "Шчорсаўскі сельскі Савет",
+    "addr:subdistrict:be": "Шчорсаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Щорсовский сельский Совет"
+  },
+  {
+    "id": 441,
+    "regionId": 4,
+    "districtId": 70,
+    "addr:subdistrict": "Варнянскі сельскі Савет",
+    "addr:subdistrict:be": "Варнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Варнянский сельский Совет"
+  },
+  {
+    "id": 442,
+    "regionId": 4,
+    "districtId": 70,
+    "addr:subdistrict": "Гервяцкі сельскі Савет",
+    "addr:subdistrict:be": "Гервяцкі сельскі Савет",
+    "addr:subdistrict:ru": "Гервяцкий сельский Совет"
+  },
+  {
+    "id": 443,
+    "regionId": 4,
+    "districtId": 70,
+    "addr:subdistrict": "Гудагайскі сельскі Савет",
+    "addr:subdistrict:be": "Гудагайскі сельскі Савет",
+    "addr:subdistrict:ru": "Гудагайский сельский Совет"
+  },
+  {
+    "id": 444,
+    "regionId": 4,
+    "districtId": 70,
+    "addr:subdistrict": "Міхалішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Міхалішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Михалишковский сельский Совет"
+  },
+  {
+    "id": 445,
+    "regionId": 4,
+    "districtId": 70,
+    "addr:subdistrict": "Рытаньскі сельскі Савет",
+    "addr:subdistrict:be": "Рытаньскі сельскі Савет",
+    "addr:subdistrict:ru": "Ританьский сельский Совет"
+  },
+  {
+    "id": 446,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Барунскі сельскі Савет",
+    "addr:subdistrict:be": "Барунскі сельскі Савет",
+    "addr:subdistrict:ru": "Барунский сельский Совет"
+  },
+  {
+    "id": 447,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Гальшанскі сельскі Савет",
+    "addr:subdistrict:be": "Гальшанскі сельскі Савет",
+    "addr:subdistrict:ru": "Гольшанский сельский Совет"
+  },
+  {
+    "id": 448,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Граўжышкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Граўжышкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гравжишковский сельский Совет"
+  },
+  {
+    "id": 449,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Гродзінскі сельскі Савет",
+    "addr:subdistrict:be": "Гродзінскі сельскі Савет",
+    "addr:subdistrict:ru": "Гродзинский сельский Совет"
+  },
+  {
+    "id": 450,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Жупранскі сельскі Савет",
+    "addr:subdistrict:be": "Жупранскі сельскі Савет",
+    "addr:subdistrict:ru": "Жупранский сельский Совет"
+  },
+  {
+    "id": 451,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Кальчунскі сельскі Савет",
+    "addr:subdistrict:be": "Кальчунскі сельскі Савет",
+    "addr:subdistrict:ru": "Кальчунский сельский Совет"
+  },
+  {
+    "id": 452,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Каменналогскі сельскі Савет",
+    "addr:subdistrict:be": "Каменналогскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменелогский сельский Совет"
+  },
+  {
+    "id": 453,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Крайванцаўскі сельскі Савет",
+    "addr:subdistrict:be": "Крайванцаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Криванцовский сельский Совет"
+  },
+  {
+    "id": 454,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Мураванаашмянкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Мураванаашмянкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Мураваноошмянковский сельский Совет"
+  },
+  {
+    "id": 455,
+    "regionId": 4,
+    "districtId": 71,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 456,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Вердаміцкі сельскі Савет",
+    "addr:subdistrict:be": "Вердаміцкі сельскі Савет",
+    "addr:subdistrict:ru": "Вердамичский сельский Совет"
+  },
+  {
+    "id": 457,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Дабравольскі сельскі Савет",
+    "addr:subdistrict:be": "Дабравольскі сельскі Савет",
+    "addr:subdistrict:ru": "Добровольский сельский Совет"
+  },
+  {
+    "id": 458,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Навадворскі сельскі Савет",
+    "addr:subdistrict:be": "Навадворскі сельскі Савет",
+    "addr:subdistrict:ru": "Новодворский сельский Совет"
+  },
+  {
+    "id": 459,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Нязбодзіцкі сельскі Савет",
+    "addr:subdistrict:be": "Нязбодзіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Нездобецкий сельский Совет"
+  },
+  {
+    "id": 460,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Поразаўскі сельскі Савет",
+    "addr:subdistrict:be": "Поразаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Порозовский сельский Совет"
+  },
+  {
+    "id": 461,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Свіслацкі сельскі Савет",
+    "addr:subdistrict:be": "Свіслацкі сельскі Савет",
+    "addr:subdistrict:ru": "Свислочский сельский Совет"
+  },
+  {
+    "id": 462,
+    "regionId": 4,
+    "districtId": 72,
+    "addr:subdistrict": "Ханявіцкі сельскі Савет",
+    "addr:subdistrict:be": "Ханявіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ханявичский сельский Совет"
+  },
+  {
+    "id": 463,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Азгінавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Азгінавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Азгинавицкий сельский Совет"
+  },
+  {
+    "id": 464,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Азярніцкі сельскі Савет",
+    "addr:subdistrict:be": "Азярніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Озерницкий сельский Совет"
+  },
+  {
+    "id": 465,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Васілевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Васілевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Василевичский сельский Совет"
+  },
+  {
+    "id": 466,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Дзеравянчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзеравянчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Деревянчинский сельский Совет"
+  },
+  {
+    "id": 467,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Дзераўноўскі сельскі Савет",
+    "addr:subdistrict:be": "Дзераўноўскі сельскі Савет",
+    "addr:subdistrict:ru": "Деревновский сельский Совет"
+  },
+  {
+    "id": 468,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Жыровіцкі сельскі Савет",
+    "addr:subdistrict:be": "Жыровіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Жировичский сельский Совет"
+  },
+  {
+    "id": 469,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Міжэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Міжэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Межевичский сельский Совет"
+  },
+  {
+    "id": 470,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Новадзевяткавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Новадзевяткавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Новодевятковичский сельский Совет"
+  },
+  {
+    "id": 471,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Паўлаўскі сельскі Савет",
+    "addr:subdistrict:be": "Паўлаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Павловский сельский Совет"
+  },
+  {
+    "id": 472,
+    "regionId": 4,
+    "districtId": 73,
+    "addr:subdistrict": "Сянькоўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Сянькоўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Сенковщинский сельский Совет"
+  },
+  {
+    "id": 473,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Вішнеўскі сельскі Савет",
+    "addr:subdistrict:be": "Вішнеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вишнёвский сельский Совет"
+  },
+  {
+    "id": 474,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Жодзішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Жодзішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Жодзишковский сельский Совет"
+  },
+  {
+    "id": 475,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Залескі сельскі Савет",
+    "addr:subdistrict:be": "Залескі сельскі Савет",
+    "addr:subdistrict:ru": "Залесский сельский Совет"
+  },
+  {
+    "id": 476,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Каранёўскі сельскі Савет",
+    "addr:subdistrict:be": "Каранёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Коронёвский сельский Совет"
+  },
+  {
+    "id": 477,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Крэўскі сельскі Савет",
+    "addr:subdistrict:be": "Крэўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кревский сельский Совет"
+  },
+  {
+    "id": 478,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Сольскі сельскі Савет",
+    "addr:subdistrict:be": "Сольскі сельскі Савет",
+    "addr:subdistrict:ru": "Сольский сельский Совет"
+  },
+  {
+    "id": 479,
+    "regionId": 4,
+    "districtId": 74,
+    "addr:subdistrict": "Сінькоўскі сельскі Савет",
+    "addr:subdistrict:be": "Сінькоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Синьковский сельский Совет"
+  },
+  {
+    "id": 480,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Астрынскі сельскі Савет",
+    "addr:subdistrict:be": "Астрынскі сельскі Савет",
+    "addr:subdistrict:ru": "Астрынский сельский Совет"
+  },
+  {
+    "id": 481,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Васілішкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Васілішкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Василишковский сельский Совет"
+  },
+  {
+    "id": 482,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Дэмбраўскі сельскі Савет",
+    "addr:subdistrict:be": "Дэмбраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дембровский сельский Совет"
+  },
+  {
+    "id": 483,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Жалудоцкі сельскі Савет",
+    "addr:subdistrict:be": "Жалудоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Желудецкий сельский Совет"
+  },
+  {
+    "id": 484,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Каменскі сельскі Савет",
+    "addr:subdistrict:be": "Каменскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменский сельский Совет"
+  },
+  {
+    "id": 485,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Лядскі сельскі Савет",
+    "addr:subdistrict:be": "Лядскі сельскі Савет",
+    "addr:subdistrict:ru": "Лядский сельский Совет"
+  },
+  {
+    "id": 486,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Мажэйкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Мажэйкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Можейковский сельский Совет"
+  },
+  {
+    "id": 487,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Орлеўскі сельскі Савет",
+    "addr:subdistrict:be": "Орлеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Орлевский сельский Совет"
+  },
+  {
+    "id": 488,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Першамайскі сельскі Савет",
+    "addr:subdistrict:be": "Першамайскі сельскі Савет",
+    "addr:subdistrict:ru": "Первомайский сельский Совет"
+  },
+  {
+    "id": 489,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Ражанкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ражанкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Рожанковский сельский Совет"
+  },
+  {
+    "id": 490,
+    "regionId": 4,
+    "districtId": 75,
+    "addr:subdistrict": "Шчучынскі сельскі Савет",
+    "addr:subdistrict:be": "Шчучынскі сельскі Савет",
+    "addr:subdistrict:ru": "Щучинский сельский Совет"
+  },
+  {
+    "id": 491,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Весялоўскі сельскі Савет",
+    "addr:subdistrict:be": "Весялоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Веселовский сельский Совет"
+  },
+  {
+    "id": 492,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Вяляціцкі сельскі Савет",
+    "addr:subdistrict:be": "Вяляціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Велятинский сельский Совет"
+  },
+  {
+    "id": 493,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Глівінскі сельскі Савет",
+    "addr:subdistrict:be": "Глівінскі сельскі Савет",
+    "addr:subdistrict:ru": "Гливинский сельский Совет"
+  },
+  {
+    "id": 494,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Зембінскі сельскі Савет",
+    "addr:subdistrict:be": "Зембінскі сельскі Савет",
+    "addr:subdistrict:ru": "Зембинский сельский Совет"
+  },
+  {
+    "id": 495,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Лошніцкі сельскі Савет",
+    "addr:subdistrict:be": "Лошніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лошницкий сельский Совет"
+  },
+  {
+    "id": 496,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Маісееўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Маісееўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Моисеевщинский сельский Совет"
+  },
+  {
+    "id": 497,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Мсціжскі сельскі Савет",
+    "addr:subdistrict:be": "Мсціжскі сельскі Савет",
+    "addr:subdistrict:ru": "Мстижский сельский Совет"
+  },
+  {
+    "id": 498,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Мётчанскі сельскі Савет",
+    "addr:subdistrict:be": "Мётчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Мётчанский сельский Совет"
+  },
+  {
+    "id": 499,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Неманіцкі сельскі Савет",
+    "addr:subdistrict:be": "Неманіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Неманичский сельский Совет"
+  },
+  {
+    "id": 500,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Перасадскі сельскі Савет",
+    "addr:subdistrict:be": "Перасадскі сельскі Савет",
+    "addr:subdistrict:ru": "Пересадский сельский Совет"
+  },
+  {
+    "id": 501,
+    "regionId": 5,
+    "districtId": 76,
+    "addr:subdistrict": "Прыгарадны сельскі Савет",
+    "addr:subdistrict:be": "Прыгарадны сельскі Савет",
+    "addr:subdistrict:ru": "Пригородный сельский Совет"
+  },
+  {
+    "id": 502,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Багушэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Багушэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Богушевичский сельский Совет"
+  },
+  {
+    "id": 503,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Бярэзінскі сельскі Савет",
+    "addr:subdistrict:be": "Бярэзінскі сельскі Савет",
+    "addr:subdistrict:ru": "Березинский сельский Совет"
+  },
+  {
+    "id": 504,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Дзмітравіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзмітравіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Дмитровичский сельский Совет"
+  },
+  {
+    "id": 505,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Капланецкі сельскі Савет",
+    "addr:subdistrict:be": "Капланецкі сельскі Савет",
+    "addr:subdistrict:ru": "Капланецкий сельский Совет"
+  },
+  {
+    "id": 506,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Пагосцкі сельскі Савет",
+    "addr:subdistrict:be": "Пагосцкі сельскі Савет",
+    "addr:subdistrict:ru": "Погостский сельский Совет"
+  },
+  {
+    "id": 507,
+    "regionId": 5,
+    "districtId": 77,
+    "addr:subdistrict": "Паплаўскі сельскі Савет",
+    "addr:subdistrict:be": "Паплаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Поплавский сельский Совет"
+  },
+  {
+    "id": 508,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Івянецкі сельскі Савет",
+    "addr:subdistrict:be": "Івянецкі сельскі Савет",
+    "addr:subdistrict:ru": "Ивневский сельский Совет"
+  },
+  {
+    "id": 509,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Валожынскі сельскі Савет",
+    "addr:subdistrict:be": "Валожынскі сельскі Савет",
+    "addr:subdistrict:ru": "Воложинский сельский Совет"
+  },
+  {
+    "id": 510,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Вішнеўскі сельскі Савет",
+    "addr:subdistrict:be": "Вішнеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вишнёвский сельский Совет"
+  },
+  {
+    "id": 511,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Гародзькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Гародзькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Городковский сельский Совет"
+  },
+  {
+    "id": 512,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Дорскі сельскі Савет",
+    "addr:subdistrict:be": "Дорскі сельскі Савет",
+    "addr:subdistrict:ru": "Дорский сельский Совет"
+  },
+  {
+    "id": 513,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Пяршайскі сельскі Савет",
+    "addr:subdistrict:be": "Пяршайскі сельскі Савет",
+    "addr:subdistrict:ru": "Першайский сельский Совет"
+  },
+  {
+    "id": 514,
+    "regionId": 5,
+    "districtId": 78,
+    "addr:subdistrict": "Ракаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ракаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Раковский сельский Совет"
+  },
+  {
+    "id": 515,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Іжскі сельскі Савет",
+    "addr:subdistrict:be": "Іжскі сельскі Савет",
+    "addr:subdistrict:ru": "Ижский сельский Совет"
+  },
+  {
+    "id": 516,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Ільянскі сельскі Савет",
+    "addr:subdistrict:be": "Ільянскі сельскі Савет",
+    "addr:subdistrict:ru": "Ильянский сельский Совет"
+  },
+  {
+    "id": 517,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Асіпавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Асіпавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Осиповичский сельский Совет"
+  },
+  {
+    "id": 518,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Вязынскі сельскі Савет",
+    "addr:subdistrict:be": "Вязынскі сельскі Савет",
+    "addr:subdistrict:ru": "Вязынский сельский Совет"
+  },
+  {
+    "id": 519,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Даўгінаўскі сельскі Савет",
+    "addr:subdistrict:be": "Даўгінаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Долгиновский сельский Совет"
+  },
+  {
+    "id": 520,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Крывасельскі сельскі Савет",
+    "addr:subdistrict:be": "Крывасельскі сельскі Савет",
+    "addr:subdistrict:ru": "Кривосельский сельский Совет"
+  },
+  {
+    "id": 521,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Куранецкі сельскі Савет",
+    "addr:subdistrict:be": "Куранецкі сельскі Савет",
+    "addr:subdistrict:ru": "Куранецкий сельский Совет"
+  },
+  {
+    "id": 522,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Любанскі сельскі Савет",
+    "addr:subdistrict:be": "Любанскі сельскі Савет",
+    "addr:subdistrict:ru": "Любанский сельский Совет"
+  },
+  {
+    "id": 523,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Людвіноўскі сельскі Савет",
+    "addr:subdistrict:be": "Людвіноўскі сельскі Савет",
+    "addr:subdistrict:ru": "Людвиновский сельский Совет"
+  },
+  {
+    "id": 524,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Нарачанскі сельскі Савет",
+    "addr:subdistrict:be": "Нарачанскі сельскі Савет",
+    "addr:subdistrict:ru": "Нарачанский сельский Совет"
+  },
+  {
+    "id": 525,
+    "regionId": 5,
+    "districtId": 79,
+    "addr:subdistrict": "Хаценчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Хаценчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Хаценчинский сельский Совет"
+  },
+  {
+    "id": 526,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Бараўскі сельскі Савет",
+    "addr:subdistrict:be": "Бараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Боровский сельский Совет"
+  },
+  {
+    "id": 527,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Дабрынёўскі сельскі Савет",
+    "addr:subdistrict:be": "Дабрынёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Добрынёвский сельский Совет"
+  },
+  {
+    "id": 528,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Дзямідавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзямідавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Демидовичский сельский Совет"
+  },
+  {
+    "id": 529,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Дзяржынскі сельскі Савет",
+    "addr:subdistrict:be": "Дзяржынскі сельскі Савет",
+    "addr:subdistrict:ru": "Дзержинский сельский Совет"
+  },
+  {
+    "id": 530,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Негарэльскі сельскі Савет",
+    "addr:subdistrict:be": "Негарэльскі сельскі Савет",
+    "addr:subdistrict:ru": "Негорельский сельский Совет"
+  },
+  {
+    "id": 531,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Путчынскі сельскі Савет",
+    "addr:subdistrict:be": "Путчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Путчинский сельский Совет"
+  },
+  {
+    "id": 532,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Станькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Станькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Станьковский сельский Совет"
+  },
+  {
+    "id": 533,
+    "regionId": 5,
+    "districtId": 80,
+    "addr:subdistrict": "Фаніпальскі сельскі Савет",
+    "addr:subdistrict:be": "Фаніпальскі сельскі Савет",
+    "addr:subdistrict:ru": "Фанипольский сельский Совет"
+  },
+  {
+    "id": 534,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Бабаўнянскі сельскі Савет",
+    "addr:subdistrict:be": "Бабаўнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Бабовнянский сельский Совет"
+  },
+  {
+    "id": 535,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Блеўчыцкі сельскі Савет",
+    "addr:subdistrict:be": "Блеўчыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Блевчинский сельский Совет"
+  },
+  {
+    "id": 536,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Бучацінскі сельскі Савет",
+    "addr:subdistrict:be": "Бучацінскі сельскі Савет",
+    "addr:subdistrict:ru": "Бучатинский сельский Совет"
+  },
+  {
+    "id": 537,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Грозаўскі сельскі Савет",
+    "addr:subdistrict:be": "Грозаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Грозовский сельский Совет"
+  },
+  {
+    "id": 538,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Доктаравіцкі сельскі Савет",
+    "addr:subdistrict:be": "Доктаравіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Доктаровичский сельский Совет"
+  },
+  {
+    "id": 539,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Пацейкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пацейкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Поцейковский сельский Совет"
+  },
+  {
+    "id": 540,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Семежаўскі сельскі Савет",
+    "addr:subdistrict:be": "Семежаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Семежовский сельский Совет"
+  },
+  {
+    "id": 541,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Слабада-Кучынскі сельскі Савет",
+    "addr:subdistrict:be": "Слабада-Кучынскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободско-Кучинский сельский Совет"
+  },
+  {
+    "id": 542,
+    "regionId": 5,
+    "districtId": 81,
+    "addr:subdistrict": "Цімкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Цімкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Тимковичский сельский Совет"
+  },
+  {
+    "id": 543,
+    "regionId": 5,
+    "districtId": 82,
+    "addr:subdistrict": "Красназвёздаўскі сельскі Савет",
+    "addr:subdistrict:be": "Красназвёздаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Краснозвёздовский сельский Совет"
+  },
+  {
+    "id": 544,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Ігрушкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ігрушкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Игрушковский сельский Совет"
+  },
+  {
+    "id": 545,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:be": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:ru": "Октябрьский сельский Совет"
+  },
+  {
+    "id": 546,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Бобрскі сельскі Савет",
+    "addr:subdistrict:be": "Бобрскі сельскі Савет",
+    "addr:subdistrict:ru": "Боберский сельский Совет"
+  },
+  {
+    "id": 547,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Крупскі сельскі Савет",
+    "addr:subdistrict:be": "Крупскі сельскі Савет",
+    "addr:subdistrict:ru": "Крупский сельский Совет"
+  },
+  {
+    "id": 548,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Халопеніцкі сельскі Савет",
+    "addr:subdistrict:be": "Халопеніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Холопеницкий сельский Совет"
+  },
+  {
+    "id": 549,
+    "regionId": 5,
+    "districtId": 83,
+    "addr:subdistrict": "Хацюхоўскі сельскі Савет",
+    "addr:subdistrict:be": "Хацюхоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Хацюховский сельский Совет"
+  },
+  {
+    "id": 550,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Акалоўскі сельскі Савет",
+    "addr:subdistrict:be": "Акалоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Околовский сельский Совет"
+  },
+  {
+    "id": 551,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:be": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:ru": "Октябрьский сельский Совет"
+  },
+  {
+    "id": 552,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Астрошыцкі сельскі Савет",
+    "addr:subdistrict:be": "Астрошыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Астрошицкий сельский Совет"
+  },
+  {
+    "id": 553,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Бяларуцкі сельскі Савет",
+    "addr:subdistrict:be": "Бяларуцкі сельскі Савет",
+    "addr:subdistrict:ru": "Белорусский сельский Совет"
+  },
+  {
+    "id": 554,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Гайненскі сельскі Савет",
+    "addr:subdistrict:be": "Гайненскі сельскі Савет",
+    "addr:subdistrict:ru": "Гайненский сельский Совет"
+  },
+  {
+    "id": 555,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Задорʼеўскі сельскі Савет",
+    "addr:subdistrict:be": "Задорʼеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Задорьевский сельский Совет"
+  },
+  {
+    "id": 556,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Каменскі сельскі Савет",
+    "addr:subdistrict:be": "Каменскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменский сельский Совет"
+  },
+  {
+    "id": 557,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Крайскі сельскі Савет",
+    "addr:subdistrict:be": "Крайскі сельскі Савет",
+    "addr:subdistrict:ru": "Крайский сельский Совет"
+  },
+  {
+    "id": 558,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Лагойскі сельскі Савет",
+    "addr:subdistrict:be": "Лагойскі сельскі Савет",
+    "addr:subdistrict:ru": "Логойский сельский Совет"
+  },
+  {
+    "id": 559,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Плешчаніцкі сельскі Савет",
+    "addr:subdistrict:be": "Плешчаніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Плещаницкий сельский Совет"
+  },
+  {
+    "id": 560,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Швабскі сельскі Савет",
+    "addr:subdistrict:be": "Швабскі сельскі Савет",
+    "addr:subdistrict:ru": "Швабский сельский Совет"
+  },
+  {
+    "id": 561,
+    "regionId": 5,
+    "districtId": 84,
+    "addr:subdistrict": "Янушкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Янушкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Янушковичский сельский Совет"
+  },
+  {
+    "id": 562,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Асавецкі сельскі Савет",
+    "addr:subdistrict:be": "Асавецкі сельскі Савет",
+    "addr:subdistrict:ru": "Асовецкий сельский Совет"
+  },
+  {
+    "id": 563,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Камунараўскі сельскі Савет",
+    "addr:subdistrict:be": "Камунараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Коммунаровский сельский Совет"
+  },
+  {
+    "id": 564,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Малагарадзяціцкі сельскі Савет",
+    "addr:subdistrict:be": "Малагарадзяціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Малогородятский сельский Совет"
+  },
+  {
+    "id": 565,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Рачэнскі сельскі Савет",
+    "addr:subdistrict:be": "Рачэнскі сельскі Савет",
+    "addr:subdistrict:ru": "Реченский сельский Совет"
+  },
+  {
+    "id": 566,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Сароцкі сельскі Савет",
+    "addr:subdistrict:be": "Сароцкі сельскі Савет",
+    "addr:subdistrict:ru": "Сароцкий сельский Совет"
+  },
+  {
+    "id": 567,
+    "regionId": 5,
+    "districtId": 85,
+    "addr:subdistrict": "Соснаўскі сельскі Савет",
+    "addr:subdistrict:be": "Соснаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Сосновский сельский Совет"
+  },
+  {
+    "id": 568,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Гарадзілаўскі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзілаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Городиловский сельский Совет"
+  },
+  {
+    "id": 569,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Красненскі сельскі Савет",
+    "addr:subdistrict:be": "Красненскі сельскі Савет",
+    "addr:subdistrict:ru": "Красненский сельский Совет"
+  },
+  {
+    "id": 570,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Маркаўскі сельскі Савет",
+    "addr:subdistrict:be": "Маркаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Марковский сельский Совет"
+  },
+  {
+    "id": 571,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Мясоцкі сельскі Савет",
+    "addr:subdistrict:be": "Мясоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Мясоцкий сельский Совет"
+  },
+  {
+    "id": 572,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Палачанскі сельскі Савет",
+    "addr:subdistrict:be": "Палачанскі сельскі Савет",
+    "addr:subdistrict:ru": "Полочанский сельский Совет"
+  },
+  {
+    "id": 573,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Радашковіцкі сельскі Савет",
+    "addr:subdistrict:be": "Радашковіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Радошковичский сельский Совет"
+  },
+  {
+    "id": 574,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Хажоўскі сельскі Савет",
+    "addr:subdistrict:be": "Хажоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Хожовский сельский Совет"
+  },
+  {
+    "id": 575,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Цюрлёўскі сельскі Савет",
+    "addr:subdistrict:be": "Цюрлёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Цюрлёвский сельский Совет"
+  },
+  {
+    "id": 576,
+    "regionId": 5,
+    "districtId": 86,
+    "addr:subdistrict": "Чысцінскі сельскі Савет",
+    "addr:subdistrict:be": "Чысцінскі сельскі Савет",
+    "addr:subdistrict:ru": "Чистинский сельский Совет"
+  },
+  {
+    "id": 577,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Астрашыцкагарадоцкі сельскі Савет",
+    "addr:subdistrict:be": "Астрашыцкагарадоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Острашицкогородский сельский Совет"
+  },
+  {
+    "id": 578,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Бараўлянскі сельскі Савет",
+    "addr:subdistrict:be": "Бараўлянскі сельскі Савет",
+    "addr:subdistrict:ru": "Боровлянский сельский Совет"
+  },
+  {
+    "id": 579,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Гаранскі сельскі Савет",
+    "addr:subdistrict:be": "Гаранскі сельскі Савет",
+    "addr:subdistrict:ru": "Гаранский сельский Совет"
+  },
+  {
+    "id": 580,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Ждановіцкі сельскі Савет",
+    "addr:subdistrict:be": "Ждановіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ждановичский сельский Совет"
+  },
+  {
+    "id": 581,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Калодзішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Калодзішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Колодищанский сельский Совет"
+  },
+  {
+    "id": 582,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Крупіцкі сельскі Савет",
+    "addr:subdistrict:be": "Крупіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Крупичский сельский Совет"
+  },
+  {
+    "id": 583,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Лашанскі сельскі Савет",
+    "addr:subdistrict:be": "Лашанскі сельскі Савет",
+    "addr:subdistrict:ru": "Лашанский сельский Совет"
+  },
+  {
+    "id": 584,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Лугаваслабадскі сельскі Савет",
+    "addr:subdistrict:be": "Лугаваслабадскі сельскі Савет",
+    "addr:subdistrict:ru": "Луговослободской сельский Совет"
+  },
+  {
+    "id": 585,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Міханавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Міханавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Михановичский сельский Совет"
+  },
+  {
+    "id": 586,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Навадворскі сельскі Савет",
+    "addr:subdistrict:be": "Навадворскі сельскі Савет",
+    "addr:subdistrict:ru": "Новодворский сельский Совет"
+  },
+  {
+    "id": 587,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Папярнянскі сельскі Савет",
+    "addr:subdistrict:be": "Папярнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Попернянский сельский Совет"
+  },
+  {
+    "id": 588,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Пятрышкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пятрышкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Петришковский сельский Совет"
+  },
+  {
+    "id": 589,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Самахвалавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Самахвалавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Самохваловичский сельский Совет"
+  },
+  {
+    "id": 590,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Сеніцкі сельскі Савет",
+    "addr:subdistrict:be": "Сеніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Сеницкий сельский Совет"
+  },
+  {
+    "id": 591,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Хацежынскі сельскі Савет",
+    "addr:subdistrict:be": "Хацежынскі сельскі Савет",
+    "addr:subdistrict:ru": "Хацежинский сельский Совет"
+  },
+  {
+    "id": 592,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Шаршунскі сельскі Савет",
+    "addr:subdistrict:be": "Шаршунскі сельскі Савет",
+    "addr:subdistrict:ru": "Шаршунский сельский Совет"
+  },
+  {
+    "id": 593,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Шчомысліцкі сельскі Савет",
+    "addr:subdistrict:be": "Шчомысліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Щомыслицкий сельский Совет"
+  },
+  {
+    "id": 594,
+    "regionId": 5,
+    "districtId": 87,
+    "addr:subdistrict": "Юзуфоўскі сельскі Савет",
+    "addr:subdistrict:be": "Юзуфоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Юзуфовский сельский Совет"
+  },
+  {
+    "id": 595,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Будслаўскі сельскі Савет",
+    "addr:subdistrict:be": "Будслаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Будславский сельский Совет"
+  },
+  {
+    "id": 596,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Занарацкі сельскі Савет",
+    "addr:subdistrict:be": "Занарацкі сельскі Савет",
+    "addr:subdistrict:ru": "Занорецкий сельский Совет"
+  },
+  {
+    "id": 597,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Княгінінскі сельскі Савет",
+    "addr:subdistrict:be": "Княгінінскі сельскі Савет",
+    "addr:subdistrict:ru": "Княгининский сельский Совет"
+  },
+  {
+    "id": 598,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Крывіцкі сельскі Савет",
+    "addr:subdistrict:be": "Крывіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Кривичский сельский Совет"
+  },
+  {
+    "id": 599,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Мядзельскі сельскі Савет",
+    "addr:subdistrict:be": "Мядзельскі сельскі Савет",
+    "addr:subdistrict:ru": "Медельский сельский Совет"
+  },
+  {
+    "id": 600,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Нарацкі сельскі Савет",
+    "addr:subdistrict:be": "Нарацкі сельскі Савет",
+    "addr:subdistrict:ru": "Норецкий сельский Совет"
+  },
+  {
+    "id": 601,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Сваткаўскі сельскі Савет",
+    "addr:subdistrict:be": "Сваткаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Сватковский сельский Совет"
+  },
+  {
+    "id": 602,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Свірскі сельскі Савет",
+    "addr:subdistrict:be": "Свірскі сельскі Савет",
+    "addr:subdistrict:ru": "Свирский сельский Совет"
+  },
+  {
+    "id": 603,
+    "regionId": 5,
+    "districtId": 88,
+    "addr:subdistrict": "Слабодскі сельскі Савет",
+    "addr:subdistrict:be": "Слабодскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободский сельский Совет"
+  },
+  {
+    "id": 604,
+    "regionId": 5,
+    "districtId": 89,
+    "addr:subdistrict": "Гарадзейскі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзейскі сельскі Савет",
+    "addr:subdistrict:ru": "Городейский сельский Совет"
+  },
+  {
+    "id": 605,
+    "regionId": 5,
+    "districtId": 89,
+    "addr:subdistrict": "Казлоўскі сельскі Савет",
+    "addr:subdistrict:be": "Казлоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Козловский сельский Совет"
+  },
+  {
+    "id": 606,
+    "regionId": 5,
+    "districtId": 89,
+    "addr:subdistrict": "Ланскі сельскі Савет",
+    "addr:subdistrict:be": "Ланскі сельскі Савет",
+    "addr:subdistrict:ru": "Ланский сельский Совет"
+  },
+  {
+    "id": 607,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Блонскі сельскі Савет",
+    "addr:subdistrict:be": "Блонскі сельскі Савет",
+    "addr:subdistrict:ru": "Блонский сельский Совет"
+  },
+  {
+    "id": 608,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Блужскі сельскі Савет",
+    "addr:subdistrict:be": "Блужскі сельскі Савет",
+    "addr:subdistrict:ru": "Блужский сельский Совет"
+  },
+  {
+    "id": 609,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Голацкі сельскі Савет",
+    "addr:subdistrict:be": "Голацкі сельскі Савет",
+    "addr:subdistrict:ru": "Голецкий сельский Совет"
+  },
+  {
+    "id": 610,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Дубраўскі сельскі Савет",
+    "addr:subdistrict:be": "Дубраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дубровский сельский Совет"
+  },
+  {
+    "id": 611,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Дукорскі сельскі Савет",
+    "addr:subdistrict:be": "Дукорскі сельскі Савет",
+    "addr:subdistrict:ru": "Дукорский сельский Совет"
+  },
+  {
+    "id": 612,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Навапольскі сельскі Савет",
+    "addr:subdistrict:be": "Навапольскі сельскі Савет",
+    "addr:subdistrict:ru": "Новопольский сельский Совет"
+  },
+  {
+    "id": 613,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навасёлкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосёлковский сельский Совет"
+  },
+  {
+    "id": 614,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Пухавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Пухавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Пуховичский сельский Совет"
+  },
+  {
+    "id": 615,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Пярэжырскі сельскі Савет",
+    "addr:subdistrict:be": "Пярэжырскі сельскі Савет",
+    "addr:subdistrict:ru": "Пережирский сельский Совет"
+  },
+  {
+    "id": 616,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Рудзенскі сельскі Савет",
+    "addr:subdistrict:be": "Рудзенскі сельскі Савет",
+    "addr:subdistrict:ru": "Рудзенский сельский Совет"
+  },
+  {
+    "id": 617,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Турынскі сельскі Савет",
+    "addr:subdistrict:be": "Турынскі сельскі Савет",
+    "addr:subdistrict:ru": "Туринский сельский Совет"
+  },
+  {
+    "id": 618,
+    "regionId": 5,
+    "districtId": 90,
+    "addr:subdistrict": "Шацкі сельскі Савет",
+    "addr:subdistrict:be": "Шацкі сельскі Савет",
+    "addr:subdistrict:ru": "Шацкий сельский Совет"
+  },
+  {
+    "id": 619,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:be": "Акцябрскі сельскі Савет",
+    "addr:subdistrict:ru": "Октябрьский сельский Совет"
+  },
+  {
+    "id": 620,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Гоцкі сельскі Савет",
+    "addr:subdistrict:be": "Гоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Гоцкий сельский Совет"
+  },
+  {
+    "id": 621,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Даманавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Даманавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Домановичский сельский Совет"
+  },
+  {
+    "id": 622,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Доўгаўскі сельскі Савет",
+    "addr:subdistrict:be": "Доўгаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Долговский сельский Совет"
+  },
+  {
+    "id": 623,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Зажэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Зажэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Зажевичский сельский Совет"
+  },
+  {
+    "id": 624,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Старобінскі сельскі Савет",
+    "addr:subdistrict:be": "Старобінскі сельскі Савет",
+    "addr:subdistrict:ru": "Старобинский сельский Совет"
+  },
+  {
+    "id": 625,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Хорастаўскі сельскі Савет",
+    "addr:subdistrict:be": "Хорастаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Хоростовский сельский Совет"
+  },
+  {
+    "id": 626,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Чыжэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Чыжэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Чижевичский сельский Совет"
+  },
+  {
+    "id": 627,
+    "regionId": 5,
+    "districtId": 91,
+    "addr:subdistrict": "Чырвонаслабодскі сельскі Савет",
+    "addr:subdistrict:be": "Чырвонаслабодскі сельскі Савет",
+    "addr:subdistrict:ru": "Червоноложной сельский Совет"
+  },
+  {
+    "id": 628,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Ісернскі сельскі Савет",
+    "addr:subdistrict:be": "Ісернскі сельскі Савет",
+    "addr:subdistrict:ru": "Исернский сельский Совет"
+  },
+  {
+    "id": 629,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Бокшыцкі сельскі Савет",
+    "addr:subdistrict:be": "Бокшыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Бокшинский сельский Совет"
+  },
+  {
+    "id": 630,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Вясейскі сельскі Савет",
+    "addr:subdistrict:be": "Вясейскі сельскі Савет",
+    "addr:subdistrict:ru": "Весейский сельский Совет"
+  },
+  {
+    "id": 631,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Гацукоўскі сельскі Савет",
+    "addr:subdistrict:be": "Гацукоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гоцуковский сельский Совет"
+  },
+  {
+    "id": 632,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Грэскі сельскі Савет",
+    "addr:subdistrict:be": "Грэскі сельскі Савет",
+    "addr:subdistrict:ru": "Гресский сельский Совет"
+  },
+  {
+    "id": 633,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Знаменскі сельскі Савет",
+    "addr:subdistrict:be": "Знаменскі сельскі Савет",
+    "addr:subdistrict:ru": "Знаменский сельский Совет"
+  },
+  {
+    "id": 634,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Казловіцкі сельскі Савет",
+    "addr:subdistrict:be": "Казловіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Казловичский сельский Совет"
+  },
+  {
+    "id": 635,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Кіраўскі сельскі Савет",
+    "addr:subdistrict:be": "Кіраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Кировский сельский Совет"
+  },
+  {
+    "id": 636,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Покрашаўскі сельскі Савет",
+    "addr:subdistrict:be": "Покрашаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Покрашовский сельский Совет"
+  },
+  {
+    "id": 637,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Рачкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Рачкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Рачковичский сельский Совет"
+  },
+  {
+    "id": 638,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Сорагскі сельскі Савет",
+    "addr:subdistrict:be": "Сорагскі сельскі Савет",
+    "addr:subdistrict:ru": "Сорогский сельский Совет"
+  },
+  {
+    "id": 639,
+    "regionId": 5,
+    "districtId": 92,
+    "addr:subdistrict": "Сяражскі сельскі Савет",
+    "addr:subdistrict:be": "Сяражскі сельскі Савет",
+    "addr:subdistrict:ru": "Сережский сельский Совет"
+  },
+  {
+    "id": 640,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Азярыцка-Слабадскі сельскі Савет",
+    "addr:subdistrict:be": "Азярыцка-Слабадскі сельскі Савет",
+    "addr:subdistrict:ru": "Озерицко-Слободской сельский Совет"
+  },
+  {
+    "id": 641,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Драчкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Драчкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Драчковский сельский Совет"
+  },
+  {
+    "id": 642,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Жодзінскі сельскі Савет",
+    "addr:subdistrict:be": "Жодзінскі сельскі Савет",
+    "addr:subdistrict:ru": "Жодзинский сельский Совет"
+  },
+  {
+    "id": 643,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Забалоцкі сельскі Савет",
+    "addr:subdistrict:be": "Забалоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Забалотский сельский Совет"
+  },
+  {
+    "id": 644,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Зеленаборскі сельскі Савет",
+    "addr:subdistrict:be": "Зеленаборскі сельскі Савет",
+    "addr:subdistrict:ru": "Зеленоборский сельский Совет"
+  },
+  {
+    "id": 645,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Курганскі сельскі Савет",
+    "addr:subdistrict:be": "Курганскі сельскі Савет",
+    "addr:subdistrict:ru": "Курганский сельский Совет"
+  },
+  {
+    "id": 646,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Пекалінскі сельскі Савет",
+    "addr:subdistrict:be": "Пекалінскі сельскі Савет",
+    "addr:subdistrict:ru": "Пекалинский сельский Совет"
+  },
+  {
+    "id": 647,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Пліскі сельскі Савет",
+    "addr:subdistrict:be": "Пліскі сельскі Савет",
+    "addr:subdistrict:ru": "Плинский сельский Совет"
+  },
+  {
+    "id": 648,
+    "regionId": 5,
+    "districtId": 93,
+    "addr:subdistrict": "Усяжскі сельскі Савет",
+    "addr:subdistrict:be": "Усяжскі сельскі Савет",
+    "addr:subdistrict:ru": "Усятский сельский Совет"
+  },
+  {
+    "id": 649,
+    "regionId": 5,
+    "districtId": 94,
+    "addr:subdistrict": "Дражнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Дражнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дражневский сельский Совет"
+  },
+  {
+    "id": 650,
+    "regionId": 5,
+    "districtId": 94,
+    "addr:subdistrict": "Новадарожскі сельскі Савет",
+    "addr:subdistrict:be": "Новадарожскі сельскі Савет",
+    "addr:subdistrict:ru": "Новодорожский сельский Совет"
+  },
+  {
+    "id": 651,
+    "regionId": 5,
+    "districtId": 94,
+    "addr:subdistrict": "Старадарожскі сельскі Савет",
+    "addr:subdistrict:be": "Старадарожскі сельскі Савет",
+    "addr:subdistrict:ru": "Стародорожский сельский Совет"
+  },
+  {
+    "id": 652,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Вішнявецкі сельскі Савет",
+    "addr:subdistrict:be": "Вішнявецкі сельскі Савет",
+    "addr:subdistrict:ru": "Вишневецкий сельский Совет"
+  },
+  {
+    "id": 653,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Дзераўнянскі сельскі Савет",
+    "addr:subdistrict:be": "Дзераўнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Деревнянский сельский Совет"
+  },
+  {
+    "id": 654,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Заямнаўскі сельскі Савет",
+    "addr:subdistrict:be": "Заямнаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Заемновский сельский Совет"
+  },
+  {
+    "id": 655,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Літвенскі сельскі Савет",
+    "addr:subdistrict:be": "Літвенскі сельскі Савет",
+    "addr:subdistrict:ru": "Литвенский сельский Совет"
+  },
+  {
+    "id": 656,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Мікалаеўшчынскі сельскі Савет",
+    "addr:subdistrict:be": "Мікалаеўшчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Николаевщинский сельский Совет"
+  },
+  {
+    "id": 657,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Навасвержанскі сельскі Савет",
+    "addr:subdistrict:be": "Навасвержанскі сельскі Савет",
+    "addr:subdistrict:ru": "Новосвержанский сельский Совет"
+  },
+  {
+    "id": 658,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Налібацкі сельскі Савет",
+    "addr:subdistrict:be": "Налібацкі сельскі Савет",
+    "addr:subdistrict:ru": "Налибацкий сельский Совет"
+  },
+  {
+    "id": 659,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Рубяжэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Рубяжэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Рубежевичский сельский Совет"
+  },
+  {
+    "id": 660,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Старасвержанскі сельскі Савет",
+    "addr:subdistrict:be": "Старасвержанскі сельскі Савет",
+    "addr:subdistrict:ru": "Старосвержанский сельский Совет"
+  },
+  {
+    "id": 661,
+    "regionId": 5,
+    "districtId": 95,
+    "addr:subdistrict": "Шашкоўскі сельскі Савет",
+    "addr:subdistrict:be": "Шашкоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Шашковский сельский Совет"
+  },
+  {
+    "id": 662,
+    "regionId": 5,
+    "districtId": 96,
+    "addr:subdistrict": "Азерскі сельскі Савет",
+    "addr:subdistrict:be": "Азерскі сельскі Савет",
+    "addr:subdistrict:ru": "Азерский сельский Совет"
+  },
+  {
+    "id": 663,
+    "regionId": 5,
+    "districtId": 96,
+    "addr:subdistrict": "Дзешчанскі сельскі Савет",
+    "addr:subdistrict:be": "Дзешчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Дешанский сельский Совет"
+  },
+  {
+    "id": 664,
+    "regionId": 5,
+    "districtId": 96,
+    "addr:subdistrict": "Слабадскі сельскі Савет",
+    "addr:subdistrict:be": "Слабадскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободской сельский Совет"
+  },
+  {
+    "id": 665,
+    "regionId": 5,
+    "districtId": 96,
+    "addr:subdistrict": "Уздзенскі сельскі Савет",
+    "addr:subdistrict:be": "Уздзенскі сельскі Савет",
+    "addr:subdistrict:ru": "Узденский сельский Совет"
+  },
+  {
+    "id": 666,
+    "regionId": 5,
+    "districtId": 96,
+    "addr:subdistrict": "Хатлянскі сельскі Савет",
+    "addr:subdistrict:be": "Хатлянскі сельскі Савет",
+    "addr:subdistrict:ru": "Хотлянский сельский Совет"
+  },
+  {
+    "id": 667,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Валевачскі сельскі Савет",
+    "addr:subdistrict:be": "Валевачскі сельскі Савет",
+    "addr:subdistrict:ru": "Валевичский сельский Совет"
+  },
+  {
+    "id": 668,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Калодзежскі сельскі Савет",
+    "addr:subdistrict:be": "Калодзежскі сельскі Савет",
+    "addr:subdistrict:ru": "Колодезный сельский Совет"
+  },
+  {
+    "id": 669,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Кліноцкі сельскі Савет",
+    "addr:subdistrict:be": "Кліноцкі сельскі Савет",
+    "addr:subdistrict:ru": "Клиноцкий сельский Совет"
+  },
+  {
+    "id": 670,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Лядскі сельскі Савет",
+    "addr:subdistrict:be": "Лядскі сельскі Савет",
+    "addr:subdistrict:ru": "Лядский сельский Совет"
+  },
+  {
+    "id": 671,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Раваніцкі сельскі Савет",
+    "addr:subdistrict:be": "Раваніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ровеничный сельский Совет"
+  },
+  {
+    "id": 672,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Руднянскі сельскі Савет",
+    "addr:subdistrict:be": "Руднянскі сельскі Савет",
+    "addr:subdistrict:ru": "Руднянский сельский Совет"
+  },
+  {
+    "id": 673,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Смілавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Смілавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Смиловичский сельский Совет"
+  },
+  {
+    "id": 674,
+    "regionId": 5,
+    "districtId": 97,
+    "addr:subdistrict": "Чэрвеньскі сельскі Савет",
+    "addr:subdistrict:be": "Чэрвеньскі сельскі Савет",
+    "addr:subdistrict:ru": "Червенский сельский Совет"
+  },
+  {
+    "id": 675,
+    "regionId": 6,
+    "districtId": 98,
+    "addr:subdistrict": "Вяззеўскі сельскі Савет",
+    "addr:subdistrict:be": "Вяззеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вязевский сельский Совет"
+  },
+  {
+    "id": 676,
+    "regionId": 6,
+    "districtId": 98,
+    "addr:subdistrict": "Лапіцкі сельскі Савет",
+    "addr:subdistrict:be": "Лапіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лапицкий сельский Совет"
+  },
+  {
+    "id": 677,
+    "regionId": 6,
+    "districtId": 98,
+    "addr:subdistrict": "Пратасевіцкі сельскі Савет",
+    "addr:subdistrict:be": "Пратасевіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Протасевичский сельский Совет"
+  },
+  {
+    "id": 678,
+    "regionId": 6,
+    "districtId": 98,
+    "addr:subdistrict": "Свіслацкі сельскі Савет",
+    "addr:subdistrict:be": "Свіслацкі сельскі Савет",
+    "addr:subdistrict:ru": "Свислочский сельский Совет"
+  },
+  {
+    "id": 679,
+    "regionId": 6,
+    "districtId": 98,
+    "addr:subdistrict": "Ясенскі сельскі Савет",
+    "addr:subdistrict:be": "Ясенскі сельскі Савет",
+    "addr:subdistrict:ru": "Ясенский сельский Совет"
+  },
+  {
+    "id": 680,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Бортнікаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бортнікаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бортниковский сельский Совет"
+  },
+  {
+    "id": 681,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Брожскі сельскі Савет",
+    "addr:subdistrict:be": "Брожскі сельскі Савет",
+    "addr:subdistrict:ru": "Брожский сельский Совет"
+  },
+  {
+    "id": 682,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Варатынскі сельскі Савет",
+    "addr:subdistrict:be": "Варатынскі сельскі Савет",
+    "addr:subdistrict:ru": "Воротынский сельский Совет"
+  },
+  {
+    "id": 683,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Вішнёўскі сельскі Савет",
+    "addr:subdistrict:be": "Вішнёўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вишнёвский сельский Совет"
+  },
+  {
+    "id": 684,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Гарбацэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Гарбацэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Горбоцевичский сельский Совет"
+  },
+  {
+    "id": 685,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Глушанскі сельскі Савет",
+    "addr:subdistrict:be": "Глушанскі сельскі Савет",
+    "addr:subdistrict:ru": "Глушанский сельский Совет"
+  },
+  {
+    "id": 686,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Слабодкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Слабодкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Слободковский сельский Совет"
+  },
+  {
+    "id": 687,
+    "regionId": 6,
+    "districtId": 99,
+    "addr:subdistrict": "Сычкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Сычкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Сычковский сельский Совет"
+  },
+  {
+    "id": 688,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Вішоўскі сельскі Савет",
+    "addr:subdistrict:be": "Вішоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Вишовский сельский Совет"
+  },
+  {
+    "id": 689,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Галоўчынскі сельскі Савет",
+    "addr:subdistrict:be": "Галоўчынскі сельскі Савет",
+    "addr:subdistrict:ru": "Головчинский сельский Совет"
+  },
+  {
+    "id": 690,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Запольскі сельскі Савет",
+    "addr:subdistrict:be": "Запольскі сельскі Савет",
+    "addr:subdistrict:ru": "Запольский сельский Совет"
+  },
+  {
+    "id": 691,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Ланькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ланькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Лоньковский сельский Совет"
+  },
+  {
+    "id": 692,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Лебядзянкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Лебядзянкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Лебедянковский сельский Совет"
+  },
+  {
+    "id": 693,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Машчаніцкі сельскі Савет",
+    "addr:subdistrict:be": "Машчаніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Машчаницкий сельский Совет"
+  },
+  {
+    "id": 694,
+    "regionId": 6,
+    "districtId": 100,
+    "addr:subdistrict": "Цяхцінскі сельскі Савет",
+    "addr:subdistrict:be": "Цяхцінскі сельскі Савет",
+    "addr:subdistrict:ru": "Цяхцинский сельский Совет"
+  },
+  {
+    "id": 695,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Краснаслабодскі сельскі Савет",
+    "addr:subdistrict:be": "Краснаслабодскі сельскі Савет",
+    "addr:subdistrict:ru": "Краснослободской сельский Совет"
+  },
+  {
+    "id": 696,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Навабыхаўскі сельскі Савет",
+    "addr:subdistrict:be": "Навабыхаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Новобыховский сельский Совет"
+  },
+  {
+    "id": 697,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Смаліцкі сельскі Савет",
+    "addr:subdistrict:be": "Смаліцкі сельскі Савет",
+    "addr:subdistrict:ru": "Смалицкий сельский Совет"
+  },
+  {
+    "id": 698,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Холстаўскі сельскі Савет",
+    "addr:subdistrict:be": "Холстаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Холтовский сельский Совет"
+  },
+  {
+    "id": 699,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Чарнаборскі сельскі Савет",
+    "addr:subdistrict:be": "Чарнаборскі сельскі Савет",
+    "addr:subdistrict:ru": "Черноборский сельский Совет"
+  },
+  {
+    "id": 700,
+    "regionId": 6,
+    "districtId": 101,
+    "addr:subdistrict": "Ямніцкі сельскі Савет",
+    "addr:subdistrict:be": "Ямніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Ямницкий сельский Совет"
+  },
+  {
+    "id": 701,
+    "regionId": 6,
+    "districtId": 102,
+    "addr:subdistrict": "Завалочыцкі сельскі Савет",
+    "addr:subdistrict:be": "Завалочыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Заволочинский сельский Совет"
+  },
+  {
+    "id": 702,
+    "regionId": 6,
+    "districtId": 102,
+    "addr:subdistrict": "Калаціцкі сельскі Савет",
+    "addr:subdistrict:be": "Калаціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Колотинский сельский Совет"
+  },
+  {
+    "id": 703,
+    "regionId": 6,
+    "districtId": 102,
+    "addr:subdistrict": "Каткаўскі сельскі Савет",
+    "addr:subdistrict:be": "Каткаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Катковский сельский Совет"
+  },
+  {
+    "id": 704,
+    "regionId": 6,
+    "districtId": 102,
+    "addr:subdistrict": "Хваставіцкі сельскі Савет",
+    "addr:subdistrict:be": "Хваставіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Хвастовичский сельский Совет"
+  },
+  {
+    "id": 705,
+    "regionId": 6,
+    "districtId": 103,
+    "addr:subdistrict": "Аўсянкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Аўсянкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Авсянковский сельский Совет"
+  },
+  {
+    "id": 706,
+    "regionId": 6,
+    "districtId": 103,
+    "addr:subdistrict": "Горскі сельскі Савет",
+    "addr:subdistrict:be": "Горскі сельскі Савет",
+    "addr:subdistrict:ru": "Горский сельский Совет"
+  },
+  {
+    "id": 707,
+    "regionId": 6,
+    "districtId": 103,
+    "addr:subdistrict": "Копцеўскі сельскі Савет",
+    "addr:subdistrict:be": "Копцеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Копцевский сельский Совет"
+  },
+  {
+    "id": 708,
+    "regionId": 6,
+    "districtId": 103,
+    "addr:subdistrict": "Ленінскі сельскі Савет",
+    "addr:subdistrict:be": "Ленінскі сельскі Савет",
+    "addr:subdistrict:ru": "Ленинский сельский Совет"
+  },
+  {
+    "id": 709,
+    "regionId": 6,
+    "districtId": 103,
+    "addr:subdistrict": "Паршынскі сельскі Савет",
+    "addr:subdistrict:be": "Паршынскі сельскі Савет",
+    "addr:subdistrict:ru": "Паршинский сельский Совет"
+  },
+  {
+    "id": 710,
+    "regionId": 6,
+    "districtId": 104,
+    "addr:subdistrict": "Міхееўскі сельскі Савет",
+    "addr:subdistrict:be": "Міхееўскі сельскі Савет",
+    "addr:subdistrict:ru": "Михеевский сельский Совет"
+  },
+  {
+    "id": 711,
+    "regionId": 6,
+    "districtId": 105,
+    "addr:subdistrict": "Баравіцкі сельскі Савет",
+    "addr:subdistrict:be": "Баравіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Боровичский сельский Совет"
+  },
+  {
+    "id": 712,
+    "regionId": 6,
+    "districtId": 105,
+    "addr:subdistrict": "Добасненскі сельскі Савет",
+    "addr:subdistrict:be": "Добасненскі сельскі Савет",
+    "addr:subdistrict:ru": "Добасненский сельский Совет"
+  },
+  {
+    "id": 713,
+    "regionId": 6,
+    "districtId": 105,
+    "addr:subdistrict": "Любоніцкі сельскі Савет",
+    "addr:subdistrict:be": "Любоніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Любоницкий сельский Совет"
+  },
+  {
+    "id": 714,
+    "regionId": 6,
+    "districtId": 105,
+    "addr:subdistrict": "Паўлавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Паўлавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Павловичский сельский Совет"
+  },
+  {
+    "id": 715,
+    "regionId": 6,
+    "districtId": 105,
+    "addr:subdistrict": "Стайкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Стайкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Стайковский сельский Совет"
+  },
+  {
+    "id": 716,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Гусаркаўскі сельскі Савет",
+    "addr:subdistrict:be": "Гусаркаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Гусарковский сельский Совет"
+  },
+  {
+    "id": 717,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Дамамерыцкі сельскі Савет",
+    "addr:subdistrict:be": "Дамамерыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Домоморецкий сельский Совет"
+  },
+  {
+    "id": 718,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Кісялёвабудскі сельскі Савет",
+    "addr:subdistrict:be": "Кісялёвабудскі сельскі Савет",
+    "addr:subdistrict:ru": "Киселёвабудский сельский Совет"
+  },
+  {
+    "id": 719,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Лабжанскі сельскі Савет",
+    "addr:subdistrict:be": "Лабжанскі сельскі Савет",
+    "addr:subdistrict:ru": "Лобжанский сельский Совет"
+  },
+  {
+    "id": 720,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Мілаславіцкі сельскі Савет",
+    "addr:subdistrict:be": "Мілаславіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Милаславичский сельский Совет"
+  },
+  {
+    "id": 721,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Родненскі сельскі Савет",
+    "addr:subdistrict:be": "Родненскі сельскі Савет",
+    "addr:subdistrict:ru": "Родненский сельский Совет"
+  },
+  {
+    "id": 722,
+    "regionId": 6,
+    "districtId": 106,
+    "addr:subdistrict": "Ціманаўскі сельскі Савет",
+    "addr:subdistrict:be": "Ціманаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Тимановский сельский Совет"
+  },
+  {
+    "id": 723,
+    "regionId": 6,
+    "districtId": 107,
+    "addr:subdistrict": "Бацэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бацэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Боцевичский сельский Совет"
+  },
+  {
+    "id": 724,
+    "regionId": 6,
+    "districtId": 107,
+    "addr:subdistrict": "Нясяцкі сельскі Савет",
+    "addr:subdistrict:be": "Нясяцкі сельскі Савет",
+    "addr:subdistrict:ru": "Несецкий сельский Совет"
+  },
+  {
+    "id": 725,
+    "regionId": 6,
+    "districtId": 107,
+    "addr:subdistrict": "Патоцкі сельскі Савет",
+    "addr:subdistrict:be": "Патоцкі сельскі Савет",
+    "addr:subdistrict:ru": "Потоцкий сельский Совет"
+  },
+  {
+    "id": 726,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Баронькаўскі сельскі Савет",
+    "addr:subdistrict:be": "Баронькаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Бароньковский сельский Совет"
+  },
+  {
+    "id": 727,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Беладубраўскі сельскі Савет",
+    "addr:subdistrict:be": "Беладубраўскі сельскі Савет",
+    "addr:subdistrict:ru": "Белодубровский сельский Совет"
+  },
+  {
+    "id": 728,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Дзямідавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Дзямідавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Демидовичский сельский Совет"
+  },
+  {
+    "id": 729,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Новасаматэвіцкі сельскі Савет",
+    "addr:subdistrict:be": "Новасаматэвіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Новосаматевичский сельский Совет"
+  },
+  {
+    "id": 730,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Пралетарскі сельскі Савет",
+    "addr:subdistrict:be": "Пралетарскі сельскі Савет",
+    "addr:subdistrict:ru": "Пролетарский сельский Совет"
+  },
+  {
+    "id": 731,
+    "regionId": 6,
+    "districtId": 108,
+    "addr:subdistrict": "Сялецкі сельскі Савет",
+    "addr:subdistrict:be": "Сялецкі сельскі Савет",
+    "addr:subdistrict:ru": "Селецкий сельский Совет"
+  },
+  {
+    "id": 732,
+    "regionId": 6,
+    "districtId": 109,
+    "addr:subdistrict": "Горскі сельскі Савет",
+    "addr:subdistrict:be": "Горскі сельскі Савет",
+    "addr:subdistrict:ru": "Горский сельский Совет"
+  },
+  {
+    "id": 733,
+    "regionId": 6,
+    "districtId": 109,
+    "addr:subdistrict": "Мхініцкі сельскі Савет",
+    "addr:subdistrict:be": "Мхініцкі сельскі Савет",
+    "addr:subdistrict:ru": "Мхиницкий сельский Совет"
+  },
+  {
+    "id": 734,
+    "regionId": 6,
+    "districtId": 109,
+    "addr:subdistrict": "Сідараўскі сельскі Савет",
+    "addr:subdistrict:be": "Сідараўскі сельскі Савет",
+    "addr:subdistrict:ru": "Сидаровский сельский Совет"
+  },
+  {
+    "id": 735,
+    "regionId": 6,
+    "districtId": 109,
+    "addr:subdistrict": "Турʼяўскі сельскі Савет",
+    "addr:subdistrict:be": "Турʼяўскі сельскі Савет",
+    "addr:subdistrict:ru": "Турьявский сельский Совет"
+  },
+  {
+    "id": 736,
+    "regionId": 6,
+    "districtId": 109,
+    "addr:subdistrict": "Яноўскі сельскі Савет",
+    "addr:subdistrict:be": "Яноўскі сельскі Савет",
+    "addr:subdistrict:ru": "Яновский сельский Совет"
+  },
+  {
+    "id": 737,
+    "regionId": 6,
+    "districtId": 110,
+    "addr:subdistrict": "Лабковіцкі сельскі Савет",
+    "addr:subdistrict:be": "Лабковіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Лабковичский сельский Совет"
+  },
+  {
+    "id": 738,
+    "regionId": 6,
+    "districtId": 110,
+    "addr:subdistrict": "Маляціцкі сельскі Савет",
+    "addr:subdistrict:be": "Маляціцкі сельскі Савет",
+    "addr:subdistrict:ru": "Малятицкий сельский Совет"
+  },
+  {
+    "id": 739,
+    "regionId": 6,
+    "districtId": 111,
+    "addr:subdistrict": "Запрудскі сельскі Савет",
+    "addr:subdistrict:be": "Запрудскі сельскі Савет",
+    "addr:subdistrict:ru": "Запрудский сельский Совет"
+  },
+  {
+    "id": 740,
+    "regionId": 6,
+    "districtId": 111,
+    "addr:subdistrict": "Комсеніцкі сельскі Савет",
+    "addr:subdistrict:be": "Комсеніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Комсеницкий сельский Совет"
+  },
+  {
+    "id": 741,
+    "regionId": 6,
+    "districtId": 111,
+    "addr:subdistrict": "Круглянскі сельскі Савет",
+    "addr:subdistrict:be": "Круглянскі сельскі Савет",
+    "addr:subdistrict:ru": "Круглянский сельский Совет"
+  },
+  {
+    "id": 742,
+    "regionId": 6,
+    "districtId": 111,
+    "addr:subdistrict": "Філатаўскі сельскі Савет",
+    "addr:subdistrict:be": "Філатаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Филатовский сельский Совет"
+  },
+  {
+    "id": 743,
+    "regionId": 6,
+    "districtId": 111,
+    "addr:subdistrict": "Цяцерынскі сельскі Савет",
+    "addr:subdistrict:be": "Цяцерынскі сельскі Савет",
+    "addr:subdistrict:ru": "Тетеринский сельский Совет"
+  },
+  {
+    "id": 744,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Буйніцкі сельскі Савет",
+    "addr:subdistrict:be": "Буйніцкі сельскі Савет",
+    "addr:subdistrict:ru": "Буйницкий сельский Совет"
+  },
+  {
+    "id": 745,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Вендаражскі сельскі Савет",
+    "addr:subdistrict:be": "Вендаражскі сельскі Савет",
+    "addr:subdistrict:ru": "Вендаражский сельский Совет"
+  },
+  {
+    "id": 746,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Вяйнянскі сельскі Савет",
+    "addr:subdistrict:be": "Вяйнянскі сельскі Савет",
+    "addr:subdistrict:ru": "Вяйнянский сельский Совет"
+  },
+  {
+    "id": 747,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Дашкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Дашкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Дашковский сельский Совет"
+  },
+  {
+    "id": 748,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Заводскаслабодскі сельскі Савет",
+    "addr:subdistrict:be": "Заводскаслабодскі сельскі Савет",
+    "addr:subdistrict:ru": "Заводскослободской сельский Совет"
+  },
+  {
+    "id": 749,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Кадзінскі сельскі Савет",
+    "addr:subdistrict:be": "Кадзінскі сельскі Савет",
+    "addr:subdistrict:ru": "Кадзинский сельский Совет"
+  },
+  {
+    "id": 750,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Княжыцкі сельскі Савет",
+    "addr:subdistrict:be": "Княжыцкі сельскі Савет",
+    "addr:subdistrict:ru": "Княжицкий сельский Совет"
+  },
+  {
+    "id": 751,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Махаўскі сельскі Савет",
+    "addr:subdistrict:be": "Махаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Маховский сельский Совет"
+  },
+  {
+    "id": 752,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Падгорʼеўскі сельскі Савет",
+    "addr:subdistrict:be": "Падгорʼеўскі сельскі Савет",
+    "addr:subdistrict:ru": "Подгорьевский сельский Совет"
+  },
+  {
+    "id": 753,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Палыкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Палыкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Полыковичский сельский Совет"
+  },
+  {
+    "id": 754,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Пашкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Пашкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Пошковский сельский Совет"
+  },
+  {
+    "id": 755,
+    "regionId": 6,
+    "districtId": 112,
+    "addr:subdistrict": "Семукацкі сельскі Савет",
+    "addr:subdistrict:be": "Семукацкі сельскі Савет",
+    "addr:subdistrict:ru": "Семукацкий сельский Совет"
+  },
+  {
+    "id": 756,
+    "regionId": 6,
+    "districtId": 113,
+    "addr:subdistrict": "Капачоўскі сельскі Савет",
+    "addr:subdistrict:be": "Капачоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Копачевский сельский Совет"
+  },
+  {
+    "id": 757,
+    "regionId": 6,
+    "districtId": 113,
+    "addr:subdistrict": "Краснагорскі сельскі Савет",
+    "addr:subdistrict:be": "Краснагорскі сельскі Савет",
+    "addr:subdistrict:ru": "Красногорский сельский Совет"
+  },
+  {
+    "id": 758,
+    "regionId": 6,
+    "districtId": 114,
+    "addr:subdistrict": "Васькавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Васькавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Васьковичский сельский Совет"
+  },
+  {
+    "id": 759,
+    "regionId": 6,
+    "districtId": 114,
+    "addr:subdistrict": "Гіжэнскі сельскі Савет",
+    "addr:subdistrict:be": "Гіжэнскі сельскі Савет",
+    "addr:subdistrict:ru": "Гиженский сельский Совет"
+  },
+  {
+    "id": 760,
+    "regionId": 6,
+    "districtId": 114,
+    "addr:subdistrict": "Кабінагорскі сельскі Савет",
+    "addr:subdistrict:be": "Кабінагорскі сельскі Савет",
+    "addr:subdistrict:ru": "Кабиногорский сельский Совет"
+  },
+  {
+    "id": 761,
+    "regionId": 6,
+    "districtId": 115,
+    "addr:subdistrict": "Бярозкаўскі сельскі Савет",
+    "addr:subdistrict:be": "Бярозкаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Берёзковский сельский Совет"
+  },
+  {
+    "id": 762,
+    "regionId": 6,
+    "districtId": 115,
+    "addr:subdistrict": "Бяседавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Бяседавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Беседовичский сельский Совет"
+  },
+  {
+    "id": 763,
+    "regionId": 6,
+    "districtId": 115,
+    "addr:subdistrict": "Вялікаліпаўскі сельскі Савет",
+    "addr:subdistrict:be": "Вялікаліпаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Великолиповский сельский Совет"
+  },
+  {
+    "id": 764,
+    "regionId": 6,
+    "districtId": 115,
+    "addr:subdistrict": "Забялышынскі сельскі Савет",
+    "addr:subdistrict:be": "Забялышынскі сельскі Савет",
+    "addr:subdistrict:ru": "Забелышинский сельский Совет"
+  },
+  {
+    "id": 765,
+    "regionId": 6,
+    "districtId": 115,
+    "addr:subdistrict": "Трасцінскі сельскі Савет",
+    "addr:subdistrict:be": "Трасцінскі сельскі Савет",
+    "addr:subdistrict:ru": "Тросинский сельский Совет"
+  },
+  {
+    "id": 766,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Антонаўскі сельскі Савет",
+    "addr:subdistrict:be": "Антонаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Антоновский сельский Совет"
+  },
+  {
+    "id": 767,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Асінаўскі сельскі Савет",
+    "addr:subdistrict:be": "Асінаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Осиновский сельский Совет"
+  },
+  {
+    "id": 768,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Вайнілаўскі сельскі Савет",
+    "addr:subdistrict:be": "Вайнілаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Войниловский сельский Совет"
+  },
+  {
+    "id": 769,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Ваўкавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Ваўкавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Волковичский сельский Совет"
+  },
+  {
+    "id": 770,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Гарбавіцкі сельскі Савет",
+    "addr:subdistrict:be": "Гарбавіцкі сельскі Савет",
+    "addr:subdistrict:ru": "Горбовичский сельский Совет"
+  },
+  {
+    "id": 771,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Каменскі сельскі Савет",
+    "addr:subdistrict:be": "Каменскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменский сельский Совет"
+  },
+  {
+    "id": 772,
+    "regionId": 6,
+    "districtId": 116,
+    "addr:subdistrict": "Радамльскі сельскі Савет",
+    "addr:subdistrict:be": "Радамльскі сельскі Савет",
+    "addr:subdistrict:ru": "Радомльский сельский Совет"
+  },
+  {
+    "id": 773,
+    "regionId": 6,
+    "districtId": 117,
+    "addr:subdistrict": "Верамейскі сельскі Савет",
+    "addr:subdistrict:be": "Верамейскі сельскі Савет",
+    "addr:subdistrict:ru": "Верамейский сельский Совет"
+  },
+  {
+    "id": 774,
+    "regionId": 6,
+    "districtId": 117,
+    "addr:subdistrict": "Сормаўскі сельскі Савет",
+    "addr:subdistrict:be": "Сормаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Сормовский сельский Совет"
+  },
+  {
+    "id": 775,
+    "regionId": 6,
+    "districtId": 117,
+    "addr:subdistrict": "Язёрскі сельскі Савет",
+    "addr:subdistrict:be": "Язёрскі сельскі Савет",
+    "addr:subdistrict:ru": "Язёрский сельский Совет"
+  },
+  {
+    "id": 776,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Александрыйскі сельскі Савет",
+    "addr:subdistrict:be": "Александрыйскі сельскі Савет",
+    "addr:subdistrict:ru": "Александрийский сельский Совет"
+  },
+  {
+    "id": 777,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзецкі сельскі Савет",
+    "addr:subdistrict:ru": "Городецкий сельский Совет"
+  },
+  {
+    "id": 778,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:be": "Гарадзішчанскі сельскі Савет",
+    "addr:subdistrict:ru": "Городищанский сельский Совет"
+  },
+  {
+    "id": 779,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Каменналаўскі сельскі Савет",
+    "addr:subdistrict:be": "Каменналаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Каменнолавский сельский Совет"
+  },
+  {
+    "id": 780,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Славенскі сельскі Савет",
+    "addr:subdistrict:be": "Славенскі сельскі Савет",
+    "addr:subdistrict:ru": "Славенский сельский Совет"
+  },
+  {
+    "id": 781,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Старашклоўскі сельскі Савет",
+    "addr:subdistrict:be": "Старашклоўскі сельскі Савет",
+    "addr:subdistrict:ru": "Старошкловский сельский Совет"
+  },
+  {
+    "id": 782,
+    "regionId": 6,
+    "districtId": 118,
+    "addr:subdistrict": "Фашчаўскі сельскі Савет",
+    "addr:subdistrict:be": "Фашчаўскі сельскі Савет",
+    "addr:subdistrict:ru": "Фошчовский сельский Совет"
+  }
+]

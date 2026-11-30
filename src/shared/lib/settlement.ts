@@ -41,10 +41,12 @@ export interface SettlementItem {
   tags: Record<string, unknown>;
 }
 
+/** Checks whether a value is a non-array object. */
 function isRecord ( value: unknown ): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray( value );
 }
 
+/** Checks whether an OSM item is a Belarusian settlement point. */
 export function isSettlementCandidate ( item: unknown ): item is SettlementItem {
   if ( !isRecord( item ) ) return false;
   if ( typeof item.lon !== "number" || typeof item.lat !== "number" ) return false;

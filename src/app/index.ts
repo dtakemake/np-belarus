@@ -5,6 +5,12 @@ import { transformOsmPbfToJson } from "osmix";
 import { districtTagKeys, loadDistricts, type District } from "../shared/lib/districts.ts";
 import { regionTagKeys, loadRegions } from "../shared/lib/regions.ts";
 import { keptTags, isSettlementCandidate } from "../shared/lib/settlement.ts";
+import {
+  getSubdistrictLookupKey,
+  loadSubdistricts,
+  subdistrictTagKeys,
+  subdistrictTagKey,
+} from "../shared/lib/subdistricts.ts";
 import { applyTagFixes } from "../shared/lib/tag-fixes.ts";
 
 const input = "data/belarus-261127.osm.pbf";
@@ -70,6 +76,7 @@ function buildOutputItem (
   item: { id: number; lon: number; lat: number; tags: Record<string, unknown> },
   regionId: number,
   districtId: number,
+  subdistrictId?: number,
 ): object {
   const flatTags = Object.fromEntries(
     Object.entries( item.tags ).filter(
@@ -77,6 +84,7 @@ function buildOutputItem (
         typeof value === "string" &&
         !regionTagKeys.has( key ) &&
         !districtTagKeys.has( key ) &&
+        !subdistrictTagKeys.has( key ) &&
         keptTags.has( key ),
     ),
   );
@@ -88,12 +96,14 @@ function buildOutputItem (
     ...flatTags,
     regionId,
     districtId,
+    ...( subdistrictId === undefined ? {} : { subdistrictId } ),
   };
 }
 
 export async function buildPlaces (): Promise<void> {
   const regionIdByName = await loadRegions();
   const districtCandidatesByName = await loadDistricts();
+  const subdistrictIdByLocationAndName = await loadSubdistricts();
 
   const source = createReadStream( input );
   const chunks = source[ Symbol.asyncIterator ]();
@@ -176,7 +186,37 @@ export async function buildPlaces (): Promise<void> {
         return;
       }
 
-      const filteredItem = buildOutputItem( item, regionId, district.id );
+      let subdistrictId: number | undefined;
+      if ( subdistrictTagKey in item.tags ) {
+        const subdistrictName = item.tags[ subdistrictTagKey ];
+
+        if ( typeof subdistrictName !== "string" || subdistrictName.length === 0 ) {
+          console.error(
+            `Пропущен объект OSM ${ objectId }: некорректный тег ${ subdistrictTagKey }`,
+          );
+          callback();
+          return;
+        }
+
+        subdistrictId = subdistrictIdByLocationAndName.get(
+          getSubdistrictLookupKey( regionId, district.id, subdistrictName ),
+        );
+
+        if ( subdistrictId === undefined ) {
+          console.error(
+            `Пропущен объект OSM ${ objectId }: подрайон "${ subdistrictName }" не найден в data/np-subdistricts.json для regionId=${ regionId}, districtId=${ district.id }`,
+          );
+          callback();
+          return;
+        }
+      }
+
+      const filteredItem = buildOutputItem(
+        item,
+        regionId,
+        district.id,
+        subdistrictId,
+      );
 
       callback(
         null,

@@ -47,6 +47,7 @@ const districtRenames: Record<string, string> = {
   "Мёрскі раён": "Міёрскі раён",
 };
 
+/** Applies known corrections and fallbacks to settlement region and district tags. */
 export function applyTagFixes ( tags: Record<string, unknown> ): void {
   const nameRu = typeof tags[ "name:ru" ] === "string" ? tags[ "name:ru" ] : undefined;
 

@@ -11,7 +11,14 @@ if (!Array.isArray(data)) {
 }
 
 const records = data.filter(isRecord);
-const structuralFields = new Set(["id", "lon", "lat", "regionId", "districtId"]);
+const structuralFields = new Set([
+  "id",
+  "lon",
+  "lat",
+  "regionId",
+  "districtId",
+  "subdistrictId",
+]);
 const fieldKeys = new Set();
 
 for (const record of records) {
@@ -32,6 +39,7 @@ const lines = [
   "  lat: number;",
   "  regionId: number;",
   "  districtId: number;",
+  "  subdistrictId?: number;",
   ...settlementFields,
   "}",
   "",
