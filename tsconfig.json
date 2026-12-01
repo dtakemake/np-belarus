@@ -12,5 +12,6 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["*.ts", "src/**/*.ts"]
+  "include": ["*.ts", "src/**/*.ts"],
+  "exclude": ["node_modules", "dist", "src/data/np-belarus.generated.full.ts"]
 }

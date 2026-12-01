@@ -2,6 +2,7 @@ import { foreignKey, integer, pgEnum, pgTable, text, doublePrecision } from "dri
 import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
 
+/** Допустимые значения тега OpenStreetMap `place` для населённых пунктов. */
 export const placeTypeValues = [
   "city",
   "town",
@@ -14,26 +15,41 @@ export type PlaceType = ( typeof placeTypeValues )[ number ];
 
 export const placeTypeEnum = pgEnum( "np_place_type", [ ...placeTypeValues ] );
 
+/**
+ * Населённые пункты Беларуси. Каждая запись ссылается на область, район
+ * и (опционально) сельсовет через составные внешние ключи — это гарантирует,
+ * что `districtId` принадлежит `regionId`, а `subdistrictId` — выбранному
+ * району.
+ */
 export const places = pgTable(
   "np_places",
   {
+    /** Идентификатор элемента OSM, совпадает с id в np-places.json */
     id: integer( "id" ).primaryKey(),
+    /** Долгота в десятичных градусах (WGS84) */
     lon: doublePrecision( "lon" ).notNull(),
+    /** Широта в десятичных градусах (WGS84) */
     lat: doublePrecision( "lat" ).notNull(),
+    /** Идентификатор области (вместе с districtId образует составной FK) */
     regionId: integer( "region_id" ).notNull(),
+    /** Идентификатор района внутри области */
     districtId: integer( "district_id" ).notNull(),
+    /** Идентификатор сельсовета внутри района (может отсутствовать) */
     subdistrictId: integer( "subdistrict_id" ),
-    "addr:city": text( "addr:city" ),
-    "addr:country": text( "addr:country" ),
-    "is_in:country": text( "is_in:country" ),
-    "is_in:country_code": text( "is_in:country_code" ),
-    name: text( "name" ),
-    "name:be": text( "name:be" ),
-    "name:ru": text( "name:ru" ),
-    "name:prefix": text( "name:prefix" ),
-    "name:prefix:be": text( "name:prefix:be" ),
-    "name:prefix:ru": text( "name:prefix:ru" ),
+    /** Тип населённого пункта по классификации OSM `place` */
     place: placeTypeEnum( "place" ).notNull(),
+    /** Название населённого пункта (вариант по умолчанию) */
+    name: text( "name" ),
+    /** Название на белорусском языке */
+    nameBe: text( "name_be" ),
+    /** Название на русском языке */
+    nameRu: text( "name_ru" ),
+    /** Префикс типа поселения, например «горад»/«город» (вариант по умолчанию) */
+    namePrefix: text( "name_prefix" ),
+    /** Префикс на белорусском языке */
+    namePrefixBe: text( "name_prefix_be" ),
+    /** Префикс на русском языке */
+    namePrefixRu: text( "name_prefix_ru" ),
   },
   ( table ) => [
     foreignKey( {

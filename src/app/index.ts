@@ -2,19 +2,20 @@ import { createReadStream, createWriteStream } from "node:fs";
 import { Readable, Transform } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { transformOsmPbfToJson } from "osmix";
+import type { Place, PlaceType } from "../types/place.ts";
 import { districtTagKeys, loadDistricts, type District } from "../shared/lib/districts.ts";
+import { buildPlaceFields } from "../shared/lib/place-fields.ts";
 import { regionTagKeys, loadRegions } from "../shared/lib/regions.ts";
-import { keptTags, isSettlementCandidate } from "../shared/lib/settlement.ts";
+import { isSettlementCandidate } from "../shared/lib/settlement.ts";
 import {
   getSubdistrictLookupKey,
   loadSubdistricts,
-  subdistrictTagKeys,
   subdistrictTagKey,
 } from "../shared/lib/subdistricts.ts";
 import { applyTagFixes } from "../shared/lib/tag-fixes.ts";
 
-const input = "data/belarus-261127.osm.pbf";
-const output = "data/np-places.json";
+const input = "src/data/belarus-261127.osm.pbf";
+const output = "src/data/np-places.json";
 
 function collectTagNames (
   tags: Record<string, unknown>,
@@ -44,7 +45,7 @@ function resolveRegionId (
 
   if ( regionId === undefined ) {
     console.error(
-      `Пропущен объект OSM ${ objectId }: область не найдена в data/np-regions.json (${ regionNames.join( ", " ) })`,
+      `Пропущен объект OSM ${ objectId }: область не найдена в src/data/np-regions.json (${ regionNames.join( ", " ) })`,
     );
   }
 
@@ -65,7 +66,7 @@ function resolveDistrict (
 
   if ( district === undefined ) {
     console.error(
-      `Пропущен объект OSM ${ objectId }: район не найден в data/np-districts.json (${ districtNames.join( ", " ) })`,
+      `Пропущен объект OSM ${ objectId }: район не найден в src/data/np-districts.json (${ districtNames.join( ", " ) })`,
     );
   }
 
@@ -77,26 +78,16 @@ function buildOutputItem (
   regionId: number,
   districtId: number,
   subdistrictId?: number,
-): object {
-  const flatTags = Object.fromEntries(
-    Object.entries( item.tags ).filter(
-      ( [ key, value ] ) =>
-        typeof value === "string" &&
-        !regionTagKeys.has( key ) &&
-        !districtTagKeys.has( key ) &&
-        !subdistrictTagKeys.has( key ) &&
-        keptTags.has( key ),
-    ),
-  );
-
+): Place {
   return {
     id: item.id,
     lon: item.lon,
     lat: item.lat,
-    ...flatTags,
     regionId,
     districtId,
     ...( subdistrictId === undefined ? {} : { subdistrictId } ),
+    place: item.tags.place as PlaceType,
+    ...buildPlaceFields( item.tags ),
   };
 }
 
@@ -204,7 +195,7 @@ export async function buildPlaces (): Promise<void> {
 
         if ( subdistrictId === undefined ) {
           console.error(
-            `Пропущен объект OSM ${ objectId }: подрайон "${ subdistrictName }" не найден в data/np-subdistricts.json для regionId=${ regionId}, districtId=${ district.id }`,
+            `Пропущен объект OSM ${ objectId }: подрайон "${ subdistrictName }" не найден в src/data/np-subdistricts.json для regionId=${ regionId}, districtId=${ district.id }`,
           );
           callback();
           return;

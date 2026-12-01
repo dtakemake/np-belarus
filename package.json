@@ -5,46 +5,46 @@
   "license": "ISC",
   "author": "Yury Samakhvalau",
   "type": "module",
-  "main": "./dist/src/index.js",
-  "types": "./dist/src/index.d.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "files": [
     "dist"
   ],
   "exports": {
     ".": {
-      "types": "./dist/src/index.d.ts",
-      "import": "./dist/src/index.js"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
     },
     "./schema": {
-      "types": "./dist/src/schema/index.d.ts",
-      "import": "./dist/src/schema/index.js"
+      "types": "./dist/schema/index.d.ts",
+      "import": "./dist/schema/index.js"
     },
     "./schema/*": {
-      "types": "./dist/src/schema/*.d.ts",
-      "import": "./dist/src/schema/*.js"
+      "types": "./dist/schema/*.d.ts",
+      "import": "./dist/schema/*.js"
     },
     "./seed": {
-      "types": "./dist/src/seed/index.d.ts",
-      "import": "./dist/src/seed/index.js"
+      "types": "./dist/seed/index.d.ts",
+      "import": "./dist/seed/index.js"
     },
     "./seed/*": {
-      "types": "./dist/src/seed/*.d.ts",
-      "import": "./dist/src/seed/*.js"
+      "types": "./dist/seed/*.d.ts",
+      "import": "./dist/seed/*.js"
     },
     "./types": {
-      "types": "./dist/src/types/index.d.ts",
-      "import": "./dist/src/types/index.js"
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/types/index.js"
     },
     "./types/*": {
-      "types": "./dist/src/types/*.d.ts",
-      "import": "./dist/src/types/*.js"
+      "types": "./dist/types/*.d.ts",
+      "import": "./dist/types/*.js"
     }
   },
   "scripts": {
     "places": "node index.ts",
-    "types": "node generate-interface.mjs",
-    "build": "npm run places && npm run types",
-    "build:package": "tsc -p tsconfig.package.json",
+    "validate": "node validate-places.mjs",
+    "build": "npm run places && npm run validate",
+    "build:package": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.package.json",
     "prepack": "npm run build:package",
     "typecheck": "tsc --noEmit"
   },

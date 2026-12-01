@@ -1,15 +1,26 @@
 import { foreignKey, integer, pgTable, text, unique } from "drizzle-orm/pg-core";
 import { districts } from "./districts.js";
 
+/**
+ * Сельсоветы (подрайоны) Беларуси. Каждый сельсовет привязан к конкретному
+ * району внутри области; тройка `(regionId, districtId, id)` уникальна и
+ * используется в составном внешнем ключе таблицы `np_places`.
+ */
 export const subdistricts = pgTable(
   "np_subdistricts",
   {
+    /** Числовой идентификатор сельсовета, совпадает с id в np-subdistricts.json */
     id: integer( "id" ).primaryKey(),
+    /** Идентификатор области */
     regionId: integer( "region_id" ).notNull(),
+    /** Идентификатор района внутри области */
     districtId: integer( "district_id" ).notNull(),
-    "addr:subdistrict": text( "addr:subdistrict" ).notNull(),
-    "addr:subdistrict:be": text( "addr:subdistrict:be" ).notNull(),
-    "addr:subdistrict:ru": text( "addr:subdistrict:ru" ).notNull(),
+    /** Название сельсовета (вариант по умолчанию) */
+    name: text( "name" ).notNull(),
+    /** Название сельсовета на белорусском языке */
+    nameBe: text( "name_be" ).notNull(),
+    /** Название сельсовета на русском языке */
+    nameRu: text( "name_ru" ).notNull(),
   },
   ( table ) => [
     foreignKey( {

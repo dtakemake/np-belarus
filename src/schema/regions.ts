@@ -1,8 +1,17 @@
 import { integer, pgTable, text } from "drizzle-orm/pg-core";
 
+/**
+ * Области Беларуси (включая Минск как отдельную запись с id = 0).
+ * Имена хранятся в трёх вариантах: `name` — по умолчанию/белорусская орфография,
+ * `nameBe` — белорусский, `nameRu` — русский.
+ */
 export const regions = pgTable( "np_regions", {
+  /** Числовой идентификатор области, совпадает с id в np-regions.json */
   id: integer( "id" ).primaryKey(),
-  "addr:region": text( "addr:region" ).notNull(),
-  "addr:region:be": text( "addr:region:be" ).notNull(),
-  "addr:region:ru": text( "addr:region:ru" ).notNull(),
+  /** Название области (вариант по умолчанию) */
+  name: text( "name" ).notNull(),
+  /** Название области на белорусском языке */
+  nameBe: text( "name_be" ).notNull(),
+  /** Название области на русском языке */
+  nameRu: text( "name_ru" ).notNull(),
 } );

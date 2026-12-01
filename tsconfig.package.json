@@ -5,14 +5,14 @@
     "declaration": true,
     "noEmit": false,
     "outDir": "./dist",
-    "rootDir": "."
+    "rootDir": "src"
   },
   "include": [
     "src/index.ts",
     "src/schema/**/*.ts",
     "src/seed/**/*.ts",
     "src/types/**/*.ts",
-    "data/*.json"
+    "src/data/*.json"
   ],
   "exclude": [
     "node_modules",

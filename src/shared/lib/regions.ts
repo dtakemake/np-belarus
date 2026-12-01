@@ -32,18 +32,18 @@ function isRegion ( value: unknown ): value is Region {
 /** Loads regions indexed by each supported name variant. */
 export async function loadRegions (): Promise<Map<string, number>> {
   const data: unknown = JSON.parse(
-    await readFile( "data/np-regions.json", "utf8" ),
+    await readFile( "src/data/np-regions.json", "utf8" ),
   );
 
   if ( !Array.isArray( data ) ) {
-    throw new TypeError( "data/np-regions.json должен содержать JSON-массив" );
+    throw new TypeError( "src/data/np-regions.json должен содержать JSON-массив" );
   }
 
   const regionIdByName = new Map<string, number>();
 
   for ( const region of data ) {
     if ( !isRegion( region ) ) {
-      throw new TypeError( "Некорректная запись в data/np-regions.json" );
+      throw new TypeError( "Некорректная запись в src/data/np-regions.json" );
     }
 
     for ( const key of regionKeys ) {

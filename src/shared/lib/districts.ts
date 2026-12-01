@@ -34,18 +34,18 @@ function isDistrict ( value: unknown ): value is District {
 /** Loads districts indexed by each supported name variant. */
 export async function loadDistricts (): Promise<Map<string, District[]>> {
   const data: unknown = JSON.parse(
-    await readFile( "data/np-districts.json", "utf8" ),
+    await readFile( "src/data/np-districts.json", "utf8" ),
   );
 
   if ( !Array.isArray( data ) ) {
-    throw new TypeError( "data/np-districts.json должен содержать JSON-массив" );
+    throw new TypeError( "src/data/np-districts.json должен содержать JSON-массив" );
   }
 
   const districtCandidatesByName = new Map<string, District[]>();
 
   for ( const district of data ) {
     if ( !isDistrict( district ) ) {
-      throw new TypeError( "Некорректная запись в data/np-districts.json" );
+      throw new TypeError( "Некорректная запись в src/data/np-districts.json" );
     }
 
     for ( const key of districtKeys ) {

@@ -38,18 +38,18 @@ export function getSubdistrictLookupKey (
 /** Loads subdistrict IDs indexed by region, district, and name. */
 export async function loadSubdistricts (): Promise<Map<string, number>> {
   const data: unknown = JSON.parse(
-    await readFile( "data/np-subdistricts.json", "utf8" ),
+    await readFile( "src/data/np-subdistricts.json", "utf8" ),
   );
 
   if ( !Array.isArray( data ) ) {
-    throw new TypeError( "data/np-subdistricts.json должен содержать JSON-массив" );
+    throw new TypeError( "src/data/np-subdistricts.json должен содержать JSON-массив" );
   }
 
   const subdistrictIdByLocationAndName = new Map<string, number>();
 
   for ( const subdistrict of data ) {
     if ( !isSubdistrict( subdistrict ) ) {
-      throw new TypeError( "Некорректная запись в data/np-subdistricts.json" );
+      throw new TypeError( "Некорректная запись в src/data/np-subdistricts.json" );
     }
 
     const key = getSubdistrictLookupKey(
@@ -61,7 +61,7 @@ export async function loadSubdistricts (): Promise<Map<string, number>> {
 
     if ( existingId !== undefined && existingId !== subdistrict.id ) {
       throw new TypeError(
-        `Неоднозначная запись подрайона в data/np-subdistricts.json: ${ subdistrict[ subdistrictTagKey ] }`,
+        `Неоднозначная запись подрайона в src/data/np-subdistricts.json: ${ subdistrict[ subdistrictTagKey ] }`,
       );
     }
 

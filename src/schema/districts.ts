@@ -1,16 +1,26 @@
 import { foreignKey, integer, pgTable, text, unique } from "drizzle-orm/pg-core";
 import { regions } from "./regions.js";
 
+/**
+ * Районы Беларуси. Каждый район принадлежит области (`regionId`).
+ * Пара `(regionId, id)` уникальна и используется в составных внешних ключах
+ * таблиц `np_subdistricts` и `np_places`.
+ */
 export const districts = pgTable(
   "np_districts",
   {
+    /** Числовой идентификатор района, совпадает с id в np-districts.json */
     id: integer( "id" ).primaryKey(),
+    /** Идентификатор области, которой принадлежит район */
     regionId: integer( "region_id" )
       .notNull()
       .references( () => regions.id ),
-    "addr:district": text( "addr:district" ).notNull(),
-    "addr:district:be": text( "addr:district:be" ).notNull(),
-    "addr:district:ru": text( "addr:district:ru" ).notNull(),
+    /** Название района (вариант по умолчанию) */
+    name: text( "name" ).notNull(),
+    /** Название района на белорусском языке */
+    nameBe: text( "name_be" ).notNull(),
+    /** Название района на русском языке */
+    nameRu: text( "name_ru" ).notNull(),
   },
   ( table ) => [
     unique( "np_districts_region_id_id_unique" ).on( table.regionId, table.id ),

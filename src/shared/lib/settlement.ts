@@ -10,30 +10,6 @@ export const settlementTypes = new Set( [
   "isolated_dwelling" // отдельно стоящее жильё или усадьба вне основного населённого пункта
 ] );
 
-export const keptTags = new Set<string>( [
-  "addr:city",
-  "addr:country",
-  // "addr:district", // район
-  // "addr:district:be",
-  // "addr:district:ru",
-  // "addr:housenumber",
-  // "addr:postcode",
-  // "addr:region", // область
-  // "addr:region:be",
-  // "addr:region:ru",
-  "addr:subdistrict",
-  "is_in:country",
-  "is_in:country_code",
-  'name',
-  'name:be',
-  'name:ru',
-  'name:prefix',
-  'name:prefix:be',
-  'name:prefix:ru',
-  'place',
-  "type"
-] );
-
 export interface SettlementItem {
   id: number;
   lon: number;
