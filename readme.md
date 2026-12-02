@@ -18,6 +18,21 @@
    смапленные из JSON в строки таблиц. Пакет публикуется в npm и
    используется как источник схемы и данных для сидирования базы.
 
+## Лицензия и атрибуция данных
+
+Исходный код распространяется по лицензии ISC — см. [LICENSE-ISC](./LICENSE-ISC).
+
+Включённые в пакет наборы данных и соответствующие seed-массивы, полученные
+из OpenStreetMap, распространяются по Open Database License (ODbL) 1.0.
+Полные условия: <https://opendatacommons.org/licenses/odbl/1-0/>.
+
+Атрибуция: «Contains information from OpenStreetMap, which is made available
+under the Open Database License (ODbL)» — [OpenStreetMap copyright and license](https://www.openstreetmap.org/copyright).
+Для генерации используется выгрузка Беларуси от
+[Geofabrik](https://download.geofabrik.de/europe/belarus/index.html).
+Машиночитаемые JSON-данные включены в `dist/data/` опубликованного пакета.
+Дополнительные сведения о составе и происхождении файлов: [src/data/readme.md](./src/data/readme.md).
+
 ## Структура
 
 ```

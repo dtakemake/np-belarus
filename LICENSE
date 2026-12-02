@@ -1,0 +1,20 @@
+np-belarus contains components under separate licenses.
+
+Source code:
+Unless otherwise stated, the source code is licensed under the ISC License.
+See LICENSE-ISC for the full license text.
+
+Database and data:
+The datasets derived from OpenStreetMap, including the machine-readable data
+in dist/data/ and the corresponding exported seed data, are licensed under the
+Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Attribution:
+Contains information from OpenStreetMap, which is made available under the
+Open Database License (ODbL):
+https://www.openstreetmap.org/copyright
+
+The Belarus extract used to generate the included data is available from
+Geofabrik:
+https://download.geofabrik.de/europe/belarus/index.html
