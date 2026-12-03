@@ -71,5 +71,8 @@
   "homepage": "https://github.com/dtakemake/np-belarus#readme",
   "bugs": {
     "url": "https://github.com/dtakemake/np-belarus/issues"
+  },
+  "dependencies": {
+    "az": "^0.2.3"
   }
 }

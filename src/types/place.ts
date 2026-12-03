@@ -6,6 +6,7 @@ export interface PlaceNames {
   default?: string;
   be?: string;
   ru?: string;
+  ruLemma: string;
   prefix?: {
     default?: string;
     be?: string;
@@ -26,7 +27,7 @@ export interface Place {
   districtId: number;
   subdistrictId?: number;
   place: PlaceType;
-  names?: PlaceNames;
+  names: PlaceNames;
   address?: PlaceAddress;
   population?: string;
 }

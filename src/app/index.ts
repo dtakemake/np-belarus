@@ -5,6 +5,7 @@ import { transformOsmPbfToJson } from "osmix";
 import type { Place, PlaceType } from "../types/place.ts";
 import { districtTagKeys, loadDistricts, type District } from "../shared/lib/districts.ts";
 import { buildPlaceFields } from "../shared/lib/place-fields.ts";
+import { lemmatize } from "../shared/lib/lemmatize.ts";
 import { regionTagKeys, loadRegions } from "../shared/lib/regions.ts";
 import { isSettlementCandidate } from "../shared/lib/settlement.ts";
 import {
@@ -73,12 +74,23 @@ function resolveDistrict (
   return district;
 }
 
-function buildOutputItem (
+async function buildOutputItem (
   item: { id: number; lon: number; lat: number; tags: Record<string, unknown> },
   regionId: number,
   districtId: number,
   subdistrictId?: number,
-): Place {
+): Promise<Place> {
+  const fields = buildPlaceFields( item.tags );
+  const names = fields.names;
+  const russianName = names?.ru;
+
+  // это маловероятно
+  if ( typeof russianName !== "string" ) {
+    throw new Error( `В объекте OSM ${ item.id } отсутствует русское название name:ru` );
+  }
+
+  const lemmas = await lemmatize( russianName );
+
   return {
     id: item.id,
     lon: item.lon,
@@ -87,7 +99,11 @@ function buildOutputItem (
     districtId,
     ...( subdistrictId === undefined ? {} : { subdistrictId } ),
     place: item.tags.place as PlaceType,
-    ...buildPlaceFields( item.tags ),
+    ...fields,
+    names: {
+      ...names,
+      ruLemma: lemmas.join( " " ),
+    },
   };
 }
 
@@ -136,6 +152,7 @@ export async function buildPlaces (): Promise<void> {
   const jsonItems = Readable.from( readJsonItems() );
 
   let first = true;
+  let skippedWithoutRussianName = 0;
 
   const jsonArray = new Transform( {
     writableObjectMode: true,
@@ -149,6 +166,14 @@ export async function buildPlaces (): Promise<void> {
       applyTagFixes( item.tags );
 
       const objectId = String( item.id );
+      const russianName = item.tags[ "name:ru" ];
+
+      if ( typeof russianName !== "string" || russianName.trim().length === 0 ) {
+        skippedWithoutRussianName++;
+        callback();
+        return;
+      }
+
       const addrRegion = item.tags[ "addr:region" ];
 
       if ( typeof addrRegion !== "string" || addrRegion.length === 0 ) {
@@ -195,28 +220,37 @@ export async function buildPlaces (): Promise<void> {
 
         if ( subdistrictId === undefined ) {
           console.error(
-            `Пропущен объект OSM ${ objectId }: подрайон "${ subdistrictName }" не найден в src/data/np-subdistricts.json для regionId=${ regionId}, districtId=${ district.id }`,
+            `Пропущен объект OSM ${ objectId }: подрайон "${ subdistrictName }" не найден в src/data/np-subdistricts.json для regionId=${ regionId }, districtId=${ district.id }`,
           );
           callback();
           return;
         }
       }
 
-      const filteredItem = buildOutputItem(
+      void buildOutputItem(
         item,
         regionId,
         district.id,
         subdistrictId,
-      );
-
-      callback(
-        null,
-        `${ first ? "[\n" : ",\n" }${ JSON.stringify( filteredItem, null, 2 ).replace( /^/gm, "  " ) }`,
-      );
-      first = false;
+      )
+        .then( ( filteredItem ) =>
+          `${ first ? "[\n" : ",\n" }${ JSON.stringify( filteredItem, null, 2 ).replace( /^/gm, "  " ) }`,
+        )
+        .then(
+          ( serializedItem ) => {
+            callback( null, serializedItem );
+            first = false;
+          },
+          ( error: unknown ) => {
+            callback( error instanceof Error ? error : new Error( String( error ) ) );
+          },
+        );
     },
     /** Closes the JSON array, or emits an empty array when nothing was retained. */
     flush ( callback ) {
+      if ( skippedWithoutRussianName > 0 ) {
+        console.log( `Пропущено объектов без русского названия: ${ skippedWithoutRussianName }` );
+      }
       callback( null, first ? "[]" : "\n]\n" );
     },
   } );

@@ -1,4 +1,4 @@
-import { foreignKey, integer, pgEnum, pgTable, text, doublePrecision } from "drizzle-orm/pg-core";
+import { foreignKey, integer, pgEnum, pgTable, text, doublePrecision, varchar } from "drizzle-orm/pg-core";
 import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
 
@@ -44,12 +44,16 @@ export const places = pgTable(
     nameBe: text( "name_be" ),
     /** Название на русском языке */
     nameRu: text( "name_ru" ),
+    /** Лемма русского названия */
+    nameRuLemma: text( "name_ru_lemma" ).notNull(),
     /** Префикс типа поселения, например «горад»/«город» (вариант по умолчанию) */
     namePrefix: text( "name_prefix" ),
     /** Префикс на белорусском языке */
     namePrefixBe: text( "name_prefix_be" ),
     /** Префикс на русском языке */
     namePrefixRu: text( "name_prefix_ru" ),
+    /** Население по данным OSM */
+    population: varchar( "population", { length: 12 } ),
   },
   ( table ) => [
     foreignKey( {

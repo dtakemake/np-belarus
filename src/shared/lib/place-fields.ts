@@ -41,8 +41,8 @@ function pickStrings (
 
 export function buildPlaceFields (
   tags: Record<string, unknown>,
-): { names?: PlaceNames; address?: PlaceAddress } {
-  const result: { names?: PlaceNames; address?: PlaceAddress } = {};
+): { names?: PlaceNames; address?: PlaceAddress; population?: string } {
+  const result: { names?: PlaceNames; address?: PlaceAddress; population?: string } = {};
 
   const names = pickStrings( tags, nameFields );
   const prefix = pickStrings( tags, prefixFields );
@@ -57,6 +57,10 @@ export function buildPlaceFields (
   const address = pickStrings( tags, addressFields );
   if ( address !== undefined ) {
     result.address = address as PlaceAddress;
+  }
+
+  if ( typeof tags.population === "string" ) {
+    result.population = tags.population;
   }
 
   return result;

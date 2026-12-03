@@ -9,14 +9,19 @@
    `src/data/np-places.json` со списком населённых пунктов. Каждый пункт
    обогащается идентификаторами области (`regionId`), района (`districtId`)
    и сельсовета (`subdistrictId`), а также нормализованными именами
-   (`names`, `address`, `isIn`). Справочники `np-regions.json`,
-   `np-districts.json` и `np-subdistricts.json` используются как источники
-   для резолва этих идентификаторов.
+   (`names`, включая русские леммы `names.ruLemma`), адресом (`address`) и
+   населением (`population`). В JSON попадают только пункты с русским именем
+   (`name:ru`). Справочники `np-regions.json`, `np-districts.json` и
+   `np-subdistricts.json` используются для разрешения административных
+   идентификаторов.
 
 2. **Пакет для PostgreSQL** — Drizzle-схемы таблиц (`np_regions`,
    `np_districts`, `np_subdistricts`, `np_places`) и готовые seed-массивы,
    смапленные из JSON в строки таблиц. Пакет публикуется в npm и
-   используется как источник схемы и данных для сидирования базы.
+   используется как источник схемы и данных для сидирования базы. В таблицу
+   `np_places` лемма `names.ruLemma` записывается в обязательную колонку
+   `name_ru_lemma`, а `population` — в nullable-колонку `population` типа
+   `varchar(12)`.
 
 ## Лицензия и атрибуция данных
 
@@ -50,8 +55,8 @@ src/
 ## Команды
 | Команда | Что делает |
 |---|---|
-| `npm run places` | Запускает `index.ts`: читает `src/data/belarus-261127.osm.pbf`, фильтрует населённые пункты Беларуси, резолвит `regionId`/`districtId`/`subdistrictId` и записывает `src/data/np-places.json` |
-| `npm run validate` | Проверяет, что `src/data/np-places.json` — массив записей корректной структуры (обязательные числовые поля, `place` из допустимых значений, вложенные `names`/`address`/`isIn`) |
+| `npm run places` | Запускает `index.ts`: читает `src/data/belarus-261127.osm.pbf`, оставляет населённые пункты Беларуси с `name:ru`, добавляет `names.ruLemma`, резолвит административные идентификаторы и записывает `src/data/np-places.json` |
+| `npm run validate` | Проверяет структуру `src/data/np-places.json`, включая обязательные `names.ru` и `names.ruLemma`, а также типы полей `address` и `population` |
 | `npm run build` | `places` + `validate` — полная перегенерация данных с проверкой |
 | `npm run typecheck` | `tsc --noEmit` — проверка типов без сборки |
 | `npm run build:package` | Очищает `dist/` и компилирует `src/` через `tsconfig.package.json` в JS + `.d.ts` для публикации |

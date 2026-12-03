@@ -39,7 +39,9 @@ function isPlace ( value ) {
   if ( typeof value.districtId !== "number" ) return false;
   if ( value.subdistrictId !== undefined && typeof value.subdistrictId !== "number" ) return false;
   if ( typeof value.place !== "string" || !placeTypes.has( value.place ) ) return false;
-  if ( value.names !== undefined && !isPlaceNames( value.names ) ) return false;
+  if ( !isRecord( value.names ) || !isPlaceNames( value.names ) ) return false;
+  if ( typeof value.names.ru !== "string" || value.names.ru.trim().length === 0 ) return false;
+  if ( typeof value.names.ruLemma !== "string" ) return false;
   if ( value.address !== undefined && !isStringRecord( value.address ) ) return false;
   if ( value.population !== undefined && typeof value.population !== "string" ) return false;
 
