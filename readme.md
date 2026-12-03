@@ -48,7 +48,6 @@ src/
 ```
 
 ## Команды
-
 | Команда | Что делает |
 |---|---|
 | `npm run places` | Запускает `index.ts`: читает `src/data/belarus-261127.osm.pbf`, фильтрует населённые пункты Беларуси, резолвит `regionId`/`districtId`/`subdistrictId` и записывает `src/data/np-places.json` |

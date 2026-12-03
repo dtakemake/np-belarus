@@ -41,7 +41,7 @@ function isPlace ( value ) {
   if ( typeof value.place !== "string" || !placeTypes.has( value.place ) ) return false;
   if ( value.names !== undefined && !isPlaceNames( value.names ) ) return false;
   if ( value.address !== undefined && !isStringRecord( value.address ) ) return false;
-  if ( value.isIn !== undefined && !isStringRecord( value.isIn ) ) return false;
+  if ( value.population !== undefined && typeof value.population !== "string" ) return false;
 
   return true;
 }

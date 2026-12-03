@@ -18,11 +18,6 @@ export interface PlaceAddress {
   country?: string;
 }
 
-export interface PlaceIsIn {
-  country?: string;
-  countryCode?: string;
-}
-
 export interface Place {
   id: number;
   lon: number;
@@ -33,5 +28,5 @@ export interface Place {
   place: PlaceType;
   names?: PlaceNames;
   address?: PlaceAddress;
-  isIn?: PlaceIsIn;
+  population?: string;
 }

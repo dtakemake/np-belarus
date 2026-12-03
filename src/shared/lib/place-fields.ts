@@ -1,6 +1,5 @@
 import type {
   PlaceAddress,
-  PlaceIsIn,
   PlaceNames,
 } from "../../types/place.ts";
 
@@ -23,11 +22,6 @@ const addressFields: FieldMapping = [
   [ "addr:country", "country" ],
 ];
 
-const isInFields: FieldMapping = [
-  [ "is_in:country", "country" ],
-  [ "is_in:country_code", "countryCode" ],
-];
-
 function pickStrings (
   tags: Record<string, unknown>,
   mapping: FieldMapping,
@@ -47,8 +41,8 @@ function pickStrings (
 
 export function buildPlaceFields (
   tags: Record<string, unknown>,
-): { names?: PlaceNames; address?: PlaceAddress; isIn?: PlaceIsIn } {
-  const result: { names?: PlaceNames; address?: PlaceAddress; isIn?: PlaceIsIn } = {};
+): { names?: PlaceNames; address?: PlaceAddress } {
+  const result: { names?: PlaceNames; address?: PlaceAddress } = {};
 
   const names = pickStrings( tags, nameFields );
   const prefix = pickStrings( tags, prefixFields );
@@ -63,11 +57,6 @@ export function buildPlaceFields (
   const address = pickStrings( tags, addressFields );
   if ( address !== undefined ) {
     result.address = address as PlaceAddress;
-  }
-
-  const isIn = pickStrings( tags, isInFields );
-  if ( isIn !== undefined ) {
-    result.isIn = isIn as PlaceIsIn;
   }
 
   return result;
