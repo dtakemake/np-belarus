@@ -13,6 +13,7 @@ export type Region = {
   "addr:region": string;
   "addr:region:be": string;
   "addr:region:ru": string;
+  slug: string;
 };
 
 /** Checks whether a value is a non-array object. */
@@ -25,6 +26,7 @@ function isRegion ( value: unknown ): value is Region {
   return (
     isRecord( value ) &&
     typeof value.id === "number" &&
+    typeof value.slug === "string" &&
     regionKeys.every( ( key ) => typeof value[ key ] === "string" )
   );
 }

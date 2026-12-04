@@ -11,4 +11,5 @@ export const districtsSeed: NewDistrict[] = districtData.map( ( district ) => ( 
   name: district[ "addr:district" ],
   nameBe: district[ "addr:district:be" ],
   nameRu: district[ "addr:district:ru" ],
+  slug: district.slug,
 } ) );

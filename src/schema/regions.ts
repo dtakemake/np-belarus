@@ -14,4 +14,6 @@ export const regions = pgTable( "np_regions", {
   nameBe: text( "name_be" ).notNull(),
   /** Название области на русском языке */
   nameRu: text( "name_ru" ).notNull(),
+  /** Slug, созданный из русского названия области */
+  slug: text( "slug" ).notNull(),
 } );

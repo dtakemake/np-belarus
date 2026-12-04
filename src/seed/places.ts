@@ -15,6 +15,7 @@ export const placesSeed: NewPlace[] = ( placesData as Place[] ).map( ( place ) =
   districtId: place.districtId,
   ...( place.subdistrictId === undefined ? {} : { subdistrictId: place.subdistrictId } ),
   place: place.place,
+  slug: place.slug,
   name: place.names?.default,
   nameBe: place.names?.be,
   nameRu: place.names?.ru,

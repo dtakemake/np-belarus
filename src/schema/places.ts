@@ -44,6 +44,8 @@ export const places = pgTable(
     nameBe: text( "name_be" ),
     /** Название на русском языке */
     nameRu: text( "name_ru" ),
+    /** Slug, созданный из русского названия */
+    slug: varchar( "slug", { length: 512 } ).notNull(),
     /** Лемма русского названия */
     nameRuLemma: text( "name_ru_lemma" ).notNull(),
     /** Префикс типа поселения, например «горад»/«город» (вариант по умолчанию) */

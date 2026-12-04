@@ -8,6 +8,7 @@ export type Subdistrict = {
   regionId: number;
   districtId: number;
   "addr:subdistrict": string;
+  slug: string;
 };
 
 /** Checks whether a value is a non-array object. */
@@ -22,6 +23,7 @@ function isSubdistrict ( value: unknown ): value is Subdistrict {
     typeof value.id === "number" &&
     typeof value.regionId === "number" &&
     typeof value.districtId === "number" &&
+    typeof value.slug === "string" &&
     typeof value[ subdistrictTagKey ] === "string"
   );
 }

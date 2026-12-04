@@ -13,4 +13,5 @@ export const subdistrictsSeed: NewSubdistrict[] = subdistrictData.map( ( subdist
   name: subdistrict[ "addr:subdistrict" ],
   nameBe: subdistrict[ "addr:subdistrict:be" ],
   nameRu: subdistrict[ "addr:subdistrict:ru" ],
+  slug: subdistrict.slug,
 } ) );

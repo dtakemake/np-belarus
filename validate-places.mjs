@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { slugifyString } from "./src/shared/lib/transliteration.ts";
 
 const placeTypes = new Set( [
   "city",
@@ -41,6 +42,7 @@ function isPlace ( value ) {
   if ( typeof value.place !== "string" || !placeTypes.has( value.place ) ) return false;
   if ( !isRecord( value.names ) || !isPlaceNames( value.names ) ) return false;
   if ( typeof value.names.ru !== "string" || value.names.ru.trim().length === 0 ) return false;
+  if ( typeof value.slug !== "string" || value.slug !== slugifyString( value.names.ru ) ) return false;
   if ( typeof value.names.ruLemma !== "string" ) return false;
   if ( value.address !== undefined && !isStringRecord( value.address ) ) return false;
   if ( value.population !== undefined && typeof value.population !== "string" ) return false;

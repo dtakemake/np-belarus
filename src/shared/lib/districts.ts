@@ -14,6 +14,7 @@ export type District = {
   "addr:district": string;
   "addr:district:be": string;
   "addr:district:ru": string;
+  slug: string;
 };
 
 /** Checks whether a value is a non-array object. */
@@ -27,6 +28,7 @@ function isDistrict ( value: unknown ): value is District {
     isRecord( value ) &&
     typeof value.id === "number" &&
     typeof value.regionId === "number" &&
+    typeof value.slug === "string" &&
     districtKeys.every( ( key ) => typeof value[ key ] === "string" )
   );
 }

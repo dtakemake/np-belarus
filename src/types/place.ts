@@ -27,6 +27,7 @@ export interface Place {
   districtId: number;
   subdistrictId?: number;
   place: PlaceType;
+  slug: string;
   names: PlaceNames;
   address?: PlaceAddress;
   population?: string;

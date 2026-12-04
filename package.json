@@ -1,6 +1,6 @@
 {
   "name": "np-belarus",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Belarus settlements and administrative divisions with PostgreSQL schemas and seed data.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Yury Samakhvalau",
@@ -63,6 +63,7 @@
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4",
     "osmix": "^0.4.0",
+    "transliteration": "^2.7.0",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {

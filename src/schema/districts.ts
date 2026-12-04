@@ -21,6 +21,8 @@ export const districts = pgTable(
     nameBe: text( "name_be" ).notNull(),
     /** Название района на русском языке */
     nameRu: text( "name_ru" ).notNull(),
+    /** Slug, созданный из русского названия района */
+    slug: text( "slug" ).notNull(),
   },
   ( table ) => [
     unique( "np_districts_region_id_id_unique" ).on( table.regionId, table.id ),

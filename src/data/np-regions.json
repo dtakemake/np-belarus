@@ -3,42 +3,49 @@
     "id": 0,
     "addr:region": "Мінск",
     "addr:region:be": "Мінск",
-    "addr:region:ru": "Минск"
+    "addr:region:ru": "Минск",
+    "slug": "minsk"
   },
   {
     "id": 1,
     "addr:region": "Брэсцкая вобласць",
     "addr:region:be": "Брэсцкая вобласць",
-    "addr:region:ru": "Брестская область"
+    "addr:region:ru": "Брестская область",
+    "slug": "brestskaya-oblast"
   },
   {
     "id": 2,
     "addr:region": "Віцебская вобласць",
     "addr:region:be": "Віцебская вобласць",
-    "addr:region:ru": "Витебская область"
+    "addr:region:ru": "Витебская область",
+    "slug": "vitebskaya-oblast"
   },
   {
     "id": 3,
     "addr:region": "Гомельская вобласць",
     "addr:region:be": "Гомельская вобласць",
-    "addr:region:ru": "Гомельская область"
+    "addr:region:ru": "Гомельская область",
+    "slug": "gomelskaya-oblast"
   },
   {
     "id": 4,
     "addr:region": "Гродзенская вобласць",
     "addr:region:be": "Гродзенская вобласць",
-    "addr:region:ru": "Гродненская область"
+    "addr:region:ru": "Гродненская область",
+    "slug": "grodnenskaya-oblast"
   },
   {
     "id": 5,
     "addr:region": "Мінская вобласць",
     "addr:region:be": "Мінская вобласць",
-    "addr:region:ru": "Минская область"
+    "addr:region:ru": "Минская область",
+    "slug": "minskaya-oblast"
   },
   {
     "id": 6,
     "addr:region": "Магілёўская вобласць",
     "addr:region:be": "Магілёўская вобласць",
-    "addr:region:ru": "Могилёвская область"
+    "addr:region:ru": "Могилёвская область",
+    "slug": "mogilyovskaya-oblast"
   }
 ]

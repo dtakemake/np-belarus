@@ -10,4 +10,5 @@ export const regionsSeed: NewRegion[] = regionData.map( ( region ) => ( {
   name: region[ "addr:region" ],
   nameBe: region[ "addr:region:be" ],
   nameRu: region[ "addr:region:ru" ],
+  slug: region.slug,
 } ) );

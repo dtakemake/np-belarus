@@ -14,6 +14,7 @@ import {
   subdistrictTagKey,
 } from "../shared/lib/subdistricts.ts";
 import { applyTagFixes } from "../shared/lib/tag-fixes.ts";
+import { slugifyString } from "../shared/lib/transliteration.ts";
 
 const input = "src/data/belarus-261127.osm.pbf";
 const output = "src/data/np-places.json";
@@ -99,6 +100,7 @@ async function buildOutputItem (
     districtId,
     ...( subdistrictId === undefined ? {} : { subdistrictId } ),
     place: item.tags.place as PlaceType,
+    slug: slugifyString( russianName ),
     ...fields,
     names: {
       ...names,

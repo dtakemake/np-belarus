@@ -21,6 +21,8 @@ export const subdistricts = pgTable(
     nameBe: text( "name_be" ).notNull(),
     /** Название сельсовета на русском языке */
     nameRu: text( "name_ru" ).notNull(),
+    /** Slug, созданный из русского названия сельсовета */
+    slug: text( "slug" ).notNull(),
   },
   ( table ) => [
     foreignKey( {
