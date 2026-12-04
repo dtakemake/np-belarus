@@ -1,4 +1,4 @@
-import { foreignKey, integer, pgEnum, pgTable, text, doublePrecision, varchar } from "drizzle-orm/pg-core";
+import { foreignKey, index, integer, pgEnum, pgTable, text, doublePrecision, varchar } from "drizzle-orm/pg-core";
 import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
 
@@ -66,5 +66,9 @@ export const places = pgTable(
       columns: [ table.regionId, table.districtId, table.subdistrictId ],
       foreignColumns: [ subdistricts.regionId, subdistricts.districtId, subdistricts.id ],
     } ),
+    index( "np_places_name_ru_lemma_gin_idx" ).using(
+      "gin",
+      table.nameRuLemma.op( "gin_trgm_ops" ),
+    ),
   ],
 );
