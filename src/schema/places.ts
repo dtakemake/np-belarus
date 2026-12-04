@@ -3,7 +3,7 @@ import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
 
 /** Допустимые значения тега OpenStreetMap `place` для населённых пунктов. */
-export const placeTypeValues = [
+const placeTypeValues = [
   "city",
   "town",
   "village",
