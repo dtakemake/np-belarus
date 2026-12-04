@@ -1,8 +1,8 @@
-import type { PlaceType } from "../schema/places.js";
+import type { LocationType } from "../schema/locations.js";
 
-export type { PlaceType };
+export type { LocationType };
 
-export interface PlaceNames {
+export interface LocationNames {
   default?: string;
   be?: string;
   ru?: string;
@@ -14,21 +14,21 @@ export interface PlaceNames {
   };
 }
 
-export interface PlaceAddress {
+export interface LocationAddress {
   city?: string;
   country?: string;
 }
 
-export interface Place {
+export interface Location {
   id: number;
   lon: number;
   lat: number;
   regionId: number;
   districtId: number;
   subdistrictId?: number;
-  place: PlaceType;
+  locationType: LocationType;
   slug: string;
-  names: PlaceNames;
-  address?: PlaceAddress;
-  population?: string;
+  names: LocationNames;
+  address?: LocationAddress;
+  population?: number;
 }

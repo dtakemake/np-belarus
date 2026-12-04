@@ -1,6 +1,6 @@
 {
   "name": "np-belarus",
-  "version": "1.1.5",
+  "version": "1.2.5",
   "description": "Belarus settlements and administrative divisions with PostgreSQL schemas and seed data.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Yury Samakhvalau",
@@ -50,9 +50,9 @@
     }
   },
   "scripts": {
-    "places": "node index.ts",
-    "validate": "node validate-places.mjs",
-    "build": "npm run places && npm run validate",
+    "locations": "node index.ts",
+    "validate": "node validate-locations.mjs",
+    "build": "npm run locations && npm run validate",
     "build:package": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.package.json",
     "prepack": "npm run build:package",
     "typecheck": "tsc --noEmit"

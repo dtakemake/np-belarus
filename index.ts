@@ -1,3 +1,3 @@
-import { buildPlaces } from "./src/app/index.ts";
+import { buildLocations } from "./src/app/index.ts";
 
-await buildPlaces();
+await buildLocations();

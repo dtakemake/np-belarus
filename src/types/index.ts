@@ -1,2 +1,2 @@
-export type * from "./place.js";
+export type * from "./location.js";
 export type * from "./tables.js";

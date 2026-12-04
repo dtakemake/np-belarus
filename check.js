@@ -1,15 +1,15 @@
-import places from "./src/data/np-places.json" with { type: "json" };
+import locations from "./src/data/np-locations.json" with { type: "json" };
 
 let matchingNames = 0;
 let differentNames = 0;
 
-for (const place of places) {
-  if (place.names.default === place.names.be) {
+for (const location of locations) {
+  if (location.names.default === location.names.be) {
     matchingNames++;
   } else {
     differentNames++;
     console.log(
-      `id: ${place.id}, default: ${place.names.default}, be: ${place.names.be}`,
+      `id: ${location.id}, default: ${location.names.default}, be: ${location.names.be}`,
     );
   }
 }

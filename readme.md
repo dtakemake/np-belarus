@@ -6,7 +6,7 @@
 Репозиторий решает две задачи:
 
 1. **Генерация данных** — из OSM-выгрузки (`*.osm.pbf`) собирается
-   `src/data/np-places.json` со списком населённых пунктов. Каждый пункт
+   `src/data/np-locations.json` со списком населённых пунктов. Каждый пункт
    обогащается идентификаторами области (`regionId`), района (`districtId`)
    и сельсовета (`subdistrictId`), а также нормализованными именами
    (`names`, включая русские леммы `names.ruLemma`), адресом (`address`) и
@@ -16,23 +16,23 @@
    идентификаторов.
 
 2. **Пакет для PostgreSQL** — Drizzle-схемы таблиц (`np_regions`,
-   `np_districts`, `np_subdistricts`, `np_places`) и готовые seed-массивы,
+   `np_districts`, `np_subdistricts`, `np_locations`) и готовые seed-массивы,
    смапленные из JSON в строки таблиц. Пакет публикуется в npm и
    используется как источник схемы и данных для сидирования базы. В таблицу
-   `np_places` лемма `names.ruLemma` записывается в обязательную колонку
+   `np_locations` лемма `names.ruLemma` записывается в обязательную колонку
    `name_ru_lemma`, а `population` — в nullable-колонку `population` типа
-   `varchar(12)`. Для поиска по фрагменту леммы в схеме также объявлен GIN
+   `integer`. Для поиска по фрагменту леммы в схеме также объявлен GIN
    индекс с триграммным операторным классом `gin_trgm_ops`.
 
 ## Настройка PostgreSQL
 
-GIN-индекс для `np_places.name_ru_lemma` использует операторный класс
+GIN-индекс для `np_locations.name_ru_lemma` использует операторный класс
 `gin_trgm_ops`, который предоставляет расширение PostgreSQL `pg_trgm`.
 Триграммы формируются и хранятся внутри индекса: отдельная колонка для них
 не создаётся и менять структуру данных или seed-массивов для этого не нужно.
 
 Перед тем как применять Drizzle-схему или иным способом создавать таблицу
-`np_places` с этим индексом, подключитесь именно к целевой базе данных и
+`np_locations` с этим индексом, подключитесь именно к целевой базе данных и
 включите расширение:
 
 ```sql
@@ -46,7 +46,7 @@ PostgreSQL должен иметь право создавать расшире�
 расширения может выполняться через панель управления или иметь дополнительные
 ограничения провайдера.
 
-Само определение индекса находится в Drizzle-схеме `np_places`, но схема
+Само определение индекса находится в Drizzle-схеме `np_locations`, но схема
 пакета не включает `pg_trgm` автоматически. Если расширение не установлено,
 PostgreSQL не сможет создать индекс с операторным классом `gin_trgm_ops`.
 Настройку расширения необходимо выполнить до создания этого индекса.
@@ -56,7 +56,7 @@ PostgreSQL не сможет создать индекс с операторны
 
 ```sql
 SELECT *
-FROM np_places
+FROM np_locations
 WHERE name_ru_lemma ILIKE '%минск%';
 ```
 
@@ -71,20 +71,20 @@ WHERE name_ru_lemma ILIKE '%минск%';
 
 ```ts
 import { desc, sql } from "drizzle-orm";
-import { places } from "np-belarus/schema";
+import { locations } from "np-belarus/schema";
 
 const searchLemma = "минск";
 const score = sql<number>`
-  similarity(${places.nameRuLemma}, ${searchLemma})
+  similarity(${locations.nameRuLemma}, ${searchLemma})
 `;
 
 const results = await db
   .select({
-    id: places.id,
-    nameRu: places.nameRu,
+    id: locations.id,
+    nameRu: locations.nameRu,
     similarity: score,
   })
-  .from(places)
+  .from(locations)
   .where(sql`${score} > 0.4`)
   .orderBy(desc(score))
   .limit(10);
@@ -105,19 +105,19 @@ const results = await db.transaction(async (tx) => {
   );
 
   const score = sql<number>`
-    similarity(${places.nameRuLemma}, ${searchLemma})
+    similarity(${locations.nameRuLemma}, ${searchLemma})
   `;
 
   return tx
     .select({
-      id: places.id,
-      nameRu: places.nameRu,
+      id: locations.id,
+      nameRu: locations.nameRu,
       similarity: score,
     })
-    .from(places)
+    .from(locations)
     .where(sql`
-      ${places.nameRuLemma} % ${searchLemma}
-      AND similarity(${places.nameRuLemma}, ${searchLemma}) > 0.4
+      ${locations.nameRuLemma} % ${searchLemma}
+      AND similarity(${locations.nameRuLemma}, ${searchLemma}) > 0.4
     `)
     .orderBy(desc(score))
     .limit(10);
@@ -148,23 +148,23 @@ under the Open Database License (ODbL)» — [OpenStreetMap copyright and licens
 ## Структура
 
 ```
-index.ts                  — точка входа генератора (npm run places)
-validate-places.mjs       — валидатор структуры np-places.json
+index.ts                  — точка входа генератора (npm run locations)
+validate-locations.mjs       — валидатор структуры np-locations.json
 src/
   app/index.ts            — пайплайн PBF → JSON
   data/                   — JSON-данные и исходный OSM PBF
   schema/                 — Drizzle-схемы таблиц
   seed/                   — seed-массивы для вставки в БД
   shared/lib/             — загрузка справочников, правки тегов, маппинг полей
-  types/                  — TypeScript-типы (Place, строки таблиц)
+  types/                  — TypeScript-типы (Location, строки таблиц)
 ```
 
 ## Команды
 | Команда | Что делает |
 |---|---|
-| `npm run places` | Запускает `index.ts`: читает `src/data/belarus-261127.osm.pbf`, оставляет населённые пункты Беларуси с `name:ru`, добавляет `names.ruLemma`, резолвит административные идентификаторы и записывает `src/data/np-places.json` |
-| `npm run validate` | Проверяет структуру `src/data/np-places.json`, включая обязательные `names.ru` и `names.ruLemma`, а также типы полей `address` и `population` |
-| `npm run build` | `places` + `validate` — полная перегенерация данных с проверкой |
+| `npm run locations` | Запускает `index.ts`: читает `src/data/belarus-261127.osm.pbf`, оставляет населённые пункты Беларуси с `name:ru`, добавляет `names.ruLemma`, резолвит административные идентификаторы и записывает `src/data/np-locations.json` |
+| `npm run validate` | Проверяет структуру `src/data/np-locations.json`, включая обязательные `names.ru` и `names.ruLemma`, а также типы полей `address` и `population` |
+| `npm run build` | `locations` + `validate` — полная перегенерация данных с проверкой |
 | `npm run typecheck` | `tsc --noEmit` — проверка типов без сборки |
 | `npm run build:package` | Очищает `dist/` и компилирует `src/` через `tsconfig.package.json` в JS + `.d.ts` для публикации |
 | `npm run prepack` | Автоматически вызывается npm при `npm pack`/`npm publish`; запускает `build:package` |

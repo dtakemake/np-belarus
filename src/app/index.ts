@@ -2,9 +2,9 @@ import { createReadStream, createWriteStream } from "node:fs";
 import { Readable, Transform } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { transformOsmPbfToJson } from "osmix";
-import type { Place, PlaceType } from "../types/place.ts";
+import type { Location, LocationType } from "../types/location.ts";
 import { districtTagKeys, loadDistricts, type District } from "../shared/lib/districts.ts";
-import { buildPlaceFields } from "../shared/lib/place-fields.ts";
+import { buildLocationFields } from "../shared/lib/location-fields.ts";
 import { lemmatize } from "../shared/lib/lemmatize.ts";
 import { regionTagKeys, loadRegions } from "../shared/lib/regions.ts";
 import { isSettlementCandidate } from "../shared/lib/settlement.ts";
@@ -17,7 +17,7 @@ import { applyTagFixes } from "../shared/lib/tag-fixes.ts";
 import { slugify } from "transliteration";
 
 const input = "src/data/belarus-261127.osm.pbf";
-const output = "src/data/np-places.json";
+const output = "src/data/np-locations.json";
 
 function collectTagNames (
   tags: Record<string, unknown>,
@@ -80,8 +80,8 @@ async function buildOutputItem (
   regionId: number,
   districtId: number,
   subdistrictId?: number,
-): Promise<Place> {
-  const fields = buildPlaceFields( item.tags );
+): Promise<Location> {
+  const fields = buildLocationFields( item.tags );
   const names = fields.names;
   const russianName = names?.ru;
 
@@ -99,7 +99,7 @@ async function buildOutputItem (
     regionId,
     districtId,
     ...( subdistrictId === undefined ? {} : { subdistrictId } ),
-    place: item.tags.place as PlaceType,
+    locationType: item.tags.place as LocationType,
     slug: slugify( russianName ),
     ...fields,
     names: {
@@ -109,7 +109,7 @@ async function buildOutputItem (
   };
 }
 
-export async function buildPlaces (): Promise<void> {
+export async function buildLocations (): Promise<void> {
   const regionIdByName = await loadRegions();
   const districtCandidatesByName = await loadDistricts();
   const subdistrictIdByLocationAndName = await loadSubdistricts();

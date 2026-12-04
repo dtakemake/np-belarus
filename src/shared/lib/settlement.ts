@@ -1,16 +1,8 @@
 import { isRecord } from "./is-record.ts";
 
-export const settlementTypes = new Set( [
-  /**
-   * значения тега OpenStreetMap place
-   * @see https://wiki.openstreetmap.org/wiki/Key:place
-   */
-  "city", // город
-  "town", // небольшой город или поселок
-  "village", // деревня или село
-  "hamlet", // маленькая деревня, хутор или небольшой населенный пункт
-  "isolated_dwelling" // отдельно стоящее жильё или усадьба вне основного населённого пункта
-] );
+import { locationTypes } from "./location-types.ts";
+
+export const settlementTypes: ReadonlySet<string> = new Set( locationTypes );
 
 export interface SettlementItem {
   id: number;

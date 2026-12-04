@@ -4,7 +4,7 @@ import { regions } from "./regions.js";
 /**
  * Районы Беларуси. Каждый район принадлежит области (`regionId`).
  * Пара `(regionId, id)` уникальна и используется в составных внешних ключах
- * таблиц `np_subdistricts` и `np_places`.
+ * таблиц `np_subdistricts` и `np_locations`.
  */
 export const districts = pgTable(
   "np_districts",

@@ -4,7 +4,7 @@ import { districts } from "./districts.js";
 /**
  * Сельсоветы (подрайоны) Беларуси. Каждый сельсовет привязан к конкретному
  * району внутри области; тройка `(regionId, districtId, id)` уникальна и
- * используется в составном внешнем ключе таблицы `np_places`.
+ * используется в составном внешнем ключе таблицы `np_locations`.
  */
 export const subdistricts = pgTable(
   "np_subdistricts",

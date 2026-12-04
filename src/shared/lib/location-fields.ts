@@ -1,7 +1,7 @@
 import type {
-  PlaceAddress,
-  PlaceNames,
-} from "../../types/place.ts";
+  LocationAddress,
+  LocationNames,
+} from "../../types/location.ts";
 
 type FieldMapping = readonly ( readonly [ tag: string, field: string ] )[];
 
@@ -39,10 +39,10 @@ function pickStrings (
   return Object.keys( result ).length > 0 ? result : undefined;
 }
 
-export function buildPlaceFields (
+export function buildLocationFields (
   tags: Record<string, unknown>,
-): { names?: PlaceNames; address?: PlaceAddress; population?: string } {
-  const result: { names?: PlaceNames; address?: PlaceAddress; population?: string } = {};
+): { names?: LocationNames; address?: LocationAddress; population?: number } {
+  const result: { names?: LocationNames; address?: LocationAddress; population?: number } = {};
 
   const names = pickStrings( tags, nameFields );
   const prefix = pickStrings( tags, prefixFields );
@@ -51,16 +51,20 @@ export function buildPlaceFields (
     result.names = {
       ...names,
       ...( prefix === undefined ? {} : { prefix } ),
-    } as PlaceNames;
+    } as LocationNames;
   }
 
   const address = pickStrings( tags, addressFields );
   if ( address !== undefined ) {
-    result.address = address as PlaceAddress;
+    result.address = address as LocationAddress;
   }
 
-  if ( typeof tags.population === "string" ) {
-    result.population = tags.population;
+  if ( typeof tags.population === "string" && /^\d+$/.test( tags.population ) ) {
+    const population = Number( tags.population );
+
+    if ( population <= 2_147_483_647 ) {
+      result.population = population;
+    }
   }
 
   return result;

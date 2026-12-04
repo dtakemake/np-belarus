@@ -1,19 +1,11 @@
 import { foreignKey, index, integer, pgEnum, pgTable, text, doublePrecision, varchar } from "drizzle-orm/pg-core";
+import { locationTypes, type LocationType } from "../shared/lib/location-types.js";
 import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
 
-/** Допустимые значения тега OpenStreetMap `place` для населённых пунктов. */
-const placeTypeValues = [
-  "city",
-  "town",
-  "village",
-  "hamlet",
-  "isolated_dwelling",
-] as const;
+export type { LocationType };
 
-export type PlaceType = ( typeof placeTypeValues )[ number ];
-
-export const placeTypeEnum = pgEnum( "np_place_type", [ ...placeTypeValues ] );
+export const locationTypeEnum = pgEnum( "np_location_type", [ ...locationTypes ] );
 
 /**
  * Населённые пункты Беларуси. Каждая запись ссылается на область, район
@@ -21,10 +13,10 @@ export const placeTypeEnum = pgEnum( "np_place_type", [ ...placeTypeValues ] );
  * что `districtId` принадлежит `regionId`, а `subdistrictId` — выбранному
  * району.
  */
-export const places = pgTable(
-  "np_places",
+export const locations = pgTable(
+  "np_locations",
   {
-    /** Идентификатор элемента OSM, совпадает с id в np-places.json */
+    /** Идентификатор элемента OSM, совпадает с id в np-locations.json */
     id: integer( "id" ).primaryKey(),
     /** Долгота в десятичных градусах (WGS84) */
     lon: doublePrecision( "lon" ).notNull(),
@@ -37,7 +29,7 @@ export const places = pgTable(
     /** Идентификатор сельсовета внутри района (может отсутствовать) */
     subdistrictId: integer( "subdistrict_id" ),
     /** Тип населённого пункта по классификации OSM `place` */
-    place: placeTypeEnum( "place" ).notNull(),
+    locationType: locationTypeEnum( "location_type" ).notNull(),
     /** Название населённого пункта (вариант по умолчанию) */
     name: text( "name" ),
     /** Название на белорусском языке */
@@ -55,20 +47,20 @@ export const places = pgTable(
     /** Префикс на русском языке */
     namePrefixRu: text( "name_prefix_ru" ),
     /** Население по данным OSM */
-    population: varchar( "population", { length: 12 } ),
+    population: integer( "population" ),
   },
   ( table ) => [
     foreignKey( {
-      name: "np_places_region_district_fk",
+      name: "np_locations_region_district_fk",
       columns: [ table.regionId, table.districtId ],
       foreignColumns: [ districts.regionId, districts.id ],
     } ),
     foreignKey( {
-      name: "np_places_region_district_subdistrict_fk",
+      name: "np_locations_region_district_subdistrict_fk",
       columns: [ table.regionId, table.districtId, table.subdistrictId ],
       foreignColumns: [ subdistricts.regionId, subdistricts.districtId, subdistricts.id ],
     } ),
-    index( "np_places_name_ru_lemma_gin_idx" ).using(
+    index( "np_locations_name_ru_lemma_gin_idx" ).using(
       "gin",
       table.nameRuLemma.op( "gin_trgm_ops" ),
     ),
