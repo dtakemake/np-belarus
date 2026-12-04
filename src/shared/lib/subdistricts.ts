@@ -1,4 +1,5 @@
-import { readFile } from "node:fs/promises";
+import { loadJsonDictionary } from "./dictionary.ts";
+import { isRecord } from "./is-record.ts";
 
 export const subdistrictTagKey = "addr:subdistrict";
 export const subdistrictTagKeys = new Set<string>( [ subdistrictTagKey ] );
@@ -10,11 +11,6 @@ export type Subdistrict = {
   "addr:subdistrict": string;
   slug: string;
 };
-
-/** Checks whether a value is a non-array object. */
-function isRecord ( value: unknown ): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray( value );
-}
 
 /** Validates the fields required for a subdistrict dictionary entry. */
 function isSubdistrict ( value: unknown ): value is Subdistrict {
@@ -39,21 +35,10 @@ export function getSubdistrictLookupKey (
 
 /** Loads subdistrict IDs indexed by region, district, and name. */
 export async function loadSubdistricts (): Promise<Map<string, number>> {
-  const data: unknown = JSON.parse(
-    await readFile( "src/data/np-subdistricts.json", "utf8" ),
-  );
-
-  if ( !Array.isArray( data ) ) {
-    throw new TypeError( "src/data/np-subdistricts.json должен содержать JSON-массив" );
-  }
-
+  const subdistricts = await loadJsonDictionary( "src/data/np-subdistricts.json", isSubdistrict );
   const subdistrictIdByLocationAndName = new Map<string, number>();
 
-  for ( const subdistrict of data ) {
-    if ( !isSubdistrict( subdistrict ) ) {
-      throw new TypeError( "Некорректная запись в src/data/np-subdistricts.json" );
-    }
-
+  for ( const subdistrict of subdistricts ) {
     const key = getSubdistrictLookupKey(
       subdistrict.regionId,
       subdistrict.districtId,

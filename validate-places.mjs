@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
-import { slugifyString } from "./src/shared/lib/transliteration.ts";
+import { slugify } from "transliteration";
+import { isRecord } from "./src/shared/lib/is-record.ts";
 
 const placeTypes = new Set( [
   "city",
@@ -8,10 +9,6 @@ const placeTypes = new Set( [
   "hamlet",
   "isolated_dwelling",
 ] );
-
-function isRecord ( value ) {
-  return typeof value === "object" && value !== null && !Array.isArray( value );
-}
 
 function isStringRecord ( value ) {
   return isRecord( value ) && Object.values( value ).every( ( v ) => typeof v === "string" );
@@ -42,7 +39,7 @@ function isPlace ( value ) {
   if ( typeof value.place !== "string" || !placeTypes.has( value.place ) ) return false;
   if ( !isRecord( value.names ) || !isPlaceNames( value.names ) ) return false;
   if ( typeof value.names.ru !== "string" || value.names.ru.trim().length === 0 ) return false;
-  if ( typeof value.slug !== "string" || value.slug !== slugifyString( value.names.ru ) ) return false;
+  if ( typeof value.slug !== "string" || value.slug !== slugify( value.names.ru ) ) return false;
   if ( typeof value.names.ruLemma !== "string" ) return false;
   if ( value.address !== undefined && !isStringRecord( value.address ) ) return false;
   if ( value.population !== undefined && typeof value.population !== "string" ) return false;

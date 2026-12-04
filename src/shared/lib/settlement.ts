@@ -1,3 +1,5 @@
+import { isRecord } from "./is-record.ts";
+
 export const settlementTypes = new Set( [
   /**
    * значения тега OpenStreetMap place
@@ -15,11 +17,6 @@ export interface SettlementItem {
   lon: number;
   lat: number;
   tags: Record<string, unknown>;
-}
-
-/** Checks whether a value is a non-array object. */
-function isRecord ( value: unknown ): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray( value );
 }
 
 /** Checks whether an OSM item is a Belarusian settlement point. */
