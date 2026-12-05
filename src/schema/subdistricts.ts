@@ -1,4 +1,4 @@
-import { foreignKey, integer, pgTable, text, unique } from "drizzle-orm/pg-core";
+import { boolean, foreignKey, integer, pgTable, text, unique } from "drizzle-orm/pg-core";
 import { districts } from "./districts.js";
 
 /**
@@ -23,6 +23,8 @@ export const subdistricts = pgTable(
     nameRu: text( "name_ru" ).notNull(),
     /** Slug, созданный из русского названия сельсовета */
     slug: text( "slug" ).notNull(),
+    /** В архиве: отсутствовала в данных при последнем сидировании */
+    archived: boolean( "archived" ).notNull().default( false ),
   },
   ( table ) => [
     foreignKey( {

@@ -130,6 +130,86 @@ const results = await db.transaction(async (tx) => {
 отбора строк, а `similarity()` возвращает числовую оценку для сортировки
 результатов.
 
+### Реляции и вложенные выборки
+
+`np-belarus/schema` содержит только таблицы — relations не включены
+в него по умолчанию, чтобы не навязывать свой вариант связей.
+Готовые relations лежат в `np-belarus/relations` и подключаются
+опционально: их можно смешать с собственными relations потребителя
+в schema-объекте при создании `drizzle()`:
+
+```ts
+import { drizzle } from "drizzle-orm/node-postgres";
+import * as schema from "np-belarus/schema";
+import {
+  districtsRelations,
+  locationsRelations,
+  regionsRelations,
+  subdistrictsRelations,
+} from "np-belarus/relations";
+import { myCustomRelations } from "./my-relations.js";
+
+const db = drizzle( connectionString, {
+  schema: {
+    ...schema,
+    regionsRelations,
+    districtsRelations,
+    subdistrictsRelations,
+    locationsRelations,
+    myCustomRelations, // свои relations — рядом, конфликтов нет
+  },
+} );
+```
+
+Без этого `with` в `db.query.*` работать не будет.
+
+**1. Основная выборка: область → районы → точки** (сельсовет приезжает
+в каждой точке, если он есть):
+
+```ts
+const regions = await db.query.regions.findMany( {
+  with: {
+    districts: {
+      with: {
+        locations: { with: { subdistrict: true } },
+      },
+    },
+  },
+} );
+```
+
+**2. Область → районы → сельсоветы:**
+
+```ts
+const regions = await db.query.regions.findMany( {
+  with: { districts: { with: { subdistricts: true } } },
+} );
+```
+
+**3. Сельсовет → точки:**
+
+```ts
+const subdistricts = await db.query.subdistricts.findMany( {
+  with: { locations: true },
+} );
+```
+
+**4. Точка → район + область + сельсовет:**
+
+```ts
+const locations = await db.query.locations.findMany( {
+  with: {
+    district: true,
+    region: true,
+    subdistrict: true, // null, если точка не привязана к сельсовету
+  },
+} );
+```
+
+Нюанс: точки без `subdistrictId` видны через `districts.locations`,
+но не через `subdistricts.locations` — у них просто нет «матери»
+сельсовета для связи.
+
 ## Лицензия и атрибуция данных
 
 Исходный код распространяется по лицензии ISC — см. [LICENSE-ISC](./LICENSE-ISC).

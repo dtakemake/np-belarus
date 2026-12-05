@@ -1,4 +1,4 @@
-import { integer, pgTable, text } from "drizzle-orm/pg-core";
+import { boolean, integer, pgTable, text } from "drizzle-orm/pg-core";
 
 /**
  * Области Беларуси (включая Минск как отдельную запись с id = 0).
@@ -16,4 +16,6 @@ export const regions = pgTable( "np_regions", {
   nameRu: text( "name_ru" ).notNull(),
   /** Slug, созданный из русского названия области */
   slug: text( "slug" ).notNull(),
+  /** В архиве: отсутствовала в данных при последнем сидировании */
+  archived: boolean( "archived" ).notNull().default( false ),
 } );
