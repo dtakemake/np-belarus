@@ -1,6 +1,6 @@
 {
   "name": "np-belarus",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Belarus settlements and administrative divisions with PostgreSQL schemas and seed data.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Yury Samakhvalau",

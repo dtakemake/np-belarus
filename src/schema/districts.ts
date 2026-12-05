@@ -14,7 +14,7 @@ export const districts = pgTable(
     /** Идентификатор области, которой принадлежит район */
     regionId: integer( "region_id" )
       .notNull()
-      .references( () => regions.id ),
+      .references( () => regions.id, { onDelete: "cascade" } ),
     /** Название района (вариант по умолчанию) */
     name: text( "name" ).notNull(),
     /** Название района на белорусском языке */

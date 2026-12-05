@@ -31,7 +31,7 @@ export const subdistricts = pgTable(
       name: "np_subdistricts_region_district_fk",
       columns: [ table.regionId, table.districtId ],
       foreignColumns: [ districts.regionId, districts.id ],
-    } ),
+    } ).onDelete( "cascade" ),
     unique( "np_subdistricts_region_district_id_unique" ).on(
       table.regionId,
       table.districtId,

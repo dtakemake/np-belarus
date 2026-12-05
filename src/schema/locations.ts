@@ -27,7 +27,8 @@ export const locations = pgTable(
     /** Идентификатор района внутри области */
     districtId: integer( "district_id" ).notNull(),
     /** Идентификатор сельсовета внутри района (может отсутствовать) */
-    subdistrictId: integer( "subdistrict_id" ),
+    subdistrictId: integer( "subdistrict_id" )
+      .references( () => subdistricts.id, { onDelete: "set null" } ),
     /** Тип населённого пункта по классификации OSM `place` */
     locationType: locationTypeEnum( "location_type" ).notNull(),
     /** Название населённого пункта (вариант по умолчанию) */
@@ -56,7 +57,7 @@ export const locations = pgTable(
       name: "np_locations_region_district_fk",
       columns: [ table.regionId, table.districtId ],
       foreignColumns: [ districts.regionId, districts.id ],
-    } ),
+    } ).onDelete( "cascade" ),
     foreignKey( {
       name: "np_locations_region_district_subdistrict_fk",
       columns: [ table.regionId, table.districtId, table.subdistrictId ],
