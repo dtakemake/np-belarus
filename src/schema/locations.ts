@@ -1,4 +1,4 @@
-import { foreignKey, index, integer, pgEnum, pgTable, text, doublePrecision, varchar, boolean } from "drizzle-orm/pg-core";
+import { foreignKey, index, integer, pgEnum, pgTable, text, doublePrecision, varchar, boolean, bigint } from "drizzle-orm/pg-core";
 import { locationTypes, type LocationType } from "../shared/lib/location-types.js";
 import { districts } from "./districts.js";
 import { subdistricts } from "./subdistricts.js";
@@ -17,7 +17,8 @@ export const locations = pgTable(
   "np_locations",
   {
     /** Идентификатор элемента OSM, совпадает с id в np-locations.json */
-    id: integer( "id" ).primaryKey(),
+    // если ID гарантированно меньше 2^53, можно использовать number
+    id: bigint( "id", { mode: "number" } ).primaryKey(),
     /** Долгота в десятичных градусах (WGS84) */
     lon: doublePrecision( "lon" ).notNull(),
     /** Широта в десятичных градусах (WGS84) */
