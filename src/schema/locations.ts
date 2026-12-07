@@ -1,6 +1,7 @@
-import { foreignKey, index, integer, pgEnum, pgTable, text, doublePrecision, varchar, boolean, bigint } from "drizzle-orm/pg-core";
+import { foreignKey, index, integer, pgEnum, pgTable, text, varchar, boolean, bigint } from "drizzle-orm/pg-core";
 import { locationTypes, type LocationType } from "../shared/lib/location-types.js";
 import { districts } from "./districts.js";
+import { geographyPoint } from "./geography-point.js";
 import { subdistricts } from "./subdistricts.js";
 
 export type { LocationType };
@@ -12,6 +13,9 @@ export const locationTypeEnum = pgEnum( "np_location_type", [ ...locationTypes ]
  * и (опционально) сельсовет через составные внешние ключи — это гарантирует,
  * что `districtId` принадлежит `regionId`, а `subdistrictId` — выбранному
  * району.
+ *
+ * Колонка `geolocation` имеет тип `geography(point, 4326)` и требует
+ * расширения PostGIS в целевой базе (`CREATE EXTENSION postgis`).
  */
 export const locations = pgTable(
   "np_locations",
@@ -19,10 +23,8 @@ export const locations = pgTable(
     /** Идентификатор элемента OSM, совпадает с id в np-locations.json */
     // если ID гарантированно меньше 2^53, можно использовать number
     id: bigint( "id", { mode: "number" } ).primaryKey(),
-    /** Долгота в десятичных градусах (WGS84) */
-    lon: doublePrecision( "lon" ).notNull(),
-    /** Широта в десятичных градусах (WGS84) */
-    lat: doublePrecision( "lat" ).notNull(),
+    /** Географическая точка населённого пункта (WGS84, SRID 4326) */
+    geolocation: geographyPoint( "geolocation" ).notNull(),
     /** Идентификатор области (вместе с districtId образует составной FK) */
     regionId: integer( "region_id" ).notNull(),
     /** Идентификатор района внутри области */
@@ -67,6 +69,10 @@ export const locations = pgTable(
     index( "np_locations_name_ru_lemma_gin_idx" ).using(
       "gin",
       table.nameRuLemma.op( "gin_trgm_ops" ),
+    ),
+    index( "np_locations_geolocation_gist_idx" ).using(
+      "gist",
+      table.geolocation,
     ),
   ],
 );

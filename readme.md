@@ -21,8 +21,10 @@
    используется как источник схемы и данных для сидирования базы. В таблицу
    `np_locations` лемма `names.ruLemma` записывается в обязательную колонку
    `name_ru_lemma`, а `population` — в nullable-колонку `population` типа
-   `integer`. Для поиска по фрагменту леммы в схеме также объявлен GIN
-   индекс с триграммным операторным классом `gin_trgm_ops`.
+   `integer`. Координаты из JSON (`lon`/`lat`) конвертируются в единую колонку
+   `geolocation` типа `geography(point, 4326)`; для неё объявлен GiST-индекс
+   `np_locations_geolocation_gist_idx`. Для поиска по фрагменту леммы в схеме
+   также объявлен GIN индекс с триграммным операторным классом `gin_trgm_ops`.
 
 ## Настройка PostgreSQL
 
@@ -59,6 +61,55 @@ SELECT *
 FROM np_locations
 WHERE name_ru_lemma ILIKE '%минск%';
 ```
+
+### Геоданные и PostGIS
+
+Колонка `np_locations.geolocation` имеет тип `geography(point, 4326)`,
+который предоставляет расширение PostgreSQL PostGIS. Перед созданием таблицы
+`np_locations` подключитесь к целевой базе и включите расширение:
+
+```sql
+CREATE EXTENSION IF NOT EXISTS postgis;
+```
+
+Расширение устанавливается для каждой базы данных отдельно и требует прав
+на создание расширений (как и `pg_trgm` выше). Тип колонки и соответствующий
+GiST-индекс `np_locations_geolocation_gist_idx` объявлены в Drizzle-схеме
+`np_locations`; схема пакета не включает PostGIS автоматически.
+
+Гео-запросы выполняются через функции PostGIS, например поиск точек
+в радиусе (в метрах) от заданных координат:
+
+```ts
+import { sql } from "drizzle-orm";
+import { locations } from "np-belarus/schema";
+
+const results = await db
+  .select()
+  .from(locations)
+  .where(sql`
+    ST_DWithin(
+      ${locations.geolocation},
+      ST_MakePoint(27.5618, 53.9024)::geography,
+      5000
+    )
+  `);
+```
+
+Внимание: порядок координат в `ST_MakePoint` — `(longitude, latitude)`.
+Если в SQL нужны отдельные долгота и широта, их можно извлечь из точки:
+
+```sql
+SELECT
+  ST_X(geolocation::geometry) AS lon,
+  ST_Y(geolocation::geometry) AS lat
+FROM np_locations;
+```
+
+**Ломающее изменение:** колонки `lon` и `lat` удалены из `np_locations` —
+вместо них используется `geolocation`. Потребителям, обновляющим версию
+пакета, потребуется пересоздать таблицу или выполнить миграцию, переносящую
+`lon`/`lat` в `geography` (например, `ST_MakePoint(lon, lat)::geography`).
 
 Для очень коротких фрагментов поиска (например, одного-двух символов) индекс
 может быть малоэффективен: в шаблоне может не оказаться достаточного количества
@@ -233,7 +284,7 @@ validate-locations.mjs       — валидатор структуры np-locati
 src/
   app/index.ts            — пайплайн PBF → JSON
   data/                   — JSON-данные и исходный OSM PBF
-  schema/                 — Drizzle-схемы таблиц
+  schema/                 — Drizzle-схемы таблиц и тип колонки geography
   seed/                   — seed-массивы для вставки в БД
   shared/lib/             — загрузка справочников, правки тегов, маппинг полей
   types/                  — TypeScript-типы (Location, строки таблиц)

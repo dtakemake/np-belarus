@@ -9,8 +9,10 @@ import type { NewLocation } from "../types/tables.js";
  */
 export const locationsSeed: NewLocation[] = ( locationsData as Location[] ).map( ( location ) => ( {
   id: location.id,
-  lon: location.lon,
-  lat: location.lat,
+  geolocation: {
+    longitude: location.lon,
+    latitude: location.lat,
+  },
   regionId: location.regionId,
   districtId: location.districtId,
   ...( location.subdistrictId === undefined ? {} : { subdistrictId: location.subdistrictId } ),
